@@ -32,6 +32,8 @@ Mehir, kocanın kadına verdiği nikâh hediyesidir. Ailesine değil kadına ait
 - **Bir kısmı peşin, bir kısmı sonraya bırakılabilir.** Sonraya bırakılan kısım kocanın borcu olarak kalır.
 - **Abartılmamalıdır.** Mehrin miktarı evliliğin değerinin ölçüsü değildir; aşırı bir mehir kolayca hediye olmaktan çıkıp yüke dönüşür.
 
+Miktar, peşin ve ertelenmiş mehir ve Türkiye'deki uygulama için [Mehir nedir](/tr/rehber/mehir-nedir) yazısına bak.
+
 Mehri son anda imamın önünde değil, zamanında, sakin ve dürüst konuşmak iyidir. Bunun için [Evlilik öncesi sorulacak sorular](/tr/rehber/evlilik-oncesi-sorulacak-sorular) yazısı da yardımcı olur.
 
 ## Sünnet olanlar
@@ -49,7 +51,29 @@ Türkiye'de hukuken geçerli olan resmi nikâhtır: belediyede ya da müftülük
 2. Dini nikâh, imam huzurunda, şahitlerle.
 3. Velime ve düğün, imkâna ve örfe göre.
 
-Gerekli belgeleri ve randevuları nikâhı kıyacağın belediyeden ya da müftülükten öğren. Gurbette kuralları yaşadığın ülke belirler; cemaatinin imamı orada nelerin geçerli olduğunu bilir.
+Gerekli belgeleri ve randevuları nikâhı kıyacağın belediyeden ya da müftülükten öğren. Gurbette kuralları yaşadığın ülke belirler; cemaatinin imamı orada nelerin geçerli olduğunu bilir. Almanya ve Avusturya için ayrıntılar [Almanya ve Avusturya'da evlilik için tanışma](/tr/rehber/almanya-ve-avusturyada-evlilik-icin-tanisma) yazısında.
+
+## Sık sorulan sorular
+
+### İmam nikâhı resmi nikâhtan önce kıyılabilir mi?
+
+Dini açıdan nikâhın şartları yukarıda sayılanlardır; resmi nikâh bu şartlardan biri değildir. Ama Türkiye'de imam nikâhının tek başına hukuki bir sonucu yoktur: kadın miras, nafaka ve diğer haklarını, çocuklar da nesep ve miras haklarını resmi nikâh üzerinden korur. Diyanet'in tavsiyesinin dini nikâhın resmi nikâhtan sonra kıyılması olması bu yüzdendir. Sırayı ailenle ve nikâhı kıyacak imamla önceden konuş.
+
+### Müftülükte nikâh kıyılabilir mi?
+
+Evet. Türkiye'de il ve ilçe müftülükleri de resmi nikâh kıyabilir; bu nikâh belediyede kıyılanla aynı hukuki sonucu doğurur. Gerekli belgeleri ve randevu usulünü başvuracağın müftülükten öğren. Dini nikâh ayrıca, imam huzurunda ve şahitlerle kıyılır.
+
+### Dini nikâhta kaç şahit gerekir, kadın şahit olabilir mi?
+
+Hanefî mezhebinde iki erkek ya da bir erkek ve iki kadın şahit yeterlidir. Şahitlerin Müslüman, ergen ve akıllı olması ve icap ile kabulü birlikte duyması gerekir. Diğer mezheplerin bu konudaki görüşleri için imamına danış.
+
+### Kızın babası razı değilse nikâh olur mu?
+
+Hanefî mezhebinde ergen ve akıllı bir kadının nikâhı velinin izni olmadan da geçerlidir; ancak kadın kendisine denk olmayan biriyle evlenirse velinin itiraz hakkı vardır. Diğer üç mezhepte veli şarttır. Bu, mezheplerin ayrıldığı ve ailenin huzurunu da ilgilendiren bir konudur; böyle bir durumda karar vermeden önce mutlaka bir imama ya da müftülüğe danış. Anne babanın rolü için [Aile ve eş seçimi](/tr/rehber/aile-ve-es-secimi) yazısına bak.
+
+### Boşandıktan sonra ne zaman yeniden nikâh kıyılabilir?
+
+Kadın önce iddetini bekler. İddetin nasıl hesaplandığı ve önceki evliliğin yeni nikâha etkisi [Boşandıktan sonra evlilik](/tr/rehber/bosandiktan-sonra-evlilik) yazısında anlatılıyor.
 
 ## Kısaca
 

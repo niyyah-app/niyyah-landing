@@ -77,11 +77,11 @@ export const articles: GuideArticle[] = [
     key: 'mahrem',
     locale: 'tr',
     slug: 'mahrem-kimdir',
-    title: 'Mahrem kimdir, eş ararken rolü nedir',
+    title: 'Mahrem kimdir: kimler mahremdir, kayınbirader ve kuzen mahrem mi',
     description:
-      'Bir kadın için kimlerin mahrem olduğu, mahremin veliden farkı ve kadın müstakbel eşini tanırken ailenin nasıl yanında olabileceği.',
+      'Bir kadının mahremleri kimlerdir, kayınbirader, kuzen, nişanlı ve süt kardeş mahrem mi, mahremin veliden farkı ve eş ararken mahremin rolü.',
     published: '2026-10-06',
-    updated: '2026-10-06',
+    updated: '2026-11-29',
   },
 
   // ── je li to halal ───────────────────────────────────────
@@ -119,11 +119,11 @@ export const articles: GuideArticle[] = [
     key: 'halal',
     locale: 'tr',
     slug: 'evlilik-uygulamasi-helal-mi',
-    title: 'Uygulama üzerinden eş aramak helal mi?',
+    title: 'İnternetten tanışıp evlenmek helal mi: evlilik uygulamaları ve İslam',
     description:
-      'İslam evlilik niyetiyle tanışmada ne ister, uygulamalar nerede yanılır ve tanışmanın sınırlar içinde kalması için neler olmalıdır.',
+      'İnternetten ya da uygulamadan evlilik için tanışmak günah mı: İslam ne ister, uygulamalar nerede yanılır ve tanışma sınırlar içinde nasıl kalır.',
     published: '2026-10-06',
-    updated: '2026-10-06',
+    updated: '2026-11-29',
   },
 
   // ── pitanja prije braka ──────────────────────────────────
@@ -165,7 +165,7 @@ export const articles: GuideArticle[] = [
     description:
       'Evlilik görüşmesinde ve kız istemede sorulacak sorular; din, çocuk, taşınma, para ve aile hakkında evlilik yolunda konuşulması gerekenler.',
     published: '2026-10-06',
-    updated: '2026-11-16',
+    updated: '2026-11-29',
   },
 
   // ── nikah, traženje, roditelji, mehr ─────────────────────
@@ -204,11 +204,11 @@ export const articles: GuideArticle[] = [
     key: 'nikah',
     locale: 'tr',
     slug: 'nikah-sartlari',
-    title: 'Nikâh şartları: veli, şahitler, mehir ve resmi nikâh',
+    title: 'Nikâh şartları: veli, şahitler, mehir, resmi nikâh ve imam nikâhı',
     description:
-      'Dini nikâhın geçerlilik şartları: icap ve kabul, Hanefî mezhebinde veli, iki şahit, mehir ve Türkiye’de resmi nikâh ile dini nikâhın sırası.',
+      'Dini nikâhın şartları: icap ve kabul, Hanefî mezhebinde veli, iki şahit, mehir; imam nikâhı resmi nikâhtan önce olur mu, müftülükte nikâh.',
     published: '2026-11-16',
-    updated: '2026-11-16',
+    updated: '2026-11-29',
   },
   {
     key: 'trazenje',
@@ -218,7 +218,7 @@ export const articles: GuideArticle[] = [
     description:
       'Müstakbel eşte neye bakılır, hadisler din ve ahlak hakkında ne der, istihare namazı nasıl kılınır ve neden ilk adım niyettir.',
     published: '2026-11-16',
-    updated: '2026-11-16',
+    updated: '2026-11-29',
   },
   {
     key: 'roditelji',
@@ -226,9 +226,9 @@ export const articles: GuideArticle[] = [
     slug: 'aile-ve-es-secimi',
     title: 'Aile ve eş seçimi: anne baba çocuğuna nasıl yardım eder',
     description:
-      'Anne, baba ve veli için: kızınız ya da oğlunuz eş ararken yanında olmak, ama kararı onlara bırakmak. İslam’ın çizdiği çerçeve.',
+      'Anne baba ve veli için: çocuğunuz eş ararken yanında olmak, kararı ona bırakmak, aile istemezse ne olur ve görücü usulünde ailenin rolü.',
     published: '2026-11-16',
-    updated: '2026-11-16',
+    updated: '2026-11-29',
   },
 
   {
@@ -532,11 +532,11 @@ export const articles: GuideArticle[] = [
     key: 'mehr',
     locale: 'tr',
     slug: 'mehir-nedir',
-    title: 'Mehir nedir, ne kadar olur, ne zaman verilir',
+    title: 'Mehir nedir, ne kadar olur, kaç gram altın: İslam\'da mehir',
     description:
       'Kur\'an ve sünnete göre mehir nedir, kime aittir, mehr-i muaccel ve müeccel, Hanefî mezhebinde en az miktar, ölçülülük ve mehrin dini nikâhta söylenmesi.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'provjera',
@@ -884,61 +884,61 @@ export const articles: GuideArticle[] = [
     key: 'mahrem',
     locale: 'ar',
     slug: 'man-huwa-al-mahram',
-    title: 'من هو المحرم وما دوره عند البحث عن شريك الحياة',
+    title: 'من هم محارم المرأة؟ المحرم والوليّ ودوره عند البحث عن شريك الحياة',
     description:
-      'من هم محارم المرأة بالنسب والمصاهرة والرضاع، وما الفرق بين المحرم والوليّ، وكيف يبقى الأهل حاضرين حين تتعرف على خاطب.',
+      'محارم المرأة بالنسب والمصاهرة والرضاع، وهل الخاطب أو زوج الأخت محرم، والفرق بين المحرم والوليّ، وكيف يبقى الأهل حاضرين في التعارف.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'halal',
     locale: 'ar',
     slug: 'hal-tatbiqat-al-zawaj-halal',
-    title: 'هل البحث عن شريك الحياة عبر تطبيق حلال؟',
+    title: 'هل التعارف عبر تطبيقات الزواج حلال؟ حكم التعارف قبل الزواج',
     description:
-      'ماذا يطلب الإسلام من اثنين يتعارفان بنية الزواج، وأين تخطئ التطبيقات، وما الذي يجب أن يتوفر ليبقى التعارف في حدود الشرع.',
+      'حكم التعارف قبل الزواج عبر تطبيق، والفرق بين التعارف والخطبة، والكلام مع الخاطب، وما يجب أن يتوفر ليبقى التعارف في حدود الشرع.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'pitanja',
     locale: 'ar',
     slug: 'asila-qabl-al-zawaj',
-    title: 'أسئلة قبل الزواج: ماذا تسأل قبل أن تقول «نعم»',
+    title: 'أسئلة قبل الزواج: ماذا تسأل الخاطب أو المخطوبة قبل أن تقول «نعم»',
     description:
-      'أسئلة عن الدين والأولاد والسكن والمال والعائلة تستحق أن تُطرح قبل عقد النكاح، وكيف تطرحها دون أن يتحول الحديث إلى استجواب.',
+      'أسئلة عن الدين والأولاد والسكن والمال والعائلة قبل عقد النكاح، وما يُسأل في الرؤية الشرعية، والفحص الطبي، وكيف تسأل دون استجواب.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'nikah',
     locale: 'ar',
     slug: 'shurut-aqd-al-nikah',
-    title: 'شروط عقد النكاح وأركانه في الإسلام',
+    title: 'شروط عقد النكاح وأركانه: الوليّ والشهود والمهر وكتب الكتاب',
     description:
-      'الإيجاب والقبول، ورضا المرأة، والشهود، والوليّ، والمهر: ما يصحّ به عقد النكاح عند المذاهب الأربعة، وما هو سنّة، وأهمية التوثيق.',
+      'الإيجاب والقبول، ورضا المرأة، والشهود، والوليّ، والمهر عند المذاهب الأربعة، والفرق بين الخطبة والعقد، والعقد عبر الإنترنت، والتوثيق.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'trazenje',
     locale: 'ar',
     slug: 'ikhtiyar-al-zawj-fi-al-islam',
-    title: 'كيف تختار شريك الحياة في الإسلام',
+    title: 'كيف تختار شريك الحياة في الإسلام: الدين والخلق والكفاءة والاستخارة',
     description:
-      'النية، والدين والخلق، والكفاءة، وأين تبحث، وصلاة الاستخارة ودعاؤها: توجيه الإسلام لمن يبحث عن زوج أو زوجة.',
+      'النية، وصفات الزوج الصالح والزوجة الصالحة، والكفاءة، وعرض الزواج على رجل صالح، وصلاة الاستخارة ودعاؤها: توجيه الإسلام لمن يبحث عن شريك.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'roditelji',
     locale: 'ar',
     slug: 'dawr-al-walidayn-fi-al-zawaj',
-    title: 'دور الوالدين حين يبحث الأبناء عن شريك الحياة',
+    title: 'دور الوالدين في زواج الأبناء: النصيحة والوليّ ورفض الخاطب',
     description:
-      'للآباء والأمهات: القرار لأبنائكم ودوركم النصيحة والحماية والدعاء. ما ينبغي فعله، وما يُتجنّب، وكيف يكون المحرم إلى جانب ابنتكم.',
+      'للآباء والأمهات: القرار لأبنائكم ودوركم النصيحة والحماية والدعاء. متى يُرفض الخاطب، والسؤال عنه دون غيبة، وكيف يكون المحرم إلى جانب ابنتكم.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'mehr',
@@ -946,9 +946,9 @@ export const articles: GuideArticle[] = [
     slug: 'al-mahr-fi-al-islam',
     title: 'المهر في الإسلام: أحكامه ومقداره والمقدَّم والمؤخَّر',
     description:
-      'ما المهر ولمن هو، والفرق بين المعجَّل والمؤجَّل، وحدّه الأدنى عند المذاهب، ولماذا تدعو السنّة إلى التيسير، وكيف يُسمّى في العقد.',
+      'ما المهر ولمن هو، والمقدَّم والمؤخَّر ومتى يُستحق، وحدّه الأدنى عند المذاهب، والمهر في الخلع، ولماذا تدعو السنّة إلى التيسير.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-29',
   },
   {
     key: 'provjera',
@@ -1084,6 +1084,596 @@ export const articles: GuideArticle[] = [
       'مسلم رشتہ ایپ میں کیا دیکھیں: کون پیغام بھیج سکتا ہے، کیا خاندان شامل ہو سکتا ہے، تصدیق، تصاویر کی پرائیویسی، شکایات، قیمت اور آپ کا ڈیٹا۔',
     published: '2026-11-23',
     updated: '2026-11-23',
+    aboutApp: true,
+  },
+  // ── en, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'en',
+    slug: 'meeting-muslims-for-marriage',
+    title: 'Meeting Muslims for marriage in the UK, US and diaspora: where to look',
+    description:
+      'Meeting Muslims for marriage in the UK, US and abroad: Facebook groups, matchmakers or an app, what to ask early, and how your family can stay beside you.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'prvi-susret',
+    locale: 'en',
+    slug: 'first-meeting-before-marriage',
+    title: 'The first meeting before marriage in Islam: with family, within limits',
+    description:
+      'The first meeting before marriage in Islam: why seeing each other is sunnah, how to arrange it with a mahram and without being alone, what to ask and watch.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'en',
+    slug: 'talking-before-marriage-in-islam',
+    title: 'Talking before marriage in Islam: what is halal and where the line is',
+    description:
+      'Talking and texting before marriage in Islam: the purpose of marriage, a respectful tone, no sweet talk, family beside you, and moving from messages to families.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'en',
+    slug: 'remarriage-after-divorce-in-islam',
+    title: 'Remarriage after divorce in Islam: without shame, with honesty and family',
+    description:
+      "Remarriage after divorce in Islam: examples from the seerah, iddah in the Qur'an, children from a previous marriage, when to tell a future spouse, and family.",
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'en',
+    slug: 'muslim-marriage-scams-and-fake-profiles',
+    title: 'Fake profiles and marriage scams online: how to spot a scammer',
+    description:
+      'How to spot a fake profile or scam when looking for marriage online: requests for money, urgency, avoiding video and family. What never to send and what to do.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'en',
+    slug: 'how-to-write-a-muslim-marriage-profile',
+    title: 'How to write a Muslim marriage profile: what to say and what to avoid',
+    description:
+      'How to write a Muslim marriage profile: honest photos, a short bio, clarity on prayer, children, moving and a previous marriage, and what to leave out.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'en',
+    slug: 'muslim-marriage-in-germany-and-austria',
+    title: 'Meeting Muslims for marriage in Germany and Austria: a spouse abroad',
+    description:
+      'Finding a Muslim spouse in Germany, Austria and Switzerland: where to look, what to ask before marriage, nikah and civil marriage, and how to involve family.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  // ── de, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'de',
+    slug: 'muslimische-partnersuche-fuer-die-ehe',
+    title: 'Muslimische Partnersuche für die Ehe: wo suchen und worauf achten',
+    description:
+      'Muslimische Partnersuche zum Heiraten: Gruppen, Anzeigen oder App, was man früh fragen sollte und wie die Familie zwischen hier und Herkunftsland dabei ist.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'prvi-susret',
+    locale: 'de',
+    slug: 'erstes-treffen-vor-der-ehe',
+    title: 'Das erste Treffen vor der Ehe: mit der Familie und in den Grenzen',
+    description:
+      'Das erste Treffen vor der Ehe im Islam: warum das Sehen Sunna ist, wie man es mit Mahram und ohne Alleinsein gestaltet, was absprechen, fragen und beachten.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'de',
+    slug: 'chatten-vor-der-ehe-im-islam',
+    title: 'Chatten vor der Ehe im Islam: was halal ist und wo die Grenze liegt',
+    description:
+      'Schreiben vor der Ehe im Islam: Zweck Ehe, ernster Ton, kein Umwerben, die Familie weiß Bescheid, und wie aus Nachrichten ein Familientreffen wird.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'de',
+    slug: 'wieder-heiraten-nach-scheidung-im-islam',
+    title: 'Wieder heiraten nach der Scheidung im Islam: ohne Scham, mit Ehrlichkeit',
+    description:
+      'Wieder heiraten nach der Scheidung im Islam: Beispiele aus der Sira, die Iddah nach dem Koran, Kinder aus der früheren Ehe und wann man es dem Partner sagt.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'de',
+    slug: 'fake-profile-und-love-scam',
+    title: 'Fake-Profile und Love Scamming erkennen: Betrug bei der Partnersuche',
+    description:
+      'Fake-Profile und Love Scam bei der Partnersuche im Internet erkennen: Bitte um Geld, Zeitdruck, kein Video, keine Familie. Was du nie schickst und was du tust.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'de',
+    slug: 'heiratsprofil-schreiben',
+    title: 'Heiratsprofil schreiben: was du über dich schreibst und was du vermeidest',
+    description:
+      'Ein Profil für die Ehe schreiben: ehrliche Fotos, kurzer Text, klar zu Gebet, Kindern, Umzug und früherer Ehe. Was über dich hineingehört und was nicht.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'de',
+    slug: 'muslime-kennenlernen-in-deutschland-und-oesterreich',
+    title: 'Muslime kennenlernen in Deutschland und Österreich: heiraten zwischen zwei Welten',
+    description:
+      'Muslime zum Heiraten kennenlernen in Deutschland, Österreich und der Schweiz: wo suchen, was fragen, Nikah und Standesamt, und die Familie im Herkunftsland.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  // ── tr, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'tr',
+    slug: 'evlilik-icin-tanisma',
+    title: 'Evlilik için tanışma: Türkiye\'de ve gurbette eş nerede aranır',
+    description:
+      'Evlilik için tanışma Türkiye\'de ve gurbette: gruplar, evlilik siteleri ya da uygulama, erken neler sorulur ve aile bu yolda nasıl yanında olabilir.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'tr',
+    slug: 'evlilik-oncesi-mesajlasma',
+    title: 'Evlilik öncesi mesajlaşma: İslam\'da sınır nerede',
+    description:
+      'Evlenmeden önce mesajlaşmak caiz mi: amaç evlilik, edepli üslup, kur yapmadan, aile haberdar, ve yazışmadan ailelerin tanışmasına nasıl geçilir.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'tr',
+    slug: 'bosandiktan-sonra-evlilik',
+    title: 'Boşandıktan sonra evlilik: İslam\'da utanmadan, dürüstçe ve aileyle',
+    description:
+      'Boşandıktan sonra yeniden evlenmek: siyerden örnekler, Kur\'an\'a göre iddet, önceki evlilikten çocuklar, müstakbel eşe ne zaman söylenir, aile nasıl dahil edilir.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'tr',
+    slug: 'sahte-profil-ve-evlilik-dolandiriciligi',
+    title: 'Sahte profiller ve evlilik vaadiyle dolandırıcılık: nasıl anlaşılır',
+    description:
+      'İnternette sahte profil ve evlilik vaadiyle dolandırıcılık nasıl anlaşılır: para istemek, acele, kameradan ve aileden kaçmak. Ne asla gönderilmez, ne yapılır.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'tr',
+    slug: 'evlilik-profili-nasil-yazilir',
+    title: 'Evlilik profili nasıl yazılır: kendini anlatmak ve kaçınılacaklar',
+    description:
+      'Evlilik profili nasıl yazılır: dürüst fotoğraflar, kısa bir tanıtım, namaz, çocuk, taşınma ve önceki evlilik hakkında açıklık. Neler yazılır, nelerden kaçınılır.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'tr',
+    slug: 'almanya-ve-avusturyada-evlilik-icin-tanisma',
+    title: 'Almanya ve Avusturya\'da evlilik için tanışma: gurbette Müslüman eş',
+    description:
+      'Almanya, Avusturya ve İsviçre\'deki Türkler ve Müslümanlar için evlilik: nerede aranır, neler sorulur, dini ve resmi nikâh, ve Türkiye\'deki aile nasıl dahil olur.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  // ── ar, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'ar',
+    slug: 'al-taaruf-bi-hadaf-al-zawaj',
+    title: 'التعارف بهدف الزواج في الخليج والغربة: أين تبحث وما الذي تنتبه إليه',
+    description:
+      'التعارف بهدف الزواج اليوم: مجموعات فيسبوك والخطّابات ومواقع الزواج أم تطبيق، وما تسأل عنه مبكرًا، وكيف يبقى الأهل إلى جانبك.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'prvi-susret',
+    locale: 'ar',
+    slug: 'al-ruya-al-shariyya',
+    title: 'الرؤية الشرعية: كيف يكون اللقاء الأول قبل الزواج بحضور الأهل',
+    description:
+      'الرؤية الشرعية سنّة: كيف يُرتَّب اللقاء الأول بين الخاطب والمخطوبة بحضور المحرم وبلا خلوة، وما يُتفق عليه، وما يُسأل عنه ويُنظر إليه.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'ar',
+    slug: 'al-murasala-qabl-al-zawaj',
+    title: 'حكم المراسلة مع الخاطب قبل الزواج: أين الحدود',
+    description:
+      'الكلام والمراسلة قبل الزواج في حدود الشرع: الغاية هي الزواج، ونبرة جادة بلا غزل، والأهل على علم، ومن الرسائل إلى لقاء العائلتين.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'ar',
+    slug: 'al-zawaj-baad-al-talaq',
+    title: 'الزواج بعد الطلاق في الإسلام: بلا خجل، بصدق وبحضور الأهل',
+    description:
+      'الزواج بعد الطلاق: أمثلة من السيرة، والعدّة في القرآن، والأولاد من الزواج السابق، ومتى تخبر الطرف الآخر، وكيف تُشرك أهلك.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'ar',
+    slug: 'al-hisabat-al-wahmiya-wa-al-ihtiyal',
+    title: 'الحسابات الوهمية والاحتيال في مواقع الزواج: كيف تكشف المحتال',
+    description:
+      'كيف تكشف الحساب الوهمي والاحتيال في التعارف عبر الإنترنت: طلب المال، والاستعجال، والهروب من الفيديو والأهل. وما لا ترسله أبدًا.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'ar',
+    slug: 'kayfa-taktub-malaf-al-zawaj',
+    title: 'كيف تكتب ملفك الشخصي للزواج: ماذا تكتب عن نفسك وما الذي تتجنبه',
+    description:
+      'كيف تكتب ملف الزواج: صور صادقة، ونبذة قصيرة، ووضوح في الصلاة والأولاد والانتقال والزواج السابق، وما الذي تتجنبه في النبذة.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'ar',
+    slug: 'al-zawaj-fi-almaniya-wa-al-nimsa',
+    title: 'الزواج للمسلمين في ألمانيا والنمسا: البحث عن شريك الحياة في الغربة',
+    description:
+      'للمسلمين العرب في ألمانيا والنمسا وسويسرا: أين تبحث عن شريك الحياة، وما تسأل عنه، وعقد النكاح والزواج المدني، وكيف تُشرك أهلك.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  // ── id, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'id',
+    slug: 'cari-jodoh-untuk-menikah',
+    title: 'Cari jodoh untuk menikah di Indonesia dan perantauan: di mana mencari, apa yang dijaga',
+    description:
+      'Cari jodoh Muslim untuk menikah di Indonesia dan perantauan: grup, biro jodoh, atau aplikasi, apa yang ditanyakan sejak awal, dan peran keluarga.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'prvi-susret',
+    locale: 'id',
+    slug: 'nazhar-pertemuan-pertama-sebelum-menikah',
+    title: 'Nazhar: pertemuan pertama sebelum menikah, bersama keluarga dan dalam batas',
+    description:
+      'Nazhar dalam ta\'aruf: mengapa melihat calon pasangan itu sunnah, cara mengaturnya bersama mahram tanpa khalwat, dan apa yang ditanyakan dan diperhatikan.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'id',
+    slug: 'hukum-chatting-sebelum-menikah',
+    title: 'Hukum chatting dengan calon sebelum menikah: apa yang boleh dan di mana batasnya',
+    description:
+      'Chatting sebelum menikah dan batas syariatnya: niat menikah, nada yang sopan, tanpa rayuan, keluarga ikut tahu, dan cara melangkah dari pesan ke pertemuan keluarga.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'id',
+    slug: 'menikah-lagi-setelah-cerai',
+    title: 'Menikah lagi setelah cerai dalam Islam: tanpa malu, dengan jujur dan bersama keluarga',
+    description:
+      'Menikah lagi setelah cerai: teladan dari sirah, masa iddah menurut Al-Qur\'an, anak dari pernikahan sebelumnya, kapan memberi tahu calon, dan peran keluarga.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'id',
+    slug: 'penipuan-taaruf-online',
+    title: 'Profil palsu dan penipuan ta\'aruf online: cara mengenali penipu',
+    description:
+      'Cara mengenali profil palsu dan love scam saat ta\'aruf online: minta uang, terburu-buru, menghindari video dan keluarga. Apa yang tak boleh dikirim dan langkahnya.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'id',
+    slug: 'cara-menulis-profil-taaruf',
+    title: 'Cara menulis profil ta\'aruf: apa yang ditulis tentang diri sendiri dan apa yang dihindari',
+    description:
+      'Cara menulis profil ta\'aruf: foto yang jujur, deskripsi singkat, jelas soal shalat, anak, pindah, dan pernikahan sebelumnya, serta apa yang sebaiknya dihindari.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'id',
+    slug: 'cari-jodoh-muslim-di-jerman-dan-austria',
+    title: 'Mencari jodoh Muslim di Jerman dan Austria: menikah di perantauan',
+    description:
+      'Cari jodoh untuk Muslim Indonesia di Jerman dan Austria: di mana mencari, pertanyaan sebelum menikah, nikah agama dan Standesamt, dan cara melibatkan keluarga.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  // ── ms, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'ms',
+    slug: 'cari-jodoh-untuk-berkahwin',
+    title: 'Mencari jodoh untuk berkahwin: di mana mencari dan apa yang perlu diberi perhatian',
+    description:
+      'Cari jodoh untuk berkahwin di Malaysia, Singapura, Brunei dan perantauan: kumpulan Facebook, iklan atau aplikasi, soalan awal, dan keluarga di sisi kamu.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'prvi-susret',
+    locale: 'ms',
+    slug: 'pertemuan-pertama-sebelum-nikah',
+    title: 'Pertemuan pertama sebelum nikah: cara mengaturnya bersama keluarga dan dalam batas',
+    description:
+      'Pertemuan pertama sebelum nikah dalam Islam: mengapa melihat bakal pasangan itu sunnah, tanpa khalwat, bersama mahram, apa yang dipersetujui dan diperhatikan.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'ms',
+    slug: 'berbalas-mesej-sebelum-kahwin',
+    title: 'Berbalas mesej sebelum kahwin: apa yang halal dan di mana batasnya',
+    description:
+      'Chatting dan berbalas mesej sebelum kahwin: niat berkahwin, nada yang sopan, tanpa rayuan, keluarga tahu, dan cara beralih daripada mesej kepada keluarga.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'ms',
+    slug: 'berkahwin-semula-selepas-bercerai',
+    title: 'Berkahwin semula selepas bercerai dalam Islam: tanpa malu, dengan jujur dan bersama keluarga',
+    description:
+      'Berkahwin semula selepas bercerai: contoh daripada sirah, iddah menurut Al-Quran, anak daripada perkahwinan terdahulu, bila memberitahu, dan peranan keluarga.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'ms',
+    slug: 'profil-palsu-dan-scam-cinta',
+    title: 'Profil palsu dan scam cinta: cara mengenal pasti penipu ketika mencari jodoh',
+    description:
+      'Cara mengenal profil palsu dan scam cinta ketika mencari jodoh di internet: minta wang, desakan, lari dari video dan keluarga. Apa yang jangan dihantar.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'ms',
+    slug: 'cara-menulis-profil-mencari-jodoh',
+    title: 'Cara menulis profil untuk mencari jodoh: apa yang ditulis dan apa yang dielakkan',
+    description:
+      'Cara menulis profil cari jodoh: gambar yang jujur, penerangan ringkas, jelas tentang solat, anak, berpindah dan perkahwinan terdahulu, dan apa yang dielakkan.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'ms',
+    slug: 'mencari-jodoh-di-jerman-dan-austria',
+    title: 'Mencari jodoh Muslim di Jerman dan Austria: berkahwin di perantauan',
+    description:
+      'Mencari jodoh bagi Muslim Malaysia, Singapura dan Brunei di Jerman dan Austria: di mana mencari, soalan sebelum berkahwin, nikah dan Standesamt, peranan keluarga.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  // ── fr, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'fr',
+    slug: 'rencontre-musulmane-pour-le-mariage',
+    title: 'Rencontre musulmane pour le mariage : où chercher et à quoi faire attention',
+    description:
+      'Rencontre musulmane en vue du mariage, en Europe ou au pays : groupes, annonces ou application, quoi demander tôt et comment garder ta famille près de toi.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'prvi-susret',
+    locale: 'fr',
+    slug: 'premiere-rencontre-avant-le-mariage',
+    title: 'Première rencontre avant le mariage : avec la famille et dans les limites',
+    description:
+      'Première rencontre avant le mariage en islam : pourquoi se voir est une sunna, l’organiser avec un mahram et sans isolement, quoi convenir et observer.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'fr',
+    slug: 'discuter-avant-le-mariage-en-islam',
+    title: 'Discuter avant le mariage en islam : ce qui est halal et où est la limite',
+    description:
+      'Discuter avant le mariage dans les limites du halal : le but du mariage, un ton pudique, sans séduction, la famille au courant, puis les familles se parlent.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'fr',
+    slug: 'se-remarier-apres-un-divorce-en-islam',
+    title: 'Se remarier après un divorce en islam : sans honte, avec sincérité et la famille',
+    description:
+      'Se remarier après un divorce en islam : exemples de la sîra, la ‘idda selon le Coran, les enfants d’un premier mariage, quand le dire, la famille.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'fr',
+    slug: 'faux-profils-et-arnaques-sentimentales',
+    title: 'Faux profils et arnaques sentimentales : comment reconnaître un arnaqueur',
+    description:
+      'Reconnaître un faux profil et une arnaque sentimentale : argent demandé, urgence, fuite de la vidéo et de la famille. Ce qu’il ne faut jamais envoyer.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'fr',
+    slug: 'ecrire-son-profil-pour-le-mariage',
+    title: 'Comment écrire son profil pour le mariage : quoi dire de soi et quoi éviter',
+    description:
+      'Écrire son profil pour le mariage : photos sincères, courte description, être clair sur la prière, les enfants, le déménagement et un premier mariage.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'fr',
+    slug: 'rencontre-musulmane-en-allemagne-et-en-autriche',
+    title: 'Rencontre musulmane en Allemagne et en Autriche : se marier loin du pays',
+    description:
+      'Trouver un conjoint musulman en Allemagne, en Autriche ou en Suisse : où chercher, quoi se demander, nikah et mariage civil, et la famille restée au pays.',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  // ── ur, 29.11.2026 (prijevod vodiča koji su bili samo na bs) ──
+  {
+    key: 'upoznavanje',
+    locale: 'ur',
+    slug: 'online-rishta-pakistan-aur-overseas',
+    title: 'آن لائن رشتہ: پاکستان اور بیرونِ ملک رشتہ کہاں ڈھونڈیں اور کن باتوں کا خیال رکھیں',
+    description:
+      'پاکستان، برطانیہ اور خلیج میں رشتے کی تلاش: فیس بک گروپس، ضرورتِ رشتہ اشتہار یا ایپ، شروع میں کیا پوچھیں اور خاندان کیسے ساتھ رہے۔',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'prvi-susret',
+    locale: 'ur',
+    slug: 'rishte-se-pehle-pehli-mulaqat',
+    title: 'رشتے کی پہلی ملاقات: خاندان کے ساتھ اور حدود میں کیسے ہو',
+    description:
+      'نکاح سے پہلے پہلی ملاقات: رشتہ دیکھنا سنت کیوں ہے، محرم کے ساتھ اور خلوت کے بغیر اسے کیسے طے کریں، کیا طے کریں، کیا پوچھیں اور کیا دیکھیں۔',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'dopisivanje',
+    locale: 'ur',
+    slug: 'shadi-se-pehle-baat-cheet',
+    title: 'شادی سے پہلے بات چیت: کیا جائز ہے اور حد کہاں ہے',
+    description:
+      'شادی سے پہلے میسجنگ اور حلال حدود: نکاح کا مقصد، مہذب لہجہ، عشق بازی سے پرہیز، خاندان کی موجودگی، اور پیغامات سے خاندانوں کی ملاقات تک۔',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'nakon-razvoda',
+    locale: 'ur',
+    slug: 'talaq-ke-baad-doosri-shadi',
+    title: 'طلاق کے بعد دوسری شادی: شرمندگی کے بغیر، سچائی اور خاندان کے ساتھ',
+    description:
+      'اسلام میں طلاق کے بعد دوسری شادی: سیرت سے مثالیں، قرآن میں عدت، پہلے نکاح سے بچے، ہونے والے شریکِ حیات کو کب بتائیں اور خاندان کو کیسے شامل کریں۔',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+  },
+  {
+    key: 'prevare',
+    locale: 'ur',
+    slug: 'jaali-profile-aur-rishta-fraud',
+    title: 'جعلی پروفائل اور آن لائن رشتے میں دھوکہ: فراڈ کرنے والے کو کیسے پہچانیں',
+    description:
+      'آن لائن رشتے میں جعلی پروفائل اور فراڈ کیسے پہچانیں: پیسوں کا مطالبہ، جلد بازی، ویڈیو اور خاندان سے گریز۔ کیا کبھی نہ بھیجیں اور کیا کریں۔',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'profil',
+    locale: 'ur',
+    slug: 'rishta-profile-kaise-likhein',
+    title: 'رشتے کے لیے پروفائل کیسے لکھیں: اپنے بارے میں کیا لکھیں اور کس سے بچیں',
+    description:
+      'رشتہ پروفائل کیسے لکھیں: سچی تصاویر، مختصر تعارف، نماز، بچوں، منتقلی اور پہلے نکاح کے بارے میں وضاحت۔ کیا لکھیں اور تعارف میں کس سے بچیں۔',
+    published: '2026-11-29',
+    updated: '2026-11-29',
+    aboutApp: true,
+  },
+  {
+    key: 'dijaspora',
+    locale: 'ur',
+    slug: 'germany-austria-mein-muslim-rishta',
+    title: 'جرمنی اور آسٹریا میں مسلم رشتہ: بیرونِ ملک پاکستانیوں کے لیے شادی',
+    description:
+      'جرمنی، آسٹریا اور سوئٹزرلینڈ میں پاکستانیوں کے لیے رشتہ: کہاں تلاش کریں، شادی سے پہلے کیا پوچھیں، نکاح اور سول میرج، اور خاندان کو کیسے شامل کریں۔',
+    published: '2026-11-29',
+    updated: '2026-11-29',
     aboutApp: true,
   },
 ]

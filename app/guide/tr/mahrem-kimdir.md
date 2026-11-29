@@ -70,7 +70,29 @@ Niyyah'ta bu şöyle işler:
 2. En çok üç kişiyi davet eder: babası, kardeşi, amcası, dayısı, velisi ya da başka bir mahremi. Davet e-postayla gelir, mahrem onu uygulamada kabul eder.
 3. Mahrem, **Mahrem portalında** onun sohbetlerini ve eşleşmelerini görür. Sadece okur: portaldan yazamaz ve tanışma özelliklerini kullanmaz.
 
-Bir mahrem birden fazla kişiyi gözetebilir; örneğin bir baba iki kızını. Bu özellik kadın profillerinde vardır ve ücretsizdir. Uygulama veliye de izin verir, çünkü her kız kardeşin yanında bir babası ya da ağabeyi yoktur; fıkhî anlamda mahrem olmayan bir velinin görevi de aynıdır — konuşmanın gizli kalmaması. Daha fazlası için [Niyyah sayfasındaki mahrem bölümüne](/tr#mahrem) bak.
+Bir mahrem birden fazla kişiyi gözetebilir; örneğin bir baba iki kızını. Bu özellik kadın profillerinde vardır ve ücretsizdir. Uygulama veliye de izin verir, çünkü her kız kardeşin yanında bir babası ya da ağabeyi yoktur; fıkhî anlamda mahrem olmayan bir velinin görevi de aynıdır — konuşmanın gizli kalmaması. Daha fazlası için [Niyyah sayfasındaki mahrem bölümüne](/tr#mahrem), adım adım nasıl işlediği için [Sohbette aile](/tr/rehber/uygulamada-aile-ve-mahrem) yazısına bak. Mahrem aynı zamanda sahte profillere ve dolandırıcılara karşı da bir korumadır; bkz. [Sahte profiller ve evlilik vaadiyle dolandırıcılık](/tr/rehber/sahte-profil-ve-evlilik-dolandiriciligi).
+
+## Sık sorulan sorular
+
+### Kayınbirader mahrem mi?
+
+Hayır. Kocanın erkek kardeşi, kadının hiçbir zaman evlenemeyeceği biri değildir; bu yüzden mahrem sayılmaz. Peygamber Efendimizin „kayın ölümdür" uyarısı da tam bu yakınlık için yapılmıştır. Aynı şey eniştesi, yani kız kardeşinin kocası için de geçerlidir.
+
+### Kuzenler, yani amca, dayı, hala ve teyze çocukları mahrem mi?
+
+Hayır. Kur'an'daki evlenilmesi haram olanlar listesinde (Nisâ, 4:23) kuzenler yoktur; bu yüzden onlarla evlenmek helaldir ve mahrem değillerdir. Ömür boyu birlikte büyümüş olmak bunu değiştirmez.
+
+### Üvey baba ve kayınpeder mahrem mi?
+
+Kayınpeder, yani kocanın babası, evlilik yoluyla kalıcı mahremdir. Üvey baba, yani annenin kocası, annenle evliliği fiilen gerçekleşmişse mahremdir. Üvey ağabey ya da üvey kardeş gibi, aynı anne ya da babadan olmayan kişiler ise mahrem değildir.
+
+### Nişanlı mahrem mi, nişanlıyla baş başa kalınabilir mi?
+
+Nişanlı nikâha kadar mahrem değildir. Söz ve nişan bir vaattir, nikâh değil; bu yüzden halvet yasağı nişanlılar için de geçerlidir. Nişan döneminde nasıl yazışılacağı için [Evlilik öncesi mesajlaşma](/tr/rehber/evlilik-oncesi-mesajlasma), söz ve nişanın nikâhtan farkı için [Kız isteme nasıl olur](/tr/rehber/kiz-isteme) yazısına bak.
+
+### Süt kardeş kimdir, mahrem olur mu?
+
+Bebekken aynı kadından süt emen iki kişi süt kardeş olur ve kan kardeşleri gibi birbirine mahremdir. Kaç kez emmenin süt kardeşliği doğurduğu konusunda mezhepler ayrılır; kendi durumun için bir imama ya da müftülüğe danış.
 
 ## Kısaca
 

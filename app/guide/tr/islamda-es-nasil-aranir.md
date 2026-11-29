@@ -31,7 +31,7 @@ Yeni tanıdığın birinde din ve ahlakı nasıl fark edersin:
 
 ## Nerede aranır
 
-Tarih boyunca Müslümanlar birileri aracılığıyla tanışmıştır: aile, akrabalar, cami cemaati, arkadaşlar. Görücü usulü bugün de işler, ama çevre çoğu zaman dardır, özellikle gurbette, ve baskı büyük olabilir.
+Tarih boyunca Müslümanlar birileri aracılığıyla tanışmıştır: aile, akrabalar, cami cemaati, arkadaşlar. Görücü usulü bugün de işler, ama çevre çoğu zaman dardır, özellikle gurbette, ve baskı büyük olabilir. Almanya ve Avusturya'da yaşayanlar için [Almanya ve Avusturya'da evlilik için tanışma](/tr/rehber/almanya-ve-avusturyada-evlilik-icin-tanisma) yazısı gurbete özgü soruları ele alır.
 
 Bu yüzden bugün birçok kişi uygulamalar üzerinden de arıyor. Sınırlar açık olduğu sürece bu uygun olabilir: evlilik niyeti, halvet olmadan, aile yanında. Ayrıntılar için [Uygulama üzerinden eş aramak helal mi?](/tr/rehber/evlilik-uygulamasi-helal-mi) yazısına bak.
 
@@ -61,6 +61,28 @@ Bu duayı erkekler de kadınlar da her zaman okur; özellikle secdede ve gecenin
 ## Sabır
 
 Kimi çabuk bulur, kimine yıllar gerekir. İkisi de insanın değerinin ölçüsü değildir. Sana düşen niyetle aramak, dürüst olmak, kendini korumak ve dua etmektir. Sonuç Allah'tandır.
+
+## Sık sorulan sorular
+
+### Eş seçiminde ilk neye bakılmalı?
+
+Hadislerin gösterdiği ölçü din ve ahlaktır; güzellik, mal ve soy yasak değildir ama sonra gelir. Pratikte bu, birinin namazına, dürüstlüğüne, anne babasına ve başkalarına nasıl davrandığına bakmak demektir. Hangi soruların bunu ortaya çıkardığı [Evlilik öncesi sorulacak sorular](/tr/rehber/evlilik-oncesi-sorulacak-sorular) yazısında.
+
+### Görücü usulü mü, tanışarak evlenmek mi daha doğru?
+
+İslam belli bir yolu şart koşmaz; şart koştuğu, yolun sınırlarıdır: evlilik niyeti, halvet olmaması, kızın rızası ve ailenin dahil olması. Görücü usulü de, bir tanıdık aracılığıyla ya da bir uygulamada tanışmak da bu sınırlar içinde kalabilir veya dışına çıkabilir. Görüşmenin nasıl yapıldığı için [Evlilik görüşmesi](/tr/rehber/evlilik-gorusmesi), farklı yolların karşılaştırması için [Evlilik için tanışma](/tr/rehber/evlilik-icin-tanisma) yazısına bak.
+
+### İstihare kaç kez yapılır, rüya görmek gerekir mi?
+
+İstihare bir kez kılınabilir; bazı âlimler, içinde bir netlik oluşmazsa birkaç kez tekrarlanabileceğini söyler. Rüya görmek şart değildir. Yukarıda anlatıldığı gibi istihare bir işaret beklemek değil, kararı Allah'a havale etmek ve sonra işlerin nasıl geliştiğine bakmaktır.
+
+### Kısmet ne zaman çıkar, geç kaldım mı?
+
+Bunu kimse bilemez ve geç evlenmek bir eksiklik değildir. Sana düşen sebeplere sarılmaktır: niyetle aramak, ailene söylemek, insanlara kendini doğru tanıtmak ve dua etmek. Profilini nasıl yazacağın için [Evlilik profili nasıl yazılır](/tr/rehber/evlilik-profili-nasil-yazilir) yazısı yardımcı olabilir.
+
+### Daha önce evlenmiş biriyle evlenmek uygun mu?
+
+Evet. Peygamber Efendimizin hanımlarının çoğu daha önce evlenmişti ve sahabe de buna olağan bakardı. Konuya ayrıca [Boşandıktan sonra evlilik](/tr/rehber/bosandiktan-sonra-evlilik) yazısında değindik.
 
 ## Kısaca
 

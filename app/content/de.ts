@@ -2,7 +2,7 @@ import type { Copy } from './bs'
 
 export const de: Copy = {
   meta: {
-    title: 'Niyyah — Muslimische Partnersuche für die Ehe, halal',
+    title: 'Niyyah Marriage — Muslimische Heirats-App für die Ehe, halal',
     description:
       'Die halal App für Muslime, die heiraten möchten: ein Gespräch erst bei gegenseitigem Interesse, ein Mahram kann dabei sein, moderierte Gemeinschaft. Kostenlose Anmeldung.',
     ogAlt: 'Niyyah: Ehe, mit Absicht gesucht.',

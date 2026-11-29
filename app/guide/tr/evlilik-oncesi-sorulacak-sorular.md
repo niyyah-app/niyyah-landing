@@ -100,6 +100,32 @@ Ortak hayatı ya da çocukları etkileyecek kronik bir hastalık veya durum vars
 - **Bir mahrem yanında olsun.** Ciddi konuşmalar açık olduğunda daha kolaydır ve aile, aşık gözün görmediğini çoğu zaman fark eder. Bkz. [Mahrem kimdir](/tr/rehber/mahrem-kimdir).
 - **Anlaşmazlıktan kaçma.** Temel bir konuda anlaşamıyorsanız bu bir cevaptır, başarısızlık değil.
 
+## Önceki evlilik ve gurbet
+
+Biriniz daha önce evlendiyse ya da önceki evlilikten çocuğu varsa, konuşulacak ayrı sorular vardır: çocuklar kiminle yaşıyor, yeni eşin onların hayatındaki yeri ne olacak. Bunları [Boşandıktan sonra evlilik](/tr/rehber/bosandiktan-sonra-evlilik) yazısında topladık. Biriniz Türkiye'de, diğeriniz Almanya'da ya da Avusturya'daysa, ülke, dil, oturum ve dönüş soruları için [Almanya ve Avusturya'da evlilik için tanışma](/tr/rehber/almanya-ve-avusturyada-evlilik-icin-tanisma) yazısına bak.
+
+## Sık sorulan sorular
+
+### İlk görüşmede neler konuşulmaz?
+
+İlk görüşme bir sorgu değildir. Maaş, mal mülk, geçmiş ilişkiler ve aileler hakkında ayrıntılı sorular genellikle yersiz kaçar. Geçmiş günahları sormak da İslam'ın istediği bir şey değildir. Niyeti, hayata ve dine bakışı ve evlilikten beklentiyi anlamak yeterlidir; gerisi sonraki görüşmelere kalır.
+
+### Kız tarafı erkeğe neler sorar?
+
+Aileler genellikle işini, nerede oturulacağını, ailesini, namazını ve evlilik için ne zaman düşündüğünü sorar. Kızın kendisinin sormak isteyebileceği sorular ise yukarıdaki başlıklardadır: din, çocuklar, nerede yaşanacağı, para ve aile. Kız istemede ailelerin neler konuştuğu [Kız isteme nasıl olur](/tr/rehber/kiz-isteme) yazısında anlatılıyor.
+
+### Erkek tarafı kıza neler sorar?
+
+Aynı temel konular: dine bakışı, tesettür, çalışma hayatı, çocuklar ve nerede yaşamak istediği. Burada önemli olan soruların iki yönlü olması ve kızın da aynı rahatlıkla sorabilmesidir.
+
+### Kaç görüşme yeterli?
+
+Bir sayı yoktur. Bazıları iki üç görüşmede karar verir, bazılarının daha fazla zamana ihtiyacı olur. Önemli olan, temel sorularda cevap alınıp alınmadığı ve ailelerin dahil olup olmadığıdır. Görüşmeler aylarca sürüp bir adım atılmıyorsa, nedenini konuşmaya değer.
+
+### Evlilik öncesi bu soruları mesajla sormak uygun mu?
+
+Evet; bugün birçok çift ilk soruları mesajla konuşur. Ama yazışmanın da sınırları vardır: konu birlikte kurulacak hayattır, üslup edeplidir ve aile haberdardır. Ayrıntılar için [Evlilik öncesi mesajlaşma](/tr/rehber/evlilik-oncesi-mesajlasma).
+
 ## Niyyah önemli olanı önce sormana nasıl yardım eder
 
 Niyyah'taki bir profil bu soruların birçoğunu zaten cevaplar: dinle ilişki, namaz, mezhep, tesettür, evlilik için zaman çizelgesi, taşınma ve çocuklar. **Durumlar**, birinin evlilik, iletişim, anlaşmazlık çözme, aile, din, para ve ebeveynlik hakkında nasıl düşündüğünü gösterir.

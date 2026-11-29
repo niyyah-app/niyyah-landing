@@ -2,7 +2,7 @@ import type { Copy } from './bs'
 
 export const tr: Copy = {
   meta: {
-    title: 'Niyyah — Helal evlilik uygulaması: Müslüman eş bul',
+    title: 'Niyyah Marriage — Helal evlilik uygulaması: Müslüman eş bul',
     description:
       'Evlilik arayan Müslümanlar için helal uygulama: sohbet karşılıklı ilgiyle açılır, sohbette mahrem bulunabilir, topluluk denetlenir. Ücretsiz kayıt.',
     ogAlt: 'Niyyah: Niyetle aranan evlilik.',

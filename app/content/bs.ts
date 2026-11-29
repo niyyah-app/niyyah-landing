@@ -1,7 +1,7 @@
 // Izvor istine za tekst je CLAUDE.md. Ne dodavati tvrdnje koje tamo nisu provjerene.
 export const bs = {
   meta: {
-    title: 'Niyyah — Upoznavanje za brak za muslimane u BiH i dijaspori',
+    title: 'Niyyah Marriage — halal aplikacija za brak za muslimane u BiH i dijaspori',
     description:
       'Halal upoznavanje za brak za muslimane i muslimanke: razgovor tek na obostrani interes, mahrem može biti u razgovoru, zajednica je moderirana. Besplatna registracija.',
     ogAlt: 'Niyyah: Brak, tražen s namjerom.',

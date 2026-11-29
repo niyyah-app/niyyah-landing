@@ -63,6 +63,28 @@ Türkiye'de resmi nikâhta mehir sorulmaz; mehir dini nikâhta konuşulur. İmam
 
 Mehir nikâhta hiç söylenmezse nikâh yine geçerlidir ve kadın, kendisi gibi kadınlara verilen mehre (mehr-i misil) hak kazanır. Bu, mehir belirlenmeden önce gerçekleşen boşanmadan söz eden ayetten de anlaşılır (Bakara, 2:236). Evlilik fiilen başlamadan boşanma olursa ve mehir belirlenmişse, kadın onun yarısını alır (Bakara, 2:237).
 
+## Sık sorulan sorular
+
+### Mehir kaç gram altın olmalı?
+
+Dinin belirlediği bir gram ya da adet yoktur. Hanefî mezhebinde alt sınır on dirhem gümüşün değeridir, üst sınır ise yoktur. Türkiye'de mehrin altın olarak, örneğin belli sayıda Cumhuriyet altını ya da belli gram altın olarak belirlenmesi bir örftür. Ölçü, kocanın gerçekten verebileceği ve kadının razı olduğu miktardır; sünnet ise ölçülülüğü tavsiye eder.
+
+### Mehir boşanınca verilir mi?
+
+Mehir nikâhla birlikte kocanın borcu olur. Peşin kısmı nikâhta ya da hemen sonrasında verilir. Ertelenmiş kısmı için bir vade belirlenmemişse, Hanefî mezhebinde en geç boşanmada ya da eşlerden birinin vefatında ödenir. Evlilik fiilen başlamadan boşanma olursa, belirlenmiş mehrin yarısı verilir (Bakara, 2:237).
+
+### Kadın mehrinden vazgeçebilir mi?
+
+Evet, ama yalnızca kendi gönül rızasıyla (Nisâ, 4:4). Mehrin tamamını ya da bir kısmını bağışlayabilir. Baskıyla, utandırarak ya da „zaten aile olduk" denilerek alınan bir vazgeçme, ayetin kastettiği gönül rızası değildir.
+
+### Takılar, nişan yüzüğü ya da başlık parası mehir sayılır mı?
+
+Kendiliğinden hayır. Kız istemede ve düğünde takılan takılar ve hediyeler örftür; başlık parası ise kızın ailesine verilir ve mehirle karıştırılmamalıdır, çünkü mehir yalnızca kadına aittir. Bir takı ya da hediyenin mehir olması isteniyorsa, bu dini nikâhta açıkça söylenmelidir. Kız isteme ve nişan için [Kız isteme nasıl olur](/tr/rehber/kiz-isteme) yazısına bak.
+
+### Resmi nikâhta mehir yazılır mı?
+
+Türkiye'de resmi nikâhta mehir sorulmaz; mehir dini nikâhta konuşulur ve söylenir. Sonradan anlaşmazlık çıkmaması için miktarı, peşin ve ertelenmiş kısmıyla birlikte yazıya geçirmek iyi olur. Gurbette, örneğin Almanya'da, durum için [Almanya ve Avusturya'da evlilik için tanışma](/tr/rehber/almanya-ve-avusturyada-evlilik-icin-tanisma) yazısındaki nikâh bölümüne bakabilirsin.
+
 ## Kısaca
 
 - Mehir kocanın borcu ve kadının hakkıdır (Nisâ, 4:4 ve 4:24); yalnızca kadına aittir.

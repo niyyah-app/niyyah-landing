@@ -2,7 +2,7 @@ import type { Copy } from './bs'
 
 export const id: Copy = {
   meta: {
-    title: 'Niyyah — Aplikasi halal untuk mencari pasangan hidup',
+    title: 'Niyyah Marriage — Aplikasi taaruf halal untuk mencari pasangan hidup',
     description:
       'Aplikasi pernikahan halal untuk Muslim: percakapan hanya terbuka bila kedua pihak tertarik, mahram bisa ikut dalam percakapan, komunitas dimoderasi. Gratis.',
     ogAlt: 'Niyyah: Pernikahan, dicari dengan niat.',

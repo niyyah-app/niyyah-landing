@@ -2,7 +2,7 @@ import type { Copy } from './bs'
 
 export const ms: Copy = {
   meta: {
-    title: 'Niyyah — Aplikasi perkahwinan halal untuk Muslim',
+    title: 'Niyyah Marriage — Aplikasi perkahwinan halal untuk Muslim',
     description:
       'Aplikasi perkahwinan halal untuk Muslim: perbualan hanya terbuka apabila kedua-dua pihak berminat, mahram boleh menyertai perbualan, komuniti diselia. Percuma.',
     ogAlt: 'Niyyah: Perkahwinan, dicari dengan niat.',

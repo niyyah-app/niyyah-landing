@@ -55,6 +55,28 @@ Fetva vermiyoruz ve Niyyah'ı herhangi bir kurumun onayladığını iddia etmiyo
 
 Kendi durumunla ilgili tereddüdün varsa, güvendiğin bir imama danış. Uygulamanın nasıl çalıştığını bilmesi faydalı olur: Mahrem portalını ve bir sohbetin nasıl açıldığını göster, gördüğüne göre değerlendirsin.
 
+## Sık sorulan sorular
+
+### İnternetten tanışıp evlenmek günah mı?
+
+Tanışmanın yeri tek başına bir şeyi helal ya da haram kılmaz. Akraba aracılığıyla da, cami cemaatinde de, bir uygulamada da sorulacak olan aynıdır: niyet evlilik mi, halvet var mı, konuşma edepli mi ve aile haberdar mı. Bu sınırlar korunduğunda internet, insanların birbirinden haberdar olduğu bir yer daha olur. Korunmadığında ise görücü usulü bile sınırların dışına çıkabilir. Kendi durumun için güvendiğin bir imama danış; Türkiye'de müftülüklere ya da Diyanet'in ALO 190 hattına da dini sorularını sorabilirsin.
+
+### Evlilik siteleri ile evlilik uygulamaları arasında fark var mı?
+
+Fark adında değil, nasıl çalıştığındadır. Bir site ya da uygulama herkesin herkese yazabildiği, kimsenin şikâyetleri okumadığı ve ailenin hiç görünmediği bir yerse, adında „evlilik" geçmesi bir şey değiştirmez. Neye bakılacağını [Müslüman evlilik uygulaması nasıl seçilir](/tr/rehber/evlilik-uygulamasi-nasil-secilir) yazısında on madde hâlinde topladık.
+
+### Evlenmeden önce mesajlaşmak caiz mi?
+
+Günümüz âlimlerinin birçoğu, evlilik niyetiyle, edepli bir üslupla ve ailenin haberi olarak yapılan yazışmayı tanışmanın bir yolu olarak görür; kur yapmayı, gece geç saatlerde „sadece ikimiz" konuşmaları ve sonu gelmeyen yazışmayı ise sınırların dışında sayar. Ayrıntılar [Evlilik öncesi mesajlaşma](/tr/rehber/evlilik-oncesi-mesajlasma) yazısında.
+
+### Kızım ya da kız kardeşim bir uygulamada eş arıyor; nasıl yanında olabilirim?
+
+En iyi yol, yasaklamak yerine konuşmanın içinde olmaktır. Niyyah'ta bir kız kardeş babasını, ağabeyini ya da başka bir mahremini davet edebilir; mahrem sohbetleri Mahrem portalında görür. Anne babalar için [Aile ve eş seçimi](/tr/rehber/aile-ve-es-secimi), adım adım nasıl işlediği için [Sohbette aile](/tr/rehber/uygulamada-aile-ve-mahrem) yazısına bak.
+
+### İnternette tanıştığım biri gerçekten evlilik mi istiyor, nasıl anlarım?
+
+Ciddi biri ailesinden bahseder, görüntülü konuşmaktan ve ailenle tanışmaktan kaçmaz, para istemez ve seni acele ettirmez. Bunların tersini görüyorsan dikkatli ol; tekrar eden işaretleri [Sahte profiller ve evlilik vaadiyle dolandırıcılık](/tr/rehber/sahte-profil-ve-evlilik-dolandiriciligi) yazısında anlattık.
+
 ## Kısa ve pratik
 
 Uygulama üzerinden eş aramaya karar verirsen, bunlar olması gerektiği gibi kalmasına yardım eder:
@@ -65,3 +87,5 @@ Uygulama üzerinden eş aramaya karar verirsen, bunlar olması gerektiği gibi k
 - Senin için önemli olanı başta sor, üç hafta sonra değil.
 - Uzatma. Olmayacağı belli olduğunda güzellikle bitir. Olacaksa iki aileyi de dahil edin ve nikâha doğru ilerleyin.
 - Karar vermeden önce istihare namazı kıl.
+
+Nereden başlayacağını bilmiyorsan [Evlilik için tanışma](/tr/rehber/evlilik-icin-tanisma) yazısı farklı yolları karşılaştırır; iyi bir profil için [Evlilik profili nasıl yazılır](/tr/rehber/evlilik-profili-nasil-yazilir) yazısına bakabilirsin.

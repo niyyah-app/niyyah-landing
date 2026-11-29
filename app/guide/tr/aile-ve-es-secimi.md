@@ -49,6 +49,32 @@ Mahremseniz tavsiye basittir: soruşturur gibi değil, güvenerek okuyun. Görd�
 
 Mahrem portalı kızlar içindir, çünkü İslam'da mahrem kadının yanında bulunmak için vardır. Ama oğlun da anne babaya ihtiyacı vardır: ona hangi niyetle aradığını soracak, sınırları ve başkalarının namusunu korumasını hatırlatacak, ve ailelerin tanışma, yani kız isteme zamanı geldiğinde yanında olacak birine. [Evlilik öncesi sorulacak sorular](/tr/rehber/evlilik-oncesi-sorulacak-sorular) bu konuşmaya iyi bir başlangıç olabilir.
 
+## Sık sorulan sorular
+
+### Ailem istemiyor, yine de evlenebilir miyim?
+
+Bu, hem fıkhın hem de aile huzurunun söz konusu olduğu zor bir sorudur. Hanefî mezhebinde ergen ve akıllı bir kadının nikâhı velinin izni olmadan da geçerlidir, ama kendisine denk olmayan biriyle evlenirse velinin itiraz hakkı vardır; diğer üç mezhepte veli şarttır. Ayrıntılar [Nikâh şartları](/tr/rehber/nikah-sartlari) yazısında. Ailenin itirazının sebebini dinlemeye değer: bazen gerçek bir endişe vardır, bazen sadece mal, soy ya da „el âlem" kaygısı. Böyle bir durumda karar vermeden önce bir imama ya da müftülüğe danışın.
+
+### Görücü usulünde anne babanın rolü nedir?
+
+Tanıştırmak, araştırmak, görüşmeyi düzenlemek ve görüşmede bulunmak; ama kararı çocuğa bırakmak. Görüşmenin nasıl yapıldığı [Evlilik görüşmesi](/tr/rehber/evlilik-gorusmesi), sonraki adım için [Kız isteme nasıl olur](/tr/rehber/kiz-isteme) yazısında anlatılıyor.
+
+### Çocuğumuz boşanmış biriyle ya da çocuklu biriyle evlenmek istiyor; ne yapmalıyız?
+
+Boşanma kişinin dini ya da ahlakı hakkında kesin bir şey söylemez; Peygamber Efendimizin hanımlarının çoğu daha önce evlenmişti. Ölçü yine din ve ahlaktır. Çocuklar, sorumluluklar ve önceki evlilikten kalan düzenlemeler hakkında açıkça konuşulmasına yardım edin. Daha fazlası [Boşandıktan sonra evlilik](/tr/rehber/bosandiktan-sonra-evlilik) yazısında.
+
+### Çocuğumuz gurbette, biz Türkiye'deyiz; nasıl yanında oluruz?
+
+Görüntülü aramalarla konuştuğu kişiyi erkenden tanıyabilir, mahrem olarak sohbeti uzaktan takip edebilir ve zamanı gelince ziyaretle aileleri bir araya getirebilirsiniz. Gurbete özgü sorular için [Almanya ve Avusturya'da evlilik için tanışma](/tr/rehber/almanya-ve-avusturyada-evlilik-icin-tanisma) yazısına bakın.
+
+### İnternette çocuğumuzun dolandırılmasından korkuyoruz.
+
+Bu korku yersiz değildir. En iyi koruma, çocuğunuzun bir şey tuhaf geldiğinde size gelebileceğini bilmesidir. Para isteyen, acele ettiren, görüntülü konuşmaktan ve aileden kaçan biri ciddi değildir. Tekrar eden işaretleri [Sahte profiller ve evlilik vaadiyle dolandırıcılık](/tr/rehber/sahte-profil-ve-evlilik-dolandiriciligi) yazısında anlattık.
+
+### Aile olarak nereden danışmanlık alabiliriz?
+
+Güvendiğiniz bir imam ya da hoca ilk adres olabilir. Türkiye'de il ve ilçe müftülüklerindeki Aile ve Dini Rehberlik Büroları da aile ve evlilik konularında rehberlik sunar.
+
 ## Kısaca
 
 - Karar çocuğundur; anne babanın rolü nasihat, koruma ve duadır.
