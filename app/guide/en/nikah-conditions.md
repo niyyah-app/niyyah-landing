@@ -1,10 +1,12 @@
-Nikah is a contract, and one the Qur'an calls "a firm commitment" (An-Nisa, 4:21). Like any contract it has its pillars and conditions: what must be present for it to be valid, what is Sunnah, and what is simply custom. This article goes through them in order, following the Hanafi school, which is followed in Bosnia and Herzegovina, and noting where the other schools differ.
+The requirements of a valid nikah are few and clear: an offer and acceptance made in one sitting, the free consent of the bride and groom, two witnesses who hear it, and no impediment between the two. Mahr is the husband's obligation, and whether a wali is a condition of validity depends on the school of law. Everything else — the khutbah, the walimah, the celebration — is Sunnah or custom.
+
+Nikah is a contract, and one the Qur'an calls "a firm commitment" (An-Nisa, 4:21). This article goes through the nikah requirements in order, following the Hanafi school, which is followed in Bosnia and Herzegovina, and noting where the other schools differ.
 
 ## The pillar of nikah: offer and acceptance
 
 The core of a nikah is offer (ijab) and acceptance (qabul): one side clearly offers marriage, the other clearly accepts it, in the same sitting. In practice the imam usually asks the bride and groom in front of the witnesses, and they state their consent. The words should be clear and in the past or present tense ("I accept", "I agree"), not a promise about the future.
 
-## Conditions for a valid nikah
+## Requirements for a valid nikah
 
 **1. Both are able to marry.** They are adult and of sound mind, and there is no impediment between them: they are not mahram to each other (see [Who is a mahram](/en/guide/who-is-a-mahram)), and the woman is not married or in her iddah (the waiting period after divorce or her husband's death).
 
@@ -50,6 +52,28 @@ In Bosnia and Herzegovina, the Islamic Community (Islamska zajednica) requires t
 3. The walimah and wedding celebration, as means and custom allow.
 
 The exact list of documents and dates in BiH is something to check with the local medžlis or the imam of the congregation. Outside Bosnia the rules depend on the country you live in; the imam of your mosque will know what applies there.
+
+## Frequently asked questions
+
+### What are the requirements for a nikah in Islam?
+
+Offer and acceptance in one sitting, the consent of both the bride and the groom, two witnesses, and no impediment to the marriage (such as the two being mahram to each other, or the woman being married or in her iddah). In the Shafi'i, Maliki and Hanbali schools, the wali is also a requirement. Mahr is obligatory on the husband, but leaving it unnamed does not make the nikah invalid.
+
+### Is a nikah valid without a wali?
+
+In the Hanafi school, an adult woman of sound mind may contract her own marriage, so the absence of a wali does not make the nikah invalid, though his involvement is strongly recommended and he may object if the match is not suitable. In the other three schools a nikah without a wali is not valid. Which view applies to you is a question for an imam of your school.
+
+### How many witnesses are needed for a nikah?
+
+Two. In the Hanafi school they may be two men, or one man and two women; the other schools require two men. They should be Muslim, adult and of sound mind, and hear the offer and acceptance together.
+
+### Is a nikah valid without mahr?
+
+Yes. If mahr is not named at the nikah, the nikah is still valid and the wife is entitled to the mahr customary for women like her (mahr al-mithl). It is still better to agree on it beforehand and name it clearly. More in [Mahr in Islam](/en/guide/mahr).
+
+### Do we need a civil marriage as well as the nikah?
+
+That depends on the country, not on the nikah itself. In Bosnia and Herzegovina the Islamic Community performs the nikah after the civil marriage. In Germany, Austria and many other countries, only the civil marriage has legal effect before the state. Ask the imam of your mosque and the local registry office before you plan the dates; for couples in the diaspora, see also [Muslim marriage in Germany and Austria](/en/guide/muslim-marriage-in-germany-and-austria).
 
 ## In short
 

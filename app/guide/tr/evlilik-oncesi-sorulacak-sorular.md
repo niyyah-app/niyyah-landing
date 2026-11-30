@@ -1,3 +1,5 @@
+Evlilik öncesi sorular, iki kişinin nikâhtan önce aynı yolda yürüyüp yürüyemeyeceğini anlamak için konuştuğu konulardır: din, çocuk, nerede yaşanacağı, iş ve para, aile, karakter ve ev hayatı. Evlilik görüşmesinde sorulacak sorular ise daha sade başlar: neden şimdi evlenmek istiyorsun, din hayatında nerede duruyor, ailen bu görüşmeden haberdar mı. Aşağıda ikisini de konu konu bulacaksın.
+
 Birçok evlilik büyük ve beklenmedik bir şey yüzünden değil, nikâhtan önce konuşulabilecekken konuşulmamış bir şey yüzünden dağılır. Nerede yaşayacağız. Çocuk istiyor muyuz, ne zaman. Namaz kılmak ne demek ve ikimiz için aynı şeyi mi ifade ediyor. Bu sorular romantizmi bozmaz. „Evet" derken kime dediğini bilmenin yoludur.
 
 Bu yazı, evlilik yolunda sorulacak soruları konu konu toplar: ilk görüşmede neler konuşulur, kız isteme öncesinde ve sonrasında neler netleşmeli, ve evlilikte sonradan en çok sorun çıkaran konular hangileridir.
@@ -75,6 +77,16 @@ Mehir, nikâha doğru ilerlerken gündeme gelir; ama karşı tarafın bu konuda 
 - Ailende kararları kim verir, anlaşmazlıklar nasıl çözülür?
 - Ailene karşı benden ne bekliyorsun?
 
+## Ev hayatı ve günlük düzen
+
+Evlilikte sonradan en çok tartışılan konuların bir kısmı küçük görünür, ama her gün yaşanır:
+
+- Ev işlerinin paylaşımını nasıl düşünüyorsun?
+- Bayramları, tatilleri ve hafta sonlarını kimin ailesiyle, nasıl geçirmeyi düşünüyorsun?
+- Misafir, arkadaş ve sosyal hayat senin için ne kadar önemli?
+- Telefon ve sosyal medya konusunda sınırların neler; eşinin hesaplarını görmek senin için önemli mi?
+- Yemek, uyku ve iş saatleri gibi günlük alışkanlıkların neler?
+
 ## Karakter, iletişim ve anlaşmazlık
 
 - Öfkelendiğinde nasıl davranırsın? Sakinleşmek için neye ihtiyacın var?
@@ -117,6 +129,10 @@ Aileler genellikle işini, nerede oturulacağını, ailesini, namazını ve evli
 ### Erkek tarafı kıza neler sorar?
 
 Aynı temel konular: dine bakışı, tesettür, çalışma hayatı, çocuklar ve nerede yaşamak istediği. Burada önemli olan soruların iki yönlü olması ve kızın da aynı rahatlıkla sorabilmesidir.
+
+### Evlilikte en çok sorulan sorular nelerdir?
+
+Evlilik öncesinde en çok sorulan sorular beş başlıkta toplanır: din ve namaz, çocuk isteyip istemediği, evlendikten sonra nerede yaşanacağı, iş ve para, ve ailelerin evlilikteki yeri. Sonradan en çok tartışmaya yol açanlar da genellikle bunlardır. Hepsinin ayrıntılı soruları yukarıda.
 
 ### Kaç görüşme yeterli?
 

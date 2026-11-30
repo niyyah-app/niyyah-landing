@@ -68,6 +68,17 @@ podudarno); hadisi na arapskom i dova istihare citirani su napamet — imam
 treba pročitati. `slugify` sad za arapsko pismo zadržava slova (inače prazni
 id-evi naslova).
 
+30.11.2026 (Search Console, 28 dana: vodiči na pozicijama 30–98): tri
+bs članka s prikazima prošireni (upoznavanje za brak ~540 → ~1750 riječi,
+halal i dijaspora +60 %), s koracima, čestim greškama, porodicom,
+sigurnošću i odjeljkom „Česta pitanja"; naslovi po upitima („upoznavanje za
+brak", „halal upoznavanje", „upoznavanje muslimana Njemačka Austrija").
+Naslovi, uvodi i česta pitanja za en „nikah requirements", ms „mas kahwin",
+de „Brautgabe im Islam" i tr „evlilik öncesi sorular". Odjeljak s čestim
+pitanjima (`## {guideUi.faq}`, pitanja `### …`) sad u schemi daje i
+FAQPage (`app/pages/vodic/[slug].vue`). Stari bs članak „Kako izabrati
+aplikaciju" još tvrdi „30 profila i 20 lajkova dnevno" — provjeriti.
+
 Adrese: `/vodic`, `/en/guide`, `/de/ratgeber`, `/tr/rehber`, `/id/panduan`,
 `/fr/guide-mariage`, `/ms/panduan-nikah`, `/ar/dalil`, `/ur/rehnumai`. Landing ima
 sekciju „Vodič" prije FAQ-a, a podnožje link na vodič.

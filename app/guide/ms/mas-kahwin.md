@@ -1,3 +1,5 @@
+Mas kahwin ialah pemberian wajib seorang suami kepada isterinya kerana akad nikah. Ia milik isteri sepenuhnya, boleh diberi tunai atau berhutang, dan tidak sama dengan hantaran, yang hanya adat. Itulah jawapan ringkasnya.
+
 Mas kahwin ialah antara perkara yang paling banyak ditanya sebelum akad nikah, tetapi paling jarang dibincangkan secara terbuka. Tulisan ini menghuraikan apa kata Al-Quran dan Sunnah tentang mas kahwin, bagaimana mazhab Syafie memahaminya, di mana mazhab lain berbeza, dan bezanya dengan hantaran.
 
 ## Apa itu mas kahwin
@@ -69,6 +71,32 @@ Mas kahwin dipersetujui sebelum akad nikah, antara mereka berdua, bersama keluar
 Ketika akad nikah, jurunikah biasanya menyebut mas kahwin dalam lafaz ijab, dan ia dicatat dalam rekod pendaftaran nikah. Pastikan jumlahnya, sama ada tunai atau berhutang, dicatat dengan betul.
 
 Jika mas kahwin tidak disebut ketika akad nikah, nikah tetap sah, dan isteri berhak mendapat mas kahwin yang biasa diberikan kepada perempuan sepertinya (mahar mithil). Ini juga difahami daripada Al-Quran, yang menyebut tentang perceraian sebelum mas kahwin ditetapkan (Al-Baqarah, 2:236). Jika berlaku perceraian sebelum persetubuhan dan mas kahwin telah ditetapkan, isteri berhak mendapat separuh daripadanya (Al-Baqarah, 2:237).
+
+## Soalan lazim
+
+### Adakah mas kahwin wajib?
+
+Ya. Mas kahwin ialah kewajipan suami dan hak isteri (An-Nisa', 4:4 dan 4:24). Namun jika ia tidak disebut ketika akad, nikah tetap sah dan isteri berhak mendapat mahar mithil, iaitu mas kahwin yang biasa diberikan kepada perempuan sepertinya.
+
+### Berapa kadar mas kahwin di Malaysia?
+
+Kadar mas kahwin biasanya ditetapkan oleh pihak berkuasa agama setiap negeri, dan ia berbeza dari negeri ke negeri serta boleh dikemas kini. Sebab itu kami tidak menyebut angka di sini. Tanyalah pejabat agama Islam daerah atau jurunikah di tempat akad akan dilangsungkan tentang kadar terkini. Kadar itu ialah jumlah minimum yang dicatat; pasangan boleh bersetuju memberi lebih.
+
+### Apa beza mas kahwin dan hantaran?
+
+Mas kahwin wajib di sisi syarak, disebut dalam akad dan menjadi milik isteri. Hantaran ialah adat, biasanya untuk perbelanjaan majlis, dan tidak wajib. Akad nikah sah tanpa hantaran, tetapi mas kahwin tetap menjadi hak isteri.
+
+### Bolehkah mas kahwin dibayar secara berhutang?
+
+Boleh. Sebahagian atau keseluruhan mas kahwin boleh ditangguhkan, dan bahagian itu kekal sebagai hutang suami kepada isteri sehingga dilunaskan. Pastikan jumlah yang berhutang dicatat dengan betul dalam rekod nikah.
+
+### Bolehkah mas kahwin berupa barang, seperti emas atau senaskhah Al-Quran?
+
+Boleh, asalkan ia sesuatu yang bernilai, boleh dimiliki dan jelas apa yang diberikan. Emas, barang kemas atau barang berharga lain sering dijadikan mas kahwin. Tanyalah jurunikah lebih awal bagaimana ia akan disebut dan dicatat ketika akad.
+
+### Apa jadi pada mas kahwin jika berlaku perceraian?
+
+Jika mas kahwin telah ditetapkan dan berlaku perceraian sebelum persetubuhan, isteri berhak mendapat separuh daripadanya (Al-Baqarah, 2:237). Selepas itu, seluruh mas kahwin menjadi haknya, dan bahagian yang masih berhutang mesti dilunaskan. Untuk keadaan sebenar, rujuklah pejabat agama atau mahkamah syariah.
 
 ## Ringkasnya
 

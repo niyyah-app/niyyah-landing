@@ -89,11 +89,11 @@ export const articles: GuideArticle[] = [
     key: 'halal',
     locale: 'bs',
     slug: 'da-li-je-upoznavanje-preko-aplikacije-halal',
-    title: 'Da li je upoznavanje za brak preko aplikacije halal?',
+    title: 'Halal upoznavanje: je li upoznavanje preko aplikacije halal?',
     description:
-      'Šta islam traži kad se upoznaje radi braka, gdje aplikacije griješe, i šta mora postojati da bi upoznavanje preko telefona ostalo u granicama.',
+      'Halal upoznavanje za brak: šta islam traži, šta je u granicama, a šta nije, gdje je porodica i kada upoznavanje preko aplikacije ostaje halal.',
     published: '2026-10-06',
-    updated: '2026-10-06',
+    updated: '2026-11-30',
   },
   {
     key: 'halal',
@@ -161,11 +161,11 @@ export const articles: GuideArticle[] = [
     key: 'pitanja',
     locale: 'tr',
     slug: 'evlilik-oncesi-sorulacak-sorular',
-    title: 'Evlilik öncesi ve görüşmede sorulacak sorular',
+    title: 'Evlilik öncesi sorular: evlilik görüşmesinde sorulacak sorular',
     description:
-      'Evlilik görüşmesinde ve kız istemede sorulacak sorular; din, çocuk, taşınma, para ve aile hakkında evlilik yolunda konuşulması gerekenler.',
+      'Evlilik öncesi sorular: evlilik görüşmesinde ve kız istemede neler sorulur; din, çocuk, taşınma, para ve aile hakkında evlilikte sorulan sorular.',
     published: '2026-10-06',
-    updated: '2026-11-29',
+    updated: '2026-11-30',
   },
 
   // ── nikah, traženje, roditelji, mehr ─────────────────────
@@ -266,11 +266,11 @@ export const articles: GuideArticle[] = [
     key: 'nikah',
     locale: 'en',
     slug: 'nikah-conditions',
-    title: 'Conditions of nikah in Islam: wali, witnesses and mahr',
+    title: 'Nikah requirements in Islam: wali, witnesses and mahr',
     description:
-      'What makes a nikah valid: offer and acceptance, consent, two witnesses, the wali in the Hanafi and other schools, mahr, and the wedding order in Bosnia.',
+      'Nikah requirements in Islam: offer and acceptance, the bride\'s consent, two witnesses, the wali in the Hanafi and other schools, mahr, and what is Sunnah.',
     published: '2026-11-16',
-    updated: '2026-11-16',
+    updated: '2026-11-30',
   },
   {
     key: 'trazenje',
@@ -362,12 +362,11 @@ export const articles: GuideArticle[] = [
     key: 'upoznavanje',
     locale: 'bs',
     slug: 'upoznavanje-za-brak',
-    title: 'Upoznavanje za brak u BiH i dijaspori: gdje tražiti i na šta paziti',
+    title: 'Upoznavanje za brak: vodič za muslimane u BiH i dijaspori',
     description:
-      'Upoznavanje muslimana i muslimanki za brak u BiH i dijaspori: Facebook grupe, oglasi ili aplikacija, šta pitati rano i kako porodica može biti uz tebe.',
+      'Kako ide upoznavanje za brak korak po korak: gdje upoznati muslimana ili muslimanku, šta pitati, kako uključiti porodicu i koje greške izbjeći.',
     published: '2026-11-12',
-    updated: '2026-11-12',
-    aboutApp: true,
+    updated: '2026-11-30',
   },
   {
     key: 'izbor',
@@ -500,22 +499,22 @@ export const articles: GuideArticle[] = [
     key: 'dijaspora',
     locale: 'bs',
     slug: 'upoznavanje-muslimana-u-njemackoj-i-austriji',
-    title: 'Upoznavanje muslimana u Njemačkoj i Austriji: brak u dijaspori',
+    title: 'Upoznavanje muslimana u Njemačkoj i Austriji za brak',
     description:
-      'Upoznavanje za brak za Bošnjake u Njemačkoj, Austriji i Švicarskoj: gdje tražiti, šta pitati prije braka, nikah i građanski brak, i kako uključiti porodicu.',
+      'Upoznavanje muslimana i muslimanki za brak u Njemačkoj, Austriji i Švicarskoj: gdje tražiti, šta pitati, nikah i Standesamt, i porodica iz BiH.',
     published: '2026-11-18',
-    updated: '2026-11-18',
+    updated: '2026-11-30',
     aboutApp: true,
   },
   {
     key: 'mehr',
     locale: 'de',
     slug: 'mahr-im-islam',
-    title: 'Mahr im Islam: Brautgabe, Höhe und Bedeutung',
+    title: 'Brautgabe im Islam (Mahr): Pflicht, Höhe und Bedeutung',
     description:
-      'Die Mahr (Brautgabe) im Islam: wem sie gehört, sofortige und aufgeschobene Mahr, das hanafitische Mindestmaß und warum die Sunna zum Maßhalten rät.',
+      'Die Brautgabe im Islam (Mahr): wem sie gehört, wie hoch sie ist, sofortige und aufgeschobene Mahr, der Unterschied zur Mitgift und was bei Scheidung gilt.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-30',
   },
   {
     key: 'porodica',
@@ -841,11 +840,11 @@ export const articles: GuideArticle[] = [
     key: 'mehr',
     locale: 'ms',
     slug: 'mas-kahwin',
-    title: 'Mas kahwin dalam Islam: maksud, kadar dan bila ia diberi',
+    title: 'Mas kahwin dalam Islam: hukum, kadar, beza dengan hantaran',
     description:
-      'Apa itu mas kahwin menurut Al-Quran dan Sunnah, milik siapa, tunai dan berhutang, kadar minimum, bezanya dengan hantaran, dan cara ia disebut ketika akad.',
+      'Apa itu mas kahwin dalam Islam: hukum, milik siapa, kadar, tunai atau berhutang, bezanya dengan hantaran, dan cara ia disebut ketika akad nikah.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-11-30',
   },
   {
     key: 'provjera',
@@ -1716,6 +1715,11 @@ export const guideUi: Record<
     sectionTitle: string
     sectionLead: string
     all: string
+    /**
+     * Naslov odjeljka s čestim pitanjima u članku (`## …`, pitanja su
+     * `### …`). Članak koji ga ima dobija i FAQPage u schemi.
+     */
+    faq: string
   }
 > = {
   bs: {
@@ -1734,6 +1738,7 @@ export const guideUi: Record<
     sectionTitle: 'Pitanja koja dolaze prije nikaha.',
     sectionLead: 'Za tebe i za porodicu: šta islam kaže, i kako to izgleda kad se upoznaje danas.',
     all: 'Cijeli vodič',
+    faq: 'Česta pitanja',
   },
   en: {
     name: 'Guide',
@@ -1751,6 +1756,7 @@ export const guideUi: Record<
     sectionTitle: 'The questions that come before the nikah.',
     sectionLead: 'For you and your family: what Islam says, and how it looks when people meet today.',
     all: 'The whole guide',
+    faq: 'Frequently asked questions',
   },
   de: {
     name: 'Ratgeber',
@@ -1768,6 +1774,7 @@ export const guideUi: Record<
     sectionTitle: 'Die Fragen, die vor der Nikah kommen.',
     sectionLead: 'Für dich und deine Familie: was der Islam sagt und wie es aussieht, wenn man sich heute kennenlernt.',
     all: 'Zum Ratgeber',
+    faq: 'Häufige Fragen',
   },
   tr: {
     name: 'Rehber',
@@ -1785,6 +1792,7 @@ export const guideUi: Record<
     sectionTitle: 'Nikâhtan önce gelen sorular.',
     sectionLead: 'Senin ve ailen için: İslam ne diyor ve bugün tanışırken bu nasıl görünüyor.',
     all: 'Tüm rehber',
+    faq: 'Sık sorulan sorular',
   },
   id: {
     name: 'Panduan',
@@ -1802,6 +1810,7 @@ export const guideUi: Record<
     sectionTitle: 'Pertanyaan sebelum akad nikah.',
     sectionLead: 'Untukmu dan keluargamu: apa kata Islam, dan bagaimana praktiknya saat berkenalan hari ini.',
     all: 'Semua panduan',
+    faq: 'Pertanyaan yang sering diajukan',
   },
   fr: {
     name: 'Guide',
@@ -1818,6 +1827,7 @@ export const guideUi: Record<
     sectionTitle: 'Les questions qui viennent avant le nikah.',
     sectionLead: 'Pour toi et ta famille : ce que dit l’islam, et à quoi cela ressemble quand on se rencontre aujourd’hui.',
     all: 'Tout le guide',
+    faq: 'Questions fréquentes',
   },
   ms: {
     name: 'Panduan',
@@ -1834,6 +1844,7 @@ export const guideUi: Record<
     sectionTitle: 'Soalan yang datang sebelum akad nikah.',
     sectionLead: 'Untuk kamu dan keluarga: apa kata Islam, dan bagaimana rupanya apabila berkenalan untuk berkahwin hari ini.',
     all: 'Semua panduan',
+    faq: 'Soalan lazim',
   },
   ar: {
     name: 'الدليل',
@@ -1850,6 +1861,7 @@ export const guideUi: Record<
     sectionTitle: 'أسئلة تسبق عقد النكاح.',
     sectionLead: 'لك ولأهلك: ماذا يقول الإسلام، وكيف يبدو ذلك حين يتعارف الناس اليوم.',
     all: 'الدليل كاملًا',
+    faq: 'أسئلة شائعة',
   },
   ur: {
     name: 'رہنمائی',
@@ -1866,5 +1878,6 @@ export const guideUi: Record<
     sectionTitle: 'وہ سوال جو نکاح سے پہلے آتے ہیں۔',
     sectionLead: 'آپ کے اور آپ کے خاندان کے لیے: اسلام کیا کہتا ہے، اور آج رشتے کی جان پہچان کیسی دکھتی ہے۔',
     all: 'پوری رہنمائی',
+    faq: 'اکثر پوچھے جانے والے سوالات',
   },
 }

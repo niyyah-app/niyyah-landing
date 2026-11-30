@@ -68,6 +68,26 @@ const date = (iso: string) => {
 
 const related = articlesIn(lang).filter((a) => a.slug !== slug)
 
+// Česta pitanja na kraju članka (`## {ui.faq}`, pa `### pitanje` i odgovor)
+// idu i u schemu kao FAQPage, s istim tekstom kakav se vidi na stranici.
+const faq = computed(() => {
+  const list = blocks.value ?? []
+  const start = list.findIndex((b) => b.t === 'h2' && plain(b.v).trim().toLowerCase() === ui.faq.toLowerCase())
+  if (start < 0) return []
+  const items: { q: string; a: string[] }[] = []
+  for (const b of list.slice(start + 1)) {
+    if (b.t === 'h2') break
+    if (b.t === 'h3') items.push({ q: plain(b.v), a: [] })
+    else if (items.length) {
+      const last = items[items.length - 1]!
+      if (b.t === 'p') last.a.push(plain(b.v))
+      else if (b.t === 'ul' || b.t === 'ol') last.a.push(b.items.map(plain).join('; '))
+      else last.a.push(b.lines.map(plain).join(' '))
+    }
+  }
+  return items.filter((x) => x.a.length)
+})
+
 // Prebacivanje jezika i hreflang vode na isti članak na drugom jeziku.
 // Jezik bez prijevoda dobije prazan slug: bez njega bi i18n zadržao
 // bosanski slug i napravio adresu koja ne postoji (/en/guide/nikah-uslovi).
@@ -130,6 +150,19 @@ useHead(() => ({
             url: siteUrl,
             logo: `${siteUrl}/favicon-512.jpg`,
           },
+          ...(faq.value.length
+            ? [
+                {
+                  '@type': 'FAQPage',
+                  inLanguage: lang,
+                  mainEntity: faq.value.map((x) => ({
+                    '@type': 'Question',
+                    name: x.q,
+                    acceptedAnswer: { '@type': 'Answer', text: x.a.join(' ') },
+                  })),
+                },
+              ]
+            : []),
           {
             '@type': 'BreadcrumbList',
             itemListElement: [

@@ -1,6 +1,8 @@
-Die Mahr gehört zu den Dingen, nach denen vor der Nikah am meisten gefragt und über die am wenigsten offen gesprochen wird. Dieser Text zeigt, was Koran und Sunna über die Mahr sagen, wie die hanafitische Rechtsschule sie versteht und wo die Rechtsschulen voneinander abweichen.
+Die Brautgabe im Islam, arabisch Mahr, ist eine Pflichtgabe des Mannes an seine Frau bei der Eheschließung (Nikah). Sie gehört allein der Frau, nicht ihren Eltern, kann sofort oder aufgeschoben gegeben werden, hat keine feste Obergrenze und ist etwas anderes als eine Mitgift.
 
-## Was die Mahr ist
+Die Brautgabe gehört zu den Dingen, nach denen vor der Nikah am meisten gefragt und über die am wenigsten offen gesprochen wird. Dieser Text zeigt, was Koran und Sunna über die Mahr sagen, wie die hanafitische Rechtsschule sie versteht und wo die Rechtsschulen voneinander abweichen.
+
+## Was die Brautgabe (Mahr) ist
 
 Die Mahr (bei Bosniern Mehr, bei Türken Mehir, auf Arabisch auch Sadaq) ist die Brautgabe, die der Mann seiner Frau gibt. Der Koran nennt sie eine Gabe, die man bereitwillig gibt:
 
@@ -60,6 +62,32 @@ Die Mahr wird vor der Nikah vereinbart, zwischen den beiden und, wenn sie möcht
 Bei der Nikah fragt der Imam meist, was die Mahr ist, und nennt sie vor den Zeugen, zusammen mit dem sofortigen und dem aufgeschobenen Teil. Frag nach, ob sie auch schriftlich festgehalten wird.
 
 Wird die Mahr bei der Nikah nicht genannt, ist die Nikah trotzdem gültig, und die Frau hat Anspruch auf die Mahr, die Frauen wie ihr üblicherweise gegeben wird (Mahr al-Mithl). Das ergibt sich auch aus dem Koran, der von einer Scheidung spricht, bevor eine Mahr festgelegt wurde (Al-Baqara, 2:236). Kommt es zur Scheidung, bevor die Ehe vollzogen wurde, und war eine Mahr festgelegt, steht ihr die Hälfte davon zu (Al-Baqara, 2:237).
+
+## Häufige Fragen
+
+### Ist die Brautgabe im Islam Pflicht?
+
+Ja. Der Koran nennt sie eine Pflicht des Mannes und ein Recht der Frau (An-Nisa, 4:4 und 4:24). Wird sie bei der Nikah nicht genannt, ist die Nikah trotzdem gültig, und die Frau hat Anspruch auf die übliche Brautgabe (Mahr al-Mithl).
+
+### Wie hoch ist die Brautgabe im Islam?
+
+Eine feste Höhe gibt es nicht, und auch keine Obergrenze. Nach der hanafitischen Rechtsschule darf sie nicht unter zehn Silberdirham liegen; die anderen Rechtsschulen setzen ein niedrigeres oder gar kein Mindestmaß fest. Die Sunna empfiehlt, Maß zu halten. Den aktuellen Wert des Mindestmaßes nennt dir der Imam deiner Gemeinde.
+
+### Ist die Mahr dasselbe wie eine Mitgift?
+
+Nein. Eine Mitgift oder Aussteuer bringt traditionell die Familie der Braut in die Ehe ein. Die Mahr geht in die andere Richtung: vom Mann an die Frau, und sie gehört ihr allein. Auch Geschenke an die Familie der Braut sind keine Mahr.
+
+### Wem gehört die Brautgabe: der Frau oder ihren Eltern?
+
+Allein der Frau. Weder Vater noch Familie haben einen Anspruch darauf. Sie kann sie behalten, ausgeben oder ihrem Mann freiwillig ganz oder teilweise erlassen, aber nie unter Druck (An-Nisa, 4:4).
+
+### Kann die Brautgabe Gold oder Schmuck sein?
+
+Ja. Geld, Gold, Schmuck oder ein anderer Gegenstand von Wert kann die Mahr sein, solange klar ist, was gegeben wird. Ein Verlobungsring ist nur dann die Mahr, wenn das bei der Nikah so genannt wird.
+
+### Was passiert mit der Brautgabe bei einer Scheidung?
+
+Der aufgeschobene Teil wird fällig, wenn er noch nicht bezahlt ist. Kommt es zur Scheidung, bevor die Ehe vollzogen wurde, und war eine Mahr festgelegt, steht der Frau die Hälfte zu (Al-Baqara, 2:237). Für deinen konkreten Fall frag deinen Imam.
 
 ## Kurz
 
