@@ -18,7 +18,7 @@ useSeoMeta({
   ogTitle: () => c.value.meta.title,
   ogDescription: () => c.value.meta.description,
   ogType: 'website',
-  ogSiteName: 'Niyyah',
+  ogSiteName: 'Niyyah Marriage',
   ogUrl: () => pageUrl.value,
   ogImage: image,
   ogImageAlt: () => c.value.meta.ogAlt,
@@ -40,25 +40,37 @@ useHead(() => ({
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@graph': [
+          // Ime brenda (SEO 30.11.2026): na „niyyah marriage" stranica je bila
+          // tek 5., iznad Play i drugih aplikacija sličnog imena. Puno ime,
+          // varijante koje ljudi kucaju i profili koji su naši (sameAs) kažu
+          // Googleu da je ovo zvanična stranica.
           {
             '@type': 'Organization',
             '@id': `${siteUrl}/#org`,
-            name: 'Niyyah',
+            name: 'Niyyah Marriage',
+            alternateName: ['Niyyah', 'Niyyah Marriage App', 'Niyyah: Muslim Marriage', 'Niyyah Muslim Marriage'],
             url: siteUrl,
             logo: `${siteUrl}/favicon-512.jpg`,
             slogan: c.value.footer.tagline,
+            sameAs: [
+              ...storeLinks,
+              'https://www.facebook.com/profile.php?id=61594020388910',
+              'https://www.instagram.com/niyyah__official/',
+            ],
           },
           {
             '@type': 'WebSite',
             '@id': `${siteUrl}/#website`,
             url: siteUrl,
-            name: 'Niyyah',
+            name: 'Niyyah Marriage',
+            alternateName: ['Niyyah', 'Niyyah Marriage App'],
             inLanguage: locales.value.map((l) => l.language ?? l.code),
             publisher: { '@id': `${siteUrl}/#org` },
           },
           {
             '@type': 'MobileApplication',
-            name: 'Niyyah',
+            name: 'Niyyah: Muslim Marriage',
+            alternateName: ['Niyyah', 'Niyyah Marriage'],
             // Samo platforme na kojima se aplikacija stvarno može skinuti
             // (appStoreLive / googlePlayLive u nuxt.config.ts): do Appleovog
             // odobrenja „iOS" bi bila tvrdnja koju stranica ne može ispuniti.

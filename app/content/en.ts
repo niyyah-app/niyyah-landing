@@ -42,7 +42,7 @@ export const en: Copy = {
     googlePlay: 'Google Play',
     getOn: 'Get it on',
     availableOn: 'Get it on',
-    eyebrow: 'HALAL MUSLIM MARRIAGE APP',
+    eyebrow: 'NIYYAH MARRIAGE · HALAL MUSLIM MARRIAGE APP',
     waiting: '{count} people are already waiting for Niyyah',
   },
 

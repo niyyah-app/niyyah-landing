@@ -41,7 +41,7 @@ export const bs = {
     googlePlay: 'Google Play',
     getOn: 'Preuzmi na',
     availableOn: 'Dostupno na',
-    eyebrow: 'HALAL APLIKACIJA ZA BRAK',
+    eyebrow: 'NIYYAH MARRIAGE · HALAL APLIKACIJA ZA BRAK',
     waiting: '{count} ljudi već čeka Niyyah',
   },
 

@@ -42,7 +42,7 @@ export const tr: Copy = {
     googlePlay: 'Google Play',
     getOn: 'İndir',
     availableOn: 'Edin',
-    eyebrow: 'EVLİLİK İÇİN HELAL UYGULAMA',
+    eyebrow: 'NIYYAH MARRIAGE · EVLİLİK İÇİN HELAL UYGULAMA',
     waiting: '{count} kişi Niyyah’ı şimdiden bekliyor',
   },
 

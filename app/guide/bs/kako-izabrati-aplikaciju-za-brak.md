@@ -46,7 +46,7 @@ Svaka aplikacija kaže da je sigurna. Pitaj ko pročita prijavu kad je pošalje�
 
 Pročitaj cjenovnik prije registracije, ne poslije. Pazi na pretplate koje se same obnavljaju i na sigurnost koju dobija samo onaj ko plati.
 
-**U Niyyah:** sve što te čuva je besplatno: mahrem, pitanja prije razgovora, zaključani razgovori i moderacija, uz 30 profila i 20 lajkova dnevno i neograničen razgovor sa spojevima. Dodaci se plaćaju coinsima, koje svaki dan dobijaš i besplatno. Pretplate nema, pa nema ni šta otkazivati. Cijeli spisak je u [pitanjima na stranici Niyyah](/#pitanja).
+**U Niyyah:** registracija je besplatna, a ono što te čuva (mahrem, pitanja prije razgovora i moderacija) nije zaključano iza plaćanja. Dodaci se plaćaju coinsima. Pretplate nema, pa nema ni šta otkazivati. Cijeli spisak je u [pitanjima na stranici Niyyah](/#pitanja).
 
 ## 9. Šta biva s tvojim podacima?
 

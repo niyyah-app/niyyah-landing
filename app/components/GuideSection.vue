@@ -8,7 +8,17 @@ const { locale } = useI18n()
 const localePath = useLocalePath()
 
 const ui = computed(() => (isGuideLocale(locale.value) ? guideUi[locale.value] : null))
-const list = computed(() => articlesIn(locale.value).slice(0, 6))
+// Prvo vodiči koji već imaju pojavljivanja u Googleu (Search Console
+// 30.11.2026): link s početne im daje težinu. Ostali redom iz registra.
+const FEATURED = ['upoznavanje', 'halal', 'dijaspora']
+const list = computed(() => {
+  const all = articlesIn(locale.value)
+  const rank = (key: string) => {
+    const i = FEATURED.indexOf(key)
+    return i === -1 ? FEATURED.length : i
+  }
+  return [...all].sort((a, b) => rank(a.key) - rank(b.key)).slice(0, 6)
+})
 </script>
 
 <template>
