@@ -442,6 +442,7 @@ export const am: Copy = {
     next: 'ቀጣይ',
     more: 'ተጨማሪ አንብብ',
     less: 'ያነሰ አሳይ',
+    play: '{rating} በGoogle Play ላይ · {count} ደረጃዎች',
   },
 
   footer: {

@@ -443,6 +443,7 @@ export const uz: Copy = {
     next: 'Keyingi',
     more: 'Batafsil o‘qish',
     less: 'Kamroq ko‘rsatish',
+    play: 'Google Play’da {rating} · {count} baho',
   },
 
   footer: {

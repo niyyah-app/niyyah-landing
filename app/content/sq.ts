@@ -442,6 +442,7 @@ export const sq: Copy = {
     next: 'Tjetra',
     more: 'Lexo më shumë',
     less: 'Shfaq më pak',
+    play: '{rating} në Google Play · {count} vlerësime',
   },
 
   footer: {

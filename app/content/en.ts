@@ -441,6 +441,7 @@ export const en: Copy = {
     next: 'Next',
     more: 'Read more',
     less: 'Show less',
+    play: '{rating} on Google Play · {count} ratings',
   },
 
   footer: {

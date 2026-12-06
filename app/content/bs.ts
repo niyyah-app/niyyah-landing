@@ -442,6 +442,7 @@ export const bs = {
     next: 'Sljedeće mišljenje',
     more: 'Pročitaj više',
     less: 'Prikaži manje',
+    play: '{rating} na Google Playu · {count} ocjena',
   },
 
   footer: {

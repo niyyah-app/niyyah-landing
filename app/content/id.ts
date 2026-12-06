@@ -441,6 +441,7 @@ export const id: Copy = {
     next: 'Berikutnya',
     more: 'Baca selengkapnya',
     less: 'Tampilkan lebih sedikit',
+    play: '{rating} di Google Play · {count} penilaian',
   },
 
   footer: {

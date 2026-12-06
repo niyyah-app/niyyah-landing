@@ -442,6 +442,7 @@ export const tg: Copy = {
     next: 'Навбатӣ',
     more: 'Бештар хонед',
     less: 'Камтар нишон диҳед',
+    play: '{rating} дар Google Play · {count} баҳо',
   },
 
   footer: {

@@ -442,6 +442,7 @@ export const gu: Copy = {
     next: 'આગળનું',
     more: 'વધુ વાંચો',
     less: 'ઓછું બતાવો',
+    play: 'Google Play પર {rating} · {count} રેટિંગ',
   },
 
   footer: {

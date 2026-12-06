@@ -442,6 +442,7 @@ export const tl: Copy = {
     next: 'Susunod',
     more: 'Magbasa pa',
     less: 'Ipakita nang mas kaunti',
+    play: '{rating} sa Google Play · {count} rating',
   },
 
   footer: {

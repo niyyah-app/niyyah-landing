@@ -442,6 +442,7 @@ export const it: Copy = {
     next: 'Successivo',
     more: 'Leggi di più',
     less: 'Mostra meno',
+    play: '{rating} su Google Play · {count} valutazioni',
   },
 
   footer: {

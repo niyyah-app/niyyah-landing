@@ -442,6 +442,7 @@ export const ta: Copy = {
     next: 'அடுத்த',
     more: 'மேலும் படிக்க',
     less: 'குறைவாகக் காட்டு',
+    play: 'Google Play-இல் {rating} · {count} மதிப்பீடுகள்',
   },
 
   footer: {

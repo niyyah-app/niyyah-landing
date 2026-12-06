@@ -108,6 +108,8 @@ useHead(() => ({
       <HeroSection />
       <ProblemSection />
       <PillarsSection />
+      <!-- Mišljenja članova (vlasnik, 5.11.2026): nema je dok nema odobrenih. Visoko na stranici (vlasnik, 6.12.2026), uz ocjenu s Google Playa. -->
+      <TestimonialsSection />
       <MahremSection />
       <HowSection />
       <QuestionsSection />
@@ -118,8 +120,6 @@ useHead(() => ({
       <PricingSection />
       <AboutSection />
       <GuideSection />
-      <!-- Mišljenja članova (vlasnik, 5.11.2026): nema je dok nema odobrenih. -->
-      <TestimonialsSection />
       <FaqSection />
       <FinalCta />
     </main>

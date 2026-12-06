@@ -442,6 +442,7 @@ export const sd: Copy = {
     next: 'ايندڙ',
     more: 'وڌيڪ پڙهو',
     less: 'گهٽ ڏيکاريو',
+    play: 'Google Play تي {rating} · {count} درجا',
   },
 
   footer: {

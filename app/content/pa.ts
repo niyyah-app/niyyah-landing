@@ -442,6 +442,7 @@ export const pa: Copy = {
     next: 'ਅਗਲਾ',
     more: 'ਹੋਰ ਪੜ੍ਹੋ',
     less: 'ਘੱਟ ਦਿਖਾਓ',
+    play: "Google Play 'ਤੇ {rating} · {count} ਰੇਟਿੰਗਾਂ",
   },
 
   footer: {

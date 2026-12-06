@@ -442,6 +442,7 @@ export const ps: Copy = {
     next: 'بل',
     more: 'نور ولولئ',
     less: 'لږ وښایاست',
+    play: 'په Google Play کې {rating} · {count} درجې',
   },
 
   footer: {

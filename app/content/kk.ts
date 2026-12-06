@@ -442,6 +442,7 @@ export const kk: Copy = {
     next: 'Келесі',
     more: 'Толығырақ оқу',
     less: 'Азырақ көрсету',
+    play: 'Google Play-де {rating} · {count} баға',
   },
 
   footer: {

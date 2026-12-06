@@ -442,6 +442,7 @@ export const az: Copy = {
     next: 'Növbəti',
     more: 'Daha çox oxu',
     less: 'Daha az göstər',
+    play: 'Google Play-də {rating} · {count} qiymət',
   },
 
   footer: {

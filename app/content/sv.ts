@@ -442,6 +442,7 @@ export const sv: Copy = {
     next: 'Nästa',
     more: 'Läs mer',
     less: 'Visa mindre',
+    play: '{rating} på Google Play · {count} betyg',
   },
 
   footer: {

@@ -442,6 +442,7 @@ export const ru: Copy = {
     next: 'Следующий',
     more: 'Читать дальше',
     less: 'Свернуть',
+    play: '{rating} в Google Play · {count} оценок',
   },
 
   footer: {

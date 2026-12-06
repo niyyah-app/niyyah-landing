@@ -442,6 +442,7 @@ export const jv: Copy = {
     next: 'Sabanjuré',
     more: 'Waca liyane',
     less: 'Tampilaké luwih sithik',
+    play: '{rating} ing Google Play · {count} rating',
   },
 
   footer: {

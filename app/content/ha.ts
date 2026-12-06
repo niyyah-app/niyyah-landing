@@ -442,6 +442,7 @@ export const ha: Copy = {
     next: 'Na gaba',
     more: 'Karanta ƙari',
     less: 'Nuna kaɗan',
+    play: '{rating} a Google Play · ƙima {count}',
   },
 
   footer: {

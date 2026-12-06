@@ -441,6 +441,7 @@ export const ar: Copy = {
     next: 'التالي',
     more: 'اقرأ المزيد',
     less: 'عرض أقل',
+    play: '{rating} على Google Play · {count} تقييم',
   },
 
   footer: {

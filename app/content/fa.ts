@@ -442,6 +442,7 @@ export const fa: Copy = {
     next: 'بعدی',
     more: 'بیشتر بخوانید',
     less: 'نمایش کمتر',
+    play: '{rating} در Google Play · {count} امتیاز',
   },
 
   footer: {

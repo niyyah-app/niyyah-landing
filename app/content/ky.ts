@@ -442,6 +442,7 @@ export const ky: Copy = {
     next: 'Кийинки',
     more: 'Толугураак окуу',
     less: 'Азыраак көрсөтүү',
+    play: "Google Play'де {rating} · {count} баа",
   },
 
   footer: {

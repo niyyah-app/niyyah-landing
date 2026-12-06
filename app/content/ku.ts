@@ -442,6 +442,7 @@ export const ku: Copy = {
     next: 'Piştre',
     more: 'Zêdetir bixwîne',
     less: 'Kêmtir nîşan bide',
+    play: '{rating} li Google Play · {count} nirxandin',
   },
 
   footer: {

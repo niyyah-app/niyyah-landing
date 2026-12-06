@@ -441,6 +441,7 @@ export const ms: Copy = {
     next: 'Seterusnya',
     more: 'Baca lagi',
     less: 'Tunjuk kurang',
+    play: '{rating} di Google Play · {count} penilaian',
   },
 
   footer: {

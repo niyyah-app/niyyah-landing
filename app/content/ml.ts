@@ -442,6 +442,7 @@ export const ml: Copy = {
     next: 'അടുത്തത്',
     more: 'കൂടുതൽ വായിക്കുക',
     less: 'കുറച്ച് കാണിക്കുക',
+    play: 'Google Play-ൽ {rating} · {count} റേറ്റിംഗുകൾ',
   },
 
   footer: {

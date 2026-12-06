@@ -441,6 +441,7 @@ export const de: Copy = {
     next: 'Nächste Meinung',
     more: 'Weiterlesen',
     less: 'Weniger anzeigen',
+    play: '{rating} bei Google Play · {count} Bewertungen',
   },
 
   footer: {

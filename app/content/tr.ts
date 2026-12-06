@@ -441,6 +441,7 @@ export const tr: Copy = {
     next: 'Sonraki',
     more: 'Devamını oku',
     less: 'Daha az göster',
+    play: "Google Play'de {rating} · {count} değerlendirme",
   },
 
   footer: {

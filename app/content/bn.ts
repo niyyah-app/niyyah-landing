@@ -443,6 +443,7 @@ export const bn: Copy = {
     next: 'পরের',
     more: 'আরও পড়ুন',
     less: 'কম দেখান',
+    play: 'Google Play-এ {rating} · {count}টি রেটিং',
   },
 
   footer: {

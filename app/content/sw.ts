@@ -443,6 +443,7 @@ export const sw: Copy = {
     next: 'Inayofuata',
     more: 'Soma zaidi',
     less: 'Onyesha kidogo',
+    play: '{rating} kwenye Google Play · tathmini {count}',
   },
 
   footer: {

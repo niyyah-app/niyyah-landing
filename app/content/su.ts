@@ -442,6 +442,7 @@ export const su: Copy = {
     next: 'Salajengna',
     more: 'Baca deui',
     less: 'Témbongkeun saeutik',
+    play: '{rating} di Google Play · {count} rating',
   },
 
   footer: {

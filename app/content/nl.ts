@@ -442,6 +442,7 @@ export const nl: Copy = {
     next: 'Volgende',
     more: 'Lees meer',
     less: 'Minder tonen',
+    play: '{rating} op Google Play · {count} beoordelingen',
   },
 
   footer: {

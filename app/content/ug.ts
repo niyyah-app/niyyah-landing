@@ -442,6 +442,7 @@ export const ug: Copy = {
     next: 'كېيىنكى',
     more: 'تېخىمۇ كۆپ ئوقۇش',
     less: 'ئازراق كۆرسىتىش',
+    play: 'Google Play دا {rating} · {count} باھا',
   },
 
   footer: {

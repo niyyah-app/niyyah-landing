@@ -442,6 +442,7 @@ export const te: Copy = {
     next: 'తదుపరి',
     more: 'మరింత చదవండి',
     less: 'తక్కువ చూపించు',
+    play: 'Google Playలో {rating} · {count} రేటింగ్‌లు',
   },
 
   footer: {

@@ -442,6 +442,7 @@ export const ckb: Copy = {
     next: 'دواتر',
     more: 'زیاتر بخوێنەوە',
     less: 'کەمتر پیشان بدە',
+    play: '{rating} لە Google Play · {count} هەڵسەنگاندن',
   },
 
   footer: {

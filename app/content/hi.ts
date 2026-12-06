@@ -442,6 +442,7 @@ export const hi: Copy = {
     next: 'अगला',
     more: 'और पढ़ें',
     less: 'कम दिखाएँ',
+    play: 'Google Play पर {rating} · {count} रेटिंग',
   },
 
   footer: {

@@ -441,6 +441,7 @@ export const ur: Copy = {
     next: 'اگلا',
     more: 'مزید پڑھیں',
     less: 'کم دکھائیں',
+    play: 'Google Play پر {rating} · {count} ریٹنگز',
   },
 
   footer: {

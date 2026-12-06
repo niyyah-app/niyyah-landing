@@ -442,6 +442,7 @@ export const wo: Copy = {
     next: 'Bi ci topp',
     more: 'Jàng lu ëpp',
     less: 'Wone lu néew',
+    play: '{rating} ci Google Play · {count} notu',
   },
 
   footer: {

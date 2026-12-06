@@ -443,6 +443,7 @@ export const so: Copy = {
     next: 'Xiga',
     more: 'Akhri wax badan',
     less: 'Muuji wax yar',
+    play: '{rating} Google Play · {count} qiimeyn',
   },
 
   footer: {
