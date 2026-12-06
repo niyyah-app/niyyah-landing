@@ -34,32 +34,8 @@ function when(date: string | null): string {
 
 const ratingLabel = (n: number) => c.value.testimonials.rating.replace('{n}', String(n))
 
-/**
- * Ocjena s Google Playa (vlasnik, 6.12.2026): uz mišljenja i javna ocjena
- * aplikacije, s vezom na Play. Brojeve smo prepisali s Play konzole
- * 6.12.2026 (4,5 i 272 ocjene) i treba ih ručno osvježiti; broj ocjena je
- * zaokružen naniže, uz „+".
- */
-const { googlePlayUrl, googlePlayLive } = useRuntimeConfig().public
-const PLAY_RATING = 4.5
-const PLAY_COUNT = 270
-function num(n: number, digits = 0) {
-  // Pregledači bosanski često ne znaju i pišu „4.5"; kod nas je „4,5".
-  if (locale.value === 'bs') return digits ? n.toFixed(digits).replace('.', ',') : String(n)
-  try {
-    return new Intl.NumberFormat(locale.value, { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(n)
-  } catch {
-    return digits ? n.toFixed(digits) : String(n)
-  }
-}
-// Brojevi u izolaciji smjera (LRI … PDI): u arapskom i drugim RTL jezicima
-// „+" iza broja je inače skakao ispred „Google Play".
-const ltr = (s: string) => `\u2066${s}\u2069`
-const playText = computed(() =>
-  c.value.testimonials.play
-    .replace('{rating}', ltr(num(PLAY_RATING, 1)))
-    .replace('{count}', ltr(`${num(PLAY_COUNT)}+`)),
-)
+// Ocjena s Google Playa (vlasnik, 6.12.2026), vidi usePlayRating.
+const play = usePlayRating()
 
 const track = ref<HTMLElement | null>(null)
 /** Kartice koje su sad većim dijelom na ekranu. */
@@ -209,21 +185,16 @@ onBeforeUnmount(() => {
           <h2 id="tst-title" v-reveal="60" class="h2 tst__title">{{ c.testimonials.title }}</h2>
           <p v-reveal="120" class="tst__disclosure">{{ c.testimonials.disclosure }}</p>
           <a
-            v-if="googlePlayLive && googlePlayUrl"
+            v-if="play.live"
             v-reveal="160"
             class="tst__play"
-            :href="googlePlayUrl"
+            :href="play.url"
             target="_blank"
             rel="noopener"
           >
-            <svg class="tst__play-logo" viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#00d7fe" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Z" />
-              <path fill="#00f076" d="m16.8 8.6-3.4 3.4-9.8-10.2c.2-.1.5-.2.8-.2.3 0 .5.1.8.2l11.6 6.8Z" />
-              <path fill="#ff3a44" d="m16.8 15.4-11.6 6.8c-.3.1-.5.2-.8.2-.3 0-.6-.1-.8-.2L13.4 12l3.4 3.4Z" />
-              <path fill="#ffd400" d="m20.4 13.5-3.6 1.9-3.4-3.4 3.4-3.4 3.6 1.9c.5.3.8.8.8 1.5s-.3 1.2-.8 1.5Z" />
-            </svg>
+            <PlayLogo class="tst__play-logo" />
             <span class="tst__play-star" aria-hidden="true">★</span>
-            <span class="tst__play-text">{{ playText }}</span>
+            <span class="tst__play-text">{{ play.text.value }}</span>
           </a>
         </div>
         <div v-if="items.length > 1" class="tst__nav tst__nav--top">

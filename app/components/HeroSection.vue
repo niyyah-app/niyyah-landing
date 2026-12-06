@@ -11,6 +11,9 @@ const membersText = computed(() =>
   members.value === null ? null : `${new Intl.NumberFormat(locale.value).format(members.value)}+`,
 )
 
+// Ocjena s Google Playa uz telefon (vlasnik, 6.12.2026), vidi usePlayRating.
+const play = usePlayRating()
+
 // "Brak, tražen s namjerom." → drugi dio naslova u zlatu
 const title = computed(() => {
   const t = c.value.hero.title
@@ -74,6 +77,14 @@ const title = computed(() => {
           :width="420"
           eager
         />
+        <!-- Kartica s ocjenom s Google Playa, preko donjeg ugla telefona. -->
+        <a v-if="play.live" class="hero__rating" :href="play.url" target="_blank" rel="noopener">
+          <PlayLogo class="hero__rating-logo" />
+          <span class="hero__rating-body">
+            <span class="hero__rating-stars" aria-hidden="true">★★★★★</span>
+            <span class="hero__rating-text">{{ play.text.value }}</span>
+          </span>
+        </a>
         <!-- Ista slika, okrenuta i izblijedjela: odraz pod uređajem. Ukras,
              pa je skrivena od čitača ekrana i ne nosi alt. -->
         <img
@@ -258,6 +269,57 @@ const title = computed(() => {
 
 .hero__phone {
   width: 100%;
+}
+
+/* Ocjena s Playa (6.12.2026): staklena kartica preko donjeg lijevog ugla
+   telefona, u bojama noćne sekcije. U RTL jezicima ide na desni ugao. */
+.hero__rating {
+  position: absolute;
+  z-index: 2;
+  bottom: 16%;
+  inset-inline-start: max(0px, calc(50% - clamp(280px, 30vw, 520px) / 2 - 3.5rem));
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.1rem 0.75rem 0.9rem;
+  border: 1px solid oklch(0.76 0.105 82 / 0.45);
+  border-radius: 18px;
+  background: rgb(14 20 40 / 0.72);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  box-shadow:
+    0 18px 40px rgb(0 0 0 / 0.35),
+    0 0 24px var(--gold-glow);
+  color: #fff;
+  text-decoration: none;
+  animation: rise 900ms var(--ease-out) 900ms both;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.hero__rating:hover {
+  transform: translateY(-2px);
+}
+.hero__rating-logo {
+  width: 30px;
+  height: 30px;
+  flex: none;
+}
+.hero__rating-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.hero__rating-stars {
+  color: oklch(0.82 0.12 85);
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+}
+.hero__rating-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--moon-2);
+  white-space: nowrap;
 }
 
 .hero__phone :deep(.shot__img) {
