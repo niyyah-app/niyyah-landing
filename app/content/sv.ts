@@ -435,7 +435,7 @@ export const sv: Copy = {
   testimonials: {
     kicker: 'Medlemmar',
     title: 'Vad medlemmar säger',
-    disclosure: 'Åsikter från riktiga Niyyah-medlemmar. En medlem får 50 coins för en skriven åsikt, oavsett betyg.',
+    disclosure: 'Åsikter från riktiga Niyyah-medlemmar.',
     rating: 'Betyg: {n} av 5',
     photoAlt: 'Suddigt foto av medlemmen',
     prev: 'Föregående',

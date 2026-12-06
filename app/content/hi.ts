@@ -435,7 +435,7 @@ export const hi: Copy = {
   testimonials: {
     kicker: 'सदस्य',
     title: 'सदस्य क्या कहते हैं',
-    disclosure: 'Niyyah के असली सदस्यों की राय। राय लिखने पर सदस्य को 50 कॉइन मिलते हैं, रेटिंग चाहे जो हो।',
+    disclosure: 'Niyyah के असली सदस्यों की राय।',
     rating: 'रेटिंग: 5 में से {n}',
     photoAlt: 'सदस्य की धुंधली फ़ोटो',
     prev: 'पिछला',

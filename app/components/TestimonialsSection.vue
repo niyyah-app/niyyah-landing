@@ -4,9 +4,9 @@
  *
  * Samo mišljenja koja je osoblje odobrilo i za koja je član dao pristanak;
  * ime i zamućena slika, nikad prezime ni oštra slika. Bez ijednog takvog
- * mišljenja sekcije nema. Uz kartice uvijek stoji izjava da član za
- * mišljenje dobija 50 coinsa bez obzira na ocjenu — ovo nisu ocjene iz
- * App Storea ni Google Playa i ne vode tamo.
+ * mišljenja sekcije nema. Rečenica o 50 coinsa za napisano mišljenje
+ * skinuta sa stranice (vlasnik, 6.12.2026); ostaje „Mišljenja pravih
+ * članova Niyyah". Ovo nisu ocjene iz App Storea ni Google Playa.
  *
  * Karusel (vlasnik, 21.11.2026): sva mišljenja, ne jedno ispod drugog —
  * strelice lijevo i desno, prevlačenje prstom, lagano samo listanje.

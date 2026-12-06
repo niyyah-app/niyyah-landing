@@ -434,7 +434,7 @@ export const ar: Copy = {
   testimonials: {
     kicker: 'الأعضاء',
     title: 'ماذا يقول الأعضاء',
-    disclosure: 'آراء أعضاء حقيقيين في Niyyah. يحصل العضو على 50 عملة مقابل كتابة رأيه، مهما كان تقييمه.',
+    disclosure: 'آراء أعضاء حقيقيين في Niyyah.',
     rating: 'التقييم: {n} من 5',
     photoAlt: 'صورة مموهة للعضو',
     prev: 'السابق',

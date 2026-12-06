@@ -435,7 +435,7 @@ export const fa: Copy = {
   testimonials: {
     kicker: 'اعضا',
     title: 'اعضا چه می‌گویند',
-    disclosure: 'نظرات اعضای واقعی Niyyah. عضو برای نوشتن نظر، فارغ از امتیازی که می‌دهد، ۵۰ سکه دریافت می‌کند.',
+    disclosure: 'نظرات اعضای واقعی Niyyah.',
     rating: 'امتیاز: {n} از ۵',
     photoAlt: 'عکس محوشدهٔ عضو',
     prev: 'قبلی',

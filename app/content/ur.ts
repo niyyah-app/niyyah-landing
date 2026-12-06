@@ -434,7 +434,7 @@ export const ur: Copy = {
   testimonials: {
     kicker: 'ممبرز',
     title: 'ممبرز کیا کہتے ہیں',
-    disclosure: 'Niyyah کے حقیقی ممبرز کی آراء۔ رائے لکھنے پر ممبر کو 50 کوائنز ملتے ہیں، ریٹنگ چاہے جو بھی ہو۔',
+    disclosure: 'Niyyah کے حقیقی ممبرز کی آراء۔',
     rating: 'ریٹنگ: 5 میں سے {n}',
     photoAlt: 'ممبر کی دھندلی تصویر',
     prev: 'پچھلا',

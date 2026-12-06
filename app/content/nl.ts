@@ -435,7 +435,7 @@ export const nl: Copy = {
   testimonials: {
     kicker: 'Leden',
     title: 'Wat leden zeggen',
-    disclosure: 'Meningen van echte Niyyah-leden. Voor een geschreven mening krijgt een lid 50 coins, ongeacht de beoordeling.',
+    disclosure: 'Meningen van echte Niyyah-leden.',
     rating: 'Beoordeling: {n} van 5',
     photoAlt: 'Onscherpe foto van het lid',
     prev: 'Vorige',

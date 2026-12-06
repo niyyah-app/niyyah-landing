@@ -435,7 +435,7 @@ export const az: Copy = {
   testimonials: {
     kicker: 'Üzvlər',
     title: 'Üzvlər nə deyir',
-    disclosure: 'Niyyah-ın real üzvlərinin fikirləri. Yazılmış fikir üçün üzv, verdiyi qiymətdən asılı olmayaraq, 50 coin alır.',
+    disclosure: 'Niyyah-ın real üzvlərinin fikirləri.',
     rating: 'Qiymət: 5-dən {n}',
     photoAlt: 'Üzvün bulanıq şəkli',
     prev: 'Əvvəlki',

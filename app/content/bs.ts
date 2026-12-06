@@ -435,7 +435,7 @@ export const bs = {
   testimonials: {
     kicker: 'Članovi',
     title: 'Šta kažu članovi',
-    disclosure: 'Mišljenja pravih članova Niyyah. Za napisano mišljenje član dobija 50 coinsa, bez obzira na ocjenu.',
+    disclosure: 'Mišljenja pravih članova Niyyah.',
     rating: 'Ocjena: {n} od 5',
     photoAlt: 'Zamućena slika člana',
     prev: 'Prethodno mišljenje',

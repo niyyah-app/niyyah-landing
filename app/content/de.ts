@@ -434,7 +434,7 @@ export const de: Copy = {
   testimonials: {
     kicker: 'Mitglieder',
     title: 'Was Mitglieder sagen',
-    disclosure: 'Meinungen echter Niyyah-Mitglieder. Für eine geschriebene Meinung erhält ein Mitglied 50 Coins, unabhängig von der Bewertung.',
+    disclosure: 'Meinungen echter Niyyah-Mitglieder.',
     rating: 'Bewertung: {n} von 5',
     photoAlt: 'Unscharfes Foto des Mitglieds',
     prev: 'Vorherige Meinung',

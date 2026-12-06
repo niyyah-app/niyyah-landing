@@ -434,7 +434,7 @@ export const ms: Copy = {
   testimonials: {
     kicker: 'Ahli',
     title: 'Kata ahli',
-    disclosure: 'Pendapat ahli Niyyah yang sebenar. Ahli menerima 50 coin kerana menulis pendapat, apa pun penilaiannya.',
+    disclosure: 'Pendapat ahli Niyyah yang sebenar.',
     rating: 'Penilaian: {n} daripada 5',
     photoAlt: 'Foto ahli yang dikaburkan',
     prev: 'Sebelumnya',

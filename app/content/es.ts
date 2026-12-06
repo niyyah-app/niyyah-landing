@@ -435,7 +435,7 @@ export const es: Copy = {
   testimonials: {
     kicker: 'Miembros',
     title: 'Lo que dicen los miembros',
-    disclosure: 'Opiniones de miembros reales de Niyyah. Por escribir una opinión, el miembro recibe 50 coins, sea cual sea su valoración.',
+    disclosure: 'Opiniones de miembros reales de Niyyah.',
     rating: 'Valoración: {n} de 5',
     photoAlt: 'Foto difuminada del miembro',
     prev: 'Anterior',

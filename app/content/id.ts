@@ -434,7 +434,7 @@ export const id: Copy = {
   testimonials: {
     kicker: 'Anggota',
     title: 'Kata para anggota',
-    disclosure: 'Pendapat anggota Niyyah yang sebenarnya. Anggota mendapat 50 koin untuk pendapat yang ditulis, apa pun nilainya.',
+    disclosure: 'Pendapat anggota Niyyah yang sebenarnya.',
     rating: 'Nilai: {n} dari 5',
     photoAlt: 'Foto anggota yang diburamkan',
     prev: 'Sebelumnya',

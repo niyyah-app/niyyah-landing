@@ -434,7 +434,7 @@ export const en: Copy = {
   testimonials: {
     kicker: 'Members',
     title: 'What members say',
-    disclosure: 'Opinions of real Niyyah members. A member receives 50 coins for writing an opinion, whatever the rating.',
+    disclosure: 'Opinions of real Niyyah members.',
     rating: 'Rating: {n} out of 5',
     photoAlt: 'Blurred photo of the member',
     prev: 'Previous',

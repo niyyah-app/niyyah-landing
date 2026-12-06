@@ -434,7 +434,7 @@ export const tr: Copy = {
   testimonials: {
     kicker: 'Üyeler',
     title: 'Üyeler ne diyor',
-    disclosure: 'Gerçek Niyyah üyelerinin görüşleri. Görüş yazan üye, verdiği puandan bağımsız olarak 50 coin alır.',
+    disclosure: 'Gerçek Niyyah üyelerinin görüşleri.',
     rating: 'Puan: 5 üzerinden {n}',
     photoAlt: 'Üyenin bulanık fotoğrafı',
     prev: 'Önceki',

@@ -435,7 +435,7 @@ export const sq: Copy = {
   testimonials: {
     kicker: 'Anëtarët',
     title: 'Çfarë thonë anëtarët',
-    disclosure: 'Mendime të anëtarëve të vërtetë të Niyyah. Për një mendim të shkruar anëtari merr 50 coins, pavarësisht vlerësimit.',
+    disclosure: 'Mendime të anëtarëve të vërtetë të Niyyah.',
     rating: 'Vlerësimi: {n} nga 5',
     photoAlt: 'Foto e turbullt e anëtarit',
     prev: 'E mëparshmja',
