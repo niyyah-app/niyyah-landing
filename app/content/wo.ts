@@ -443,6 +443,7 @@ export const wo: Copy = {
     more: 'Jàng lu ëpp',
     less: 'Wone lu néew',
     play: '{rating} ci Google Play · {count} notu',
+    anonymous: 'Mbokk Niyyah',
   },
 
   footer: {

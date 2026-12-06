@@ -443,6 +443,7 @@ export const bs = {
     more: 'Pročitaj više',
     less: 'Prikaži manje',
     play: '{rating} na Google Playu · {count} ocjena',
+    anonymous: 'Član Niyyah',
   },
 
   footer: {

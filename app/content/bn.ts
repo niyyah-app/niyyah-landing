@@ -444,6 +444,7 @@ export const bn: Copy = {
     more: 'আরও পড়ুন',
     less: 'কম দেখান',
     play: 'Google Play-এ {rating} · {count}টি রেটিং',
+    anonymous: 'Niyyah সদস্য',
   },
 
   footer: {

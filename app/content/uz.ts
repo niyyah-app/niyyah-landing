@@ -444,6 +444,7 @@ export const uz: Copy = {
     more: 'Batafsil o‘qish',
     less: 'Kamroq ko‘rsatish',
     play: 'Google Play’da {rating} · {count} baho',
+    anonymous: 'Niyyah a’zosi',
   },
 
   footer: {

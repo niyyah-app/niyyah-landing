@@ -443,6 +443,7 @@ export const ta: Copy = {
     more: 'மேலும் படிக்க',
     less: 'குறைவாகக் காட்டு',
     play: 'Google Play-இல் {rating} · {count} மதிப்பீடுகள்',
+    anonymous: 'Niyyah உறுப்பினர்',
   },
 
   footer: {

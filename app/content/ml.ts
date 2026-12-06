@@ -443,6 +443,7 @@ export const ml: Copy = {
     more: 'കൂടുതൽ വായിക്കുക',
     less: 'കുറച്ച് കാണിക്കുക',
     play: 'Google Play-ൽ {rating} · {count} റേറ്റിംഗുകൾ',
+    anonymous: 'Niyyah അംഗം',
   },
 
   footer: {

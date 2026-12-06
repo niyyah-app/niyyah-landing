@@ -443,6 +443,7 @@ export const jv: Copy = {
     more: 'Waca liyane',
     less: 'Tampilaké luwih sithik',
     play: '{rating} ing Google Play · {count} rating',
+    anonymous: 'Anggota Niyyah',
   },
 
   footer: {

@@ -443,6 +443,7 @@ export const su: Copy = {
     more: 'Baca deui',
     less: 'Témbongkeun saeutik',
     play: '{rating} di Google Play · {count} rating',
+    anonymous: 'Anggota Niyyah',
   },
 
   footer: {

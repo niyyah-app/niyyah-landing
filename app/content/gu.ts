@@ -443,6 +443,7 @@ export const gu: Copy = {
     more: 'વધુ વાંચો',
     less: 'ઓછું બતાવો',
     play: 'Google Play પર {rating} · {count} રેટિંગ',
+    anonymous: 'Niyyah સભ્ય',
   },
 
   footer: {

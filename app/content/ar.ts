@@ -442,6 +442,7 @@ export const ar: Copy = {
     more: 'اقرأ المزيد',
     less: 'عرض أقل',
     play: '{rating} على Google Play · {count} تقييم',
+    anonymous: 'عضو في Niyyah',
   },
 
   footer: {

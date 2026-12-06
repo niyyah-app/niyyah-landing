@@ -442,6 +442,7 @@ export const ur: Copy = {
     more: 'مزید پڑھیں',
     less: 'کم دکھائیں',
     play: 'Google Play پر {rating} · {count} ریٹنگز',
+    anonymous: 'Niyyah ممبر',
   },
 
   footer: {

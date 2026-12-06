@@ -443,6 +443,7 @@ export const ky: Copy = {
     more: 'Толугураак окуу',
     less: 'Азыраак көрсөтүү',
     play: "Google Play'де {rating} · {count} баа",
+    anonymous: 'Niyyah мүчөсү',
   },
 
   footer: {

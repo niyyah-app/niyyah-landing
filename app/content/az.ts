@@ -443,6 +443,7 @@ export const az: Copy = {
     more: 'Daha çox oxu',
     less: 'Daha az göstər',
     play: 'Google Play-də {rating} · {count} qiymət',
+    anonymous: 'Niyyah üzvü',
   },
 
   footer: {

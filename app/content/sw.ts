@@ -444,6 +444,7 @@ export const sw: Copy = {
     more: 'Soma zaidi',
     less: 'Onyesha kidogo',
     play: '{rating} kwenye Google Play · tathmini {count}',
+    anonymous: 'Mwanachama wa Niyyah',
   },
 
   footer: {

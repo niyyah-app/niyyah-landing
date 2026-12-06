@@ -443,6 +443,7 @@ export const am: Copy = {
     more: 'ተጨማሪ አንብብ',
     less: 'ያነሰ አሳይ',
     play: '{rating} በGoogle Play ላይ · {count} ደረጃዎች',
+    anonymous: 'የNiyyah አባል',
   },
 
   footer: {

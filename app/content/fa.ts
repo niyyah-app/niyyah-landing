@@ -443,6 +443,7 @@ export const fa: Copy = {
     more: 'بیشتر بخوانید',
     less: 'نمایش کمتر',
     play: '{rating} در Google Play · {count} امتیاز',
+    anonymous: 'عضو Niyyah',
   },
 
   footer: {

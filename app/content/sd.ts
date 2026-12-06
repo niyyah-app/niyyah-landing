@@ -443,6 +443,7 @@ export const sd: Copy = {
     more: 'وڌيڪ پڙهو',
     less: 'گهٽ ڏيکاريو',
     play: 'Google Play تي {rating} · {count} درجا',
+    anonymous: 'Niyyah جو ميمبر',
   },
 
   footer: {

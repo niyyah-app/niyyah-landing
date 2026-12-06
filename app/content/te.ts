@@ -443,6 +443,7 @@ export const te: Copy = {
     more: 'మరింత చదవండి',
     less: 'తక్కువ చూపించు',
     play: 'Google Playలో {rating} · {count} రేటింగ్‌లు',
+    anonymous: 'Niyyah సభ్యుడు',
   },
 
   footer: {

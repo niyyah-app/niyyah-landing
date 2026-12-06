@@ -444,6 +444,7 @@ export const so: Copy = {
     more: 'Akhri wax badan',
     less: 'Muuji wax yar',
     play: '{rating} Google Play · {count} qiimeyn',
+    anonymous: 'Xubin Niyyah',
   },
 
   footer: {

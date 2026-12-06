@@ -442,6 +442,7 @@ export const ms: Copy = {
     more: 'Baca lagi',
     less: 'Tunjuk kurang',
     play: '{rating} di Google Play · {count} penilaian',
+    anonymous: 'Ahli Niyyah',
   },
 
   footer: {

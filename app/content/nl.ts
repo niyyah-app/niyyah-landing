@@ -443,6 +443,7 @@ export const nl: Copy = {
     more: 'Lees meer',
     less: 'Minder tonen',
     play: '{rating} op Google Play · {count} beoordelingen',
+    anonymous: 'Niyyah-lid',
   },
 
   footer: {

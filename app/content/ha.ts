@@ -443,6 +443,7 @@ export const ha: Copy = {
     more: 'Karanta ƙari',
     less: 'Nuna kaɗan',
     play: '{rating} a Google Play · ƙima {count}',
+    anonymous: 'Memban Niyyah',
   },
 
   footer: {

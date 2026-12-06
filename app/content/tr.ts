@@ -442,6 +442,7 @@ export const tr: Copy = {
     more: 'Devamını oku',
     less: 'Daha az göster',
     play: "Google Play'de {rating} · {count} değerlendirme",
+    anonymous: 'Niyyah üyesi',
   },
 
   footer: {

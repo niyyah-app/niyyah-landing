@@ -443,6 +443,7 @@ export const ps: Copy = {
     more: 'نور ولولئ',
     less: 'لږ وښایاست',
     play: 'په Google Play کې {rating} · {count} درجې',
+    anonymous: 'د Niyyah غړی',
   },
 
   footer: {

@@ -443,6 +443,7 @@ export const tl: Copy = {
     more: 'Magbasa pa',
     less: 'Ipakita nang mas kaunti',
     play: '{rating} sa Google Play · {count} rating',
+    anonymous: 'Miyembro ng Niyyah',
   },
 
   footer: {

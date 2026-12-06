@@ -443,6 +443,7 @@ export const hi: Copy = {
     more: 'और पढ़ें',
     less: 'कम दिखाएँ',
     play: 'Google Play पर {rating} · {count} रेटिंग',
+    anonymous: 'Niyyah सदस्य',
   },
 
   footer: {

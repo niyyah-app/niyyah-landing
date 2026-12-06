@@ -443,6 +443,7 @@ export const tg: Copy = {
     more: 'Бештар хонед',
     less: 'Камтар нишон диҳед',
     play: '{rating} дар Google Play · {count} баҳо',
+    anonymous: 'Аъзои Niyyah',
   },
 
   footer: {

@@ -443,6 +443,7 @@ export const ku: Copy = {
     more: 'Zêdetir bixwîne',
     less: 'Kêmtir nîşan bide',
     play: '{rating} li Google Play · {count} nirxandin',
+    anonymous: 'Endamê Niyyah',
   },
 
   footer: {

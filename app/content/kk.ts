@@ -443,6 +443,7 @@ export const kk: Copy = {
     more: 'Толығырақ оқу',
     less: 'Азырақ көрсету',
     play: 'Google Play-де {rating} · {count} баға',
+    anonymous: 'Niyyah мүшесі',
   },
 
   footer: {

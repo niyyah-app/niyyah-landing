@@ -442,6 +442,7 @@ export const de: Copy = {
     more: 'Weiterlesen',
     less: 'Weniger anzeigen',
     play: '{rating} bei Google Play · {count} Bewertungen',
+    anonymous: 'Niyyah-Mitglied',
   },
 
   footer: {

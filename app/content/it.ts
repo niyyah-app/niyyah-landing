@@ -443,6 +443,7 @@ export const it: Copy = {
     more: 'Leggi di più',
     less: 'Mostra meno',
     play: '{rating} su Google Play · {count} valutazioni',
+    anonymous: 'Membro di Niyyah',
   },
 
   footer: {

@@ -242,10 +242,11 @@ onBeforeUnmount(() => {
                 decoding="async"
                 referrerpolicy="no-referrer"
               />
-              <span v-else class="tst__initial" aria-hidden="true">{{ t.first_name.charAt(0) }}</span>
+              <span v-else class="tst__initial" aria-hidden="true">{{ (t.first_name || 'N').charAt(0) }}</span>
             </span>
             <div>
-              <p class="tst__name">{{ t.first_name }}</p>
+              <!-- Prazno ime = anonimno mišljenje (5 zvjezdica bez pristanka, 6.12.2026). -->
+              <p class="tst__name">{{ t.first_name || c.testimonials.anonymous }}</p>
               <p class="tst__stars" role="img" :aria-label="ratingLabel(t.rating)">
                 <span v-for="n in 5" :key="n" :class="{ on: n <= t.rating }" aria-hidden="true">★</span>
               </p>

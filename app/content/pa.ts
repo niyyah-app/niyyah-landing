@@ -443,6 +443,7 @@ export const pa: Copy = {
     more: 'ਹੋਰ ਪੜ੍ਹੋ',
     less: 'ਘੱਟ ਦਿਖਾਓ',
     play: "Google Play 'ਤੇ {rating} · {count} ਰੇਟਿੰਗਾਂ",
+    anonymous: 'Niyyah ਮੈਂਬਰ',
   },
 
   footer: {

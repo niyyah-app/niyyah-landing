@@ -443,6 +443,7 @@ export const sq: Copy = {
     more: 'Lexo më shumë',
     less: 'Shfaq më pak',
     play: '{rating} në Google Play · {count} vlerësime',
+    anonymous: 'Anëtar i Niyyah',
   },
 
   footer: {

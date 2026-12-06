@@ -443,6 +443,7 @@ export const ug: Copy = {
     more: 'تېخىمۇ كۆپ ئوقۇش',
     less: 'ئازراق كۆرسىتىش',
     play: 'Google Play دا {rating} · {count} باھا',
+    anonymous: 'Niyyah ئەزاسى',
   },
 
   footer: {

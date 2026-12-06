@@ -443,6 +443,7 @@ export const ckb: Copy = {
     more: 'زیاتر بخوێنەوە',
     less: 'کەمتر پیشان بدە',
     play: '{rating} لە Google Play · {count} هەڵسەنگاندن',
+    anonymous: 'ئەندامی Niyyah',
   },
 
   footer: {

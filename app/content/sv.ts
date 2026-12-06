@@ -443,6 +443,7 @@ export const sv: Copy = {
     more: 'Läs mer',
     less: 'Visa mindre',
     play: '{rating} på Google Play · {count} betyg',
+    anonymous: 'Niyyah-medlem',
   },
 
   footer: {

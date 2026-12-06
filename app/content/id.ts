@@ -442,6 +442,7 @@ export const id: Copy = {
     more: 'Baca selengkapnya',
     less: 'Tampilkan lebih sedikit',
     play: '{rating} di Google Play · {count} penilaian',
+    anonymous: 'Anggota Niyyah',
   },
 
   footer: {

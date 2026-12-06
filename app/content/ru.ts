@@ -443,6 +443,7 @@ export const ru: Copy = {
     more: 'Читать дальше',
     less: 'Свернуть',
     play: '{rating} в Google Play · {count} оценок',
+    anonymous: 'Участник Niyyah',
   },
 
   footer: {
