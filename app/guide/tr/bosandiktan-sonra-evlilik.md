@@ -26,7 +26,7 @@ Boşandıktan sonra kadın, yeniden evlenebilmeden önce belli bir süre bekler.
 
 İddetin ne zaman başladığı, birlikte yaşamaya başlamadan önce gerçekleşen bir boşanmada ne olduğu, farklı boşanma türlerinde nasıl hesaplandığı ve eşi vefat eden kadın için neyin geçerli olduğu, ayrıntıların gerçekten önemli olduğu sorulardır. Bunlar için güvendiğin bir imama ya da müftülüğe danış ve boşanmanın nasıl gerçekleştiğini tam olarak anlat.
 
-Türkiye'de kadınlar için ayrıca kanuni bir bekleme süresi vardır; bu, dini iddetle aynı şey değildir. Resmi nikâh için nelerin gerektiğini nikâhı kıyacağın belediyeden ya da müftülükten öğren.
+Türkiye'de kadınlar için ayrıca kanuni bir bekleme süresi vardır; bu, dini iddetle aynı şey değildir. İkisinin farkı [Boşandıktan sonra ne zaman evlenilir](/tr/rehber/bosandiktan-sonra-ne-zaman-evlenilir) yazısında anlatılıyor. Resmi nikâh için nelerin gerektiğini nikâhı kıyacağın belediyeden ya da müftülükten öğren.
 
 ## Önceki evlilikten çocuklar
 

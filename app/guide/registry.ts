@@ -447,11 +447,71 @@ export const articles: GuideArticle[] = [
     key: 'taaruf',
     locale: 'id',
     slug: 'taaruf',
-    title: 'Ta\'aruf: arti, proses, dan pertanyaan sebelum menikah',
+    title: 'Pengertian ta\'aruf dalam Islam: maksud, dasar, dan prosesnya',
     description:
-      'Panduan ta\'aruf dalam Islam: apa bedanya dengan pacaran, batasan syariat, proses langkah demi langkah sampai khitbah, dan pertanyaan yang perlu dibicarakan.',
+      'Apa maksud ta\'aruf dalam Islam? Pengertian ta\'aruf, bedanya dengan pacaran, dalil dan batasannya, serta proses langkah demi langkah sampai khitbah.',
     published: '2026-11-23',
-    updated: '2026-11-23',
+    updated: '2026-12-09',
+  },
+  {
+    key: 'taaruf-pertanyaan',
+    locale: 'id',
+    slug: 'contoh-pertanyaan-taaruf',
+    title: 'Contoh pertanyaan ta\'aruf: dari tukar CV sampai sebelum khitbah',
+    description:
+      'Contoh pertanyaan ta\'aruf per topik dan tahap: agama, visi pernikahan, keluarga, keuangan, anak, kesehatan. Cara bertanya sopan dan tanda bahaya.',
+    published: '2026-12-09',
+    updated: '2026-12-09',
+  },
+  {
+    key: 'mas-kahwin-negeri',
+    locale: 'ms',
+    slug: 'kadar-mas-kahwin-mengikut-negeri',
+    title: 'Kadar mas kahwin mengikut negeri: Selangor, Sabah dan 12 negeri lain',
+    description:
+      'Kadar mas kahwin setiap negeri di Malaysia, dengan sumber dan tahun. Apa maksud julat nilai, beza dengan wang hantaran, tunai atau berhutang.',
+    published: '2026-12-09',
+    updated: '2026-12-09',
+  },
+  {
+    key: 'taaruf',
+    locale: 'ms',
+    slug: 'maksud-taaruf-dalam-islam',
+    title: 'Maksud ta\'aruf dalam Islam: dalil, batas dan langkah hingga bertunang',
+    description:
+      'Maksud ta\'aruf dalam Islam, dalilnya, beza dengan bercinta, peranan wali dan keluarga, serta langkah merisik, meminang dan bertunang.',
+    published: '2026-12-09',
+    updated: '2026-12-09',
+  },
+  {
+    key: 'nikah-sahidi',
+    locale: 'tr',
+    slug: 'nikah-sahidi-kimler-olabilir',
+    title: 'Nikâh şahidi kimler olabilir, kimler olamaz: dini ve resmi nikâhta şahit',
+    description:
+      'Nikâh şahidi kim olamaz: Hanefî ve Şâfiî mezhebinde şahitlik şartları, akraba, kadın ve yabancı şahit, resmi nikâhta şahit ve nikâhta sorulan sorular.',
+    published: '2026-12-09',
+    updated: '2026-12-09',
+  },
+  {
+    key: 'iddet-yeniden-evlilik',
+    locale: 'tr',
+    slug: 'bosandiktan-sonra-ne-zaman-evlenilir',
+    title: 'Boşandıktan sonra ne zaman evlenilir: iddet, 300 gün ve aynı kişiyle tekrar evlenmek',
+    description:
+      'Boşanan kişi ne zaman evlenebilir: iddet süreleri, TMK 300 gün kuralı ve kaldırılması, boş ol dedikten sonra tekrar evlenmek, üç talak ve hülle.',
+    published: '2026-12-09',
+    updated: '2026-12-09',
+  },
+  {
+    key: 'es-ve-anne-baba',
+    locale: 'tr',
+    slug: 'es-mi-anne-baba-mi-oncelikli',
+    title: 'Evlilikte eş mi, anne baba mı öncelikli: İslam\'da haklar ve denge',
+    description:
+      'Eş mi yoksa anne baba mı önceliklidir: ana babaya iyilik, eşin hakları, ayrı ev hakkı, gelin-kaynana sorunları ve evlenmeden önce konuşulacaklar.',
+    published: '2026-12-09',
+    updated: '2026-12-09',
   },
   {
     key: 'dopisivanje',

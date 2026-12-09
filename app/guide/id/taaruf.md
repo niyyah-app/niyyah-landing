@@ -1,6 +1,6 @@
 Banyak orang yang ingin menikah dengan cara yang diridai Allah memilih jalan ta'aruf: berkenalan dengan tujuan menikah, dalam batas syariat, dan dengan keterlibatan keluarga. Tulisan ini menjelaskan apa itu ta'aruf, bagaimana prosesnya dari awal sampai khitbah, pertanyaan apa yang sebaiknya dibicarakan, dan batasan apa yang tetap dijaga.
 
-## Apa itu ta'aruf
+## Pengertian ta'aruf
 
 Kata ta'aruf berasal dari bahasa Arab dan berarti saling mengenal. Kata ini dekat dengan ayat yang sering dikutip: Allah menciptakan manusia berbangsa-bangsa dan bersuku-suku supaya mereka saling mengenal (QS Al-Hujurat, 49:13).
 
@@ -97,3 +97,25 @@ Ketika kalian merasa cocok, salah satu dari kalian bisa memilih **„Lanjut lebi
 - Khitbah adalah janji, belum akad; batasan tetap berlaku sampai menikah.
 
 Untuk pertanyaan tentang keadaanmu sendiri, tanyakan kepada ustadz atau ulama yang kamu percaya. Semoga Allah memudahkan jalanmu menuju pernikahan yang sakinah, mawaddah, wa rahmah.
+
+## Pertanyaan yang sering diajukan
+
+### Apa pengertian ta'aruf?
+
+Ta'aruf berasal dari bahasa Arab yang berarti saling mengenal. Dalam konteks pernikahan, ta'aruf adalah proses perkenalan antara laki-laki dan perempuan yang sama-sama berniat menikah, dalam batas syariat dan dengan keterlibatan keluarga atau perantara.
+
+### Apa maksud ta'aruf dalam Islam?
+
+Maksudnya adalah mengenal calon pasangan secukupnya untuk memutuskan apakah akan menikah. Islam menganjurkan melihat calon pasangan sebelum melamar (HR Tirmidzi, Nasa'i), sambil tetap menjaga pandangan dan tidak berkhalwat (HR Bukhari, Muslim). Ta'aruf bukan istilah fikih dengan aturan baku; yang diatur syariat adalah batas-batasnya.
+
+### Apa bedanya ta'aruf dan pacaran?
+
+Ta'aruf punya tujuan yang jelas, yaitu menikah, punya batas (tanpa khalwat dan tanpa sentuhan), melibatkan keluarga, dan berakhir dengan keputusan: lanjut ke khitbah atau berhenti dengan baik. Pacaran umumnya tidak punya batas dan ujung seperti itu.
+
+### Berapa lama proses ta'aruf?
+
+Tidak ada ketentuan baku. Banyak keluarga menyepakati waktu yang tidak terlalu lama untuk memberi jawaban setelah nazhar dan istikharah. Yang penting tidak terburu-buru tanpa bertanya hal penting, dan tidak berlarut-larut tanpa keputusan.
+
+### Pertanyaan apa yang diajukan saat ta'aruf?
+
+Hal-hal yang menentukan kehidupan bersama: agama dan ibadah, visi pernikahan, keluarga, keuangan, tempat tinggal, anak, dan kesehatan. Contoh lengkap per tahap ada di [Contoh pertanyaan ta'aruf](/id/panduan/contoh-pertanyaan-taaruf).

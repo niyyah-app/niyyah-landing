@@ -37,7 +37,7 @@ Mas kahwin yang berhutang bukan formaliti. Jika suami meninggal dunia, ia dibaya
 
 **Minimum.** Dalam mazhab Syafie dan Hanbali tiada kadar minimum yang ditetapkan: apa sahaja yang bernilai dan boleh dimiliki sah dijadikan mas kahwin. Mazhab Hanafi pula menetapkan bahawa mas kahwin tidak boleh kurang daripada sepuluh dirham perak, dan mazhab Maliki mempunyai kadar minimumnya sendiri yang lebih rendah.
 
-Di Malaysia, kadar mas kahwin biasanya ditetapkan oleh pihak berkuasa agama di setiap negeri, dan kadarnya berbeza dari negeri ke negeri. Sebab itu kami tidak menyebut angka di sini: tanyalah pejabat agama Islam di tempat kamu atau jurunikah tentang kadar terkini.
+Di Malaysia, kadar mas kahwin biasanya ditetapkan oleh pihak berkuasa agama di setiap negeri, dan kadarnya berbeza dari negeri ke negeri. Angka yang dapat kami temui, dengan sumber dan tahunnya, ada dalam [Kadar mas kahwin mengikut negeri](/ms/panduan-nikah/kadar-mas-kahwin-mengikut-negeri). Tanyalah juga pejabat agama Islam di tempat kamu atau jurunikah tentang kadar terkini.
 
 **Maksimum.** Tiada had atas ditetapkan; ulama menjadikan ayat tentang "harta yang banyak" (4:20) sebagai dalil.
 
@@ -80,7 +80,7 @@ Ya. Mas kahwin ialah kewajipan suami dan hak isteri (An-Nisa', 4:4 dan 4:24). Na
 
 ### Berapa kadar mas kahwin di Malaysia?
 
-Kadar mas kahwin biasanya ditetapkan oleh pihak berkuasa agama setiap negeri, dan ia berbeza dari negeri ke negeri serta boleh dikemas kini. Sebab itu kami tidak menyebut angka di sini. Tanyalah pejabat agama Islam daerah atau jurunikah di tempat akad akan dilangsungkan tentang kadar terkini. Kadar itu ialah jumlah minimum yang dicatat; pasangan boleh bersetuju memberi lebih.
+Kadar mas kahwin biasanya ditetapkan oleh pihak berkuasa agama setiap negeri, dan ia berbeza dari negeri ke negeri serta boleh dikemas kini. Senarai mengikut negeri ada dalam [Kadar mas kahwin mengikut negeri](/ms/panduan-nikah/kadar-mas-kahwin-mengikut-negeri). Tanyalah pejabat agama Islam daerah atau jurunikah di tempat akad akan dilangsungkan tentang kadar terkini. Kadar itu ialah jumlah minimum yang dicatat; pasangan boleh bersetuju memberi lebih.
 
 ### Apa beza mas kahwin dan hantaran?
 
