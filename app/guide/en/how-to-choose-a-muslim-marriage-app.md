@@ -46,7 +46,7 @@ Every app says it is safe. Ask who reads a report when you send one, what they c
 
 Read the price list before you sign up, not after. Watch for subscriptions that renew on their own, and for safety features that are only available to people who pay.
 
-**In Niyyah:** everything that keeps you safe is free: mahram, questions before chat, locked conversations and moderation, plus 30 profiles and 20 likes a day and unlimited conversation with your matches. Extras are paid in coins, which you also earn for free every day. There is no subscription, so there is nothing to cancel. The full list is in the [FAQ on the Niyyah page](/en#pitanja).
+**In Niyyah:** everything that keeps you safe is free: mahram, questions before chat, locked conversations and moderation, plus daily profiles and likes in Discover and unlimited conversation with your matches. Extras are paid in coins, which you also earn for free every day. There is no subscription, so there is nothing to cancel. The full list is in the [FAQ on the Niyyah page](/en#pitanja).
 
 ## 9. What happens to your data?
 

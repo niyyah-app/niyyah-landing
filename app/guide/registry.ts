@@ -1735,6 +1735,18 @@ export const articles: GuideArticle[] = [
     updated: '2026-11-29',
     aboutApp: true,
   },
+  // ── poređenje s Muzz (vlasnik 11.12.2026: „uradi sve") ──────
+  {
+    key: 'muzz',
+    locale: 'en',
+    slug: 'niyyah-vs-muzz',
+    title: 'Niyyah vs Muzz: how two Muslim marriage apps differ',
+    description:
+      'Niyyah or Muzz? An honest comparison: size, family and mahram involvement, verification, photo privacy, pricing without subscription, and languages.',
+    published: '2026-12-11',
+    updated: '2026-12-11',
+    aboutApp: true,
+  },
 ]
 
 export function articlesIn(locale: string) {
