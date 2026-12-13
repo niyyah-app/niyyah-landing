@@ -31,7 +31,7 @@ Niyyah ist eine App für Muslime und Musliminnen, die einen Ehepartner suchen, e
 - **Die Familie an deiner Seite.** Eine Schwester kann bis zu drei Mahrams einladen, die das Gespräch im Mahram-Portal begleiten. Wie das abläuft, steht in [Familie im Gespräch](/de/ratgeber/familie-und-mahram-in-der-app).
 - **Echte Menschen.** Ein kurzes Selfie wird mit den Fotos im Profil verglichen, und Meldungen lesen echte Moderatoren. Mehr in [Profilprüfung](/de/ratgeber/profilpruefung).
 - **Fragen vor der ersten Nachricht.** Du kannst bis zu drei eigene Fragen stellen, die die andere Person beantwortet, bevor sich das Gespräch öffnet.
-- **Privatsphäre.** Dein genauer Standort wird nie angezeigt, und deine Fotos können sichtbar, verschwommen oder verborgen sein.
+- **Privatsphäre.** Dein genauer Standort wird nie angezeigt, und Frauen können ihre Fotos sichtbar, verschwommen oder verborgen halten.
 
 Die Registrierung ist kostenlos, ebenso alles, was dich schützt. Zusätze bezahlst du mit Coins, von denen du jeden Tag auch einige geschenkt bekommst.
 

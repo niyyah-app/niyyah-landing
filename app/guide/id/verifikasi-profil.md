@@ -40,13 +40,13 @@ Setiap foto profil juga melewati pemeriksaannya sendiri:
 
 ## Siapa yang melihat fotomu
 
-Foto diminta agar akun tidak bisa dikarang. Menunjukkannya kepada orang asing tidak wajib. Di pengaturan kamu memilih:
+Foto diminta agar akun tidak bisa dikarang. Foto laki-laki selalu terlihat. Perempuan tidak wajib menunjukkan fotonya kepada orang asing, dan di pengaturan ia memilih:
 
-- **Terlihat:** semua orang di Niyyah melihat fotomu.
-- **Diburamkan:** orang lain melihat versi buram sampai kamu membukanya untuk mereka.
-- **Disembunyikan:** tidak ada yang melihat sampai kamu membukanya.
+- **Terlihat:** semua orang di Niyyah melihat fotonya.
+- **Diburamkan:** orang lain melihat versi buram sampai ia membukanya untuk mereka.
+- **Disembunyikan:** tidak ada yang melihat sampai ia membukanya.
 
-Kecocokan tidak membuka fotomu dengan sendirinya. Kamu membukanya untuk satu orang, saat kamu memutuskan.
+Kecocokan tidak membuka fotonya dengan sendirinya. Ia membukanya untuk orang yang dipilihnya, saat ia memutuskan.
 
 ## Apa yang tidak dikatakan tanda itu
 

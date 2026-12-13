@@ -56,7 +56,7 @@ Jika kamu tinggal di Malaysia, Hong Kong, Taiwan, Arab Saudi, Jerman, atau tempa
 
 Profil di Niyyah tidak dimulai dari kolom kosong. Selain foto dan deskripsi, profil memuat hal yang dibicarakan sebelum akad: hubungan dengan agama, shalat, mazhab, jilbab, rencana menikah, anak, dan kesediaan pindah, juga pendidikan, pekerjaan, dan bahasa ibu. **Situasi** menunjukkan cara kamu berpikir tentang pernikahan, keluarga, keuangan, dan konflik, bukan hanya penampilanmu.
 
-- **Foto sesuai pilihanmu.** Foto bisa terlihat, diburamkan, atau disembunyikan, dan kamu membukanya untuk satu orang, saat kamu memutuskan.
+- **Perempuan menentukan fotonya sendiri.** Fotonya bisa terlihat, diburamkan, atau disembunyikan, dan ia membukanya untuk orang yang dipilihnya. Foto laki-laki selalu terlihat.
 - **Pertanyaan sebelum mengobrol.** Kamu menetapkan sampai tiga pertanyaan sendiri, dan pihak lain menjawabnya sebelum percakapan terbuka. Apa yang tidak muat di deskripsi, tanyakan di sana.
 - **Pemeriksaan wajah.** Swafoto singkat dibandingkan dengan foto di profil, jadi fotonya harus milikmu. Selengkapnya di tulisan [Verifikasi profil](/id/panduan/verifikasi-profil).
 

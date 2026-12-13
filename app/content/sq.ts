@@ -4,7 +4,7 @@ export const sq: Copy = {
   meta: {
     title: 'Niyyah — Aplikacioni hallall për të gjetur bashkëshortin',
     description:
-      'Niyyah është një aplikacion për muslimanët që kërkojnë martesë. Biseda hapet vetëm me interes të dyanshëm, mahremi mund të jetë në bisedë, dhe komuniteti moderohet. Falas, në nëntë gjuhë.',
+      'Niyyah është një aplikacion për muslimanët që kërkojnë martesë. Biseda hapet vetëm me interes të dyanshëm, mahremi mund të jetë në bisedë, dhe komuniteti moderohet. Falas, në 21 gjuhë.',
     ogAlt: 'Niyyah: Martesa, e kërkuar me nijet.',
   },
 
@@ -54,7 +54,7 @@ export const sq: Copy = {
     lead:
       'Niyyah është një aplikacion për muslimanët që kërkojnë seriozisht bashkëshort. Biseda hapet vetëm me interes të dyanshëm; me një pëlqim mund të dërgosh një mesazh të shkurtër. Mahremi mund të jetë në bisedë, dhe kufijtë i mban aplikacioni, jo ti.',
     secondary: 'Si funksionon mahremi',
-    micro: 'Falas. Aplikacioni është në nëntë gjuhë.',
+    micro: 'Falas. Aplikacioni është në 21 gjuhë.',
     imageAlt: 'Një kartë profili në Niyyah: namazi, medhhebi, planet për martesë dhe përqindja e përputhjes.',
   },
 
@@ -309,9 +309,9 @@ export const sq: Copy = {
   },
 
   languages: {
-    title: 'Faqja në gjuhën tënde, aplikacioni në nëntë gjuhë.',
+    title: 'Faqja dhe aplikacioni, të dyja në gjuhën tënde.',
     lead:
-      'Këtë faqe e lexon në shqip. Aplikacioni vetë, email-et dhe njoftimet janë në nëntë gjuhë: boshnjakisht, anglisht, gjermanisht, turqisht, arabisht, indonezisht, urdu, malajisht dhe frëngjisht. Arabishtja dhe urduja shkruhen nga e djathta në të majtë. Qoftë në Prishtinë, Tiranë, Sarajevë apo Cyrih.',
+      'Këtë faqe e lexon në shqip. Aplikacioni vetë, email-et dhe njoftimet janë në 21 gjuhë. Arabishtja dhe urduja shkruhen nga e djathta në të majtë. Qoftë në Prishtinë, Tiranë, Sarajevë apo Cyrih.',
   },
 
 
@@ -404,7 +404,7 @@ export const sq: Copy = {
       },
       {
         q: 'Në çfarë gjuhësh është aplikacioni?',
-        a: 'Në nëntë: boshnjakisht, anglisht, gjermanisht, turqisht, arabisht, indonezisht, urdu, malajisht dhe frëngjisht. Pajisjet në kroatisht dhe serbisht marrin vetvetiu boshnjakishten.',
+        a: 'Në 21: boshnjakisht, anglisht, gjermanisht, turqisht, arabisht, indonezisht, urdu, malajisht, frëngjisht, shqip, rusisht, persisht, pashtoisht, azerbajxhanisht, kazakisht, uzbekisht, hindisht, bengalisht, tamilisht, filipinisht dhe hausisht. Pajisjet në kroatisht dhe serbisht marrin vetvetiu boshnjakishten.',
       },
     ],
   },

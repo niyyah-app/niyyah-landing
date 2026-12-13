@@ -54,7 +54,7 @@ export const ms: Copy = {
     lead:
       'Niyyah ialah aplikasi untuk Muslim yang serius mencari pasangan hidup. Perbualan hanya terbuka apabila kedua-dua pihak berminat; bersama suka anda boleh menghantar satu mesej ringkas. Mahram boleh berada dalam perbualan, dan batasnya dijaga oleh aplikasi, bukan oleh anda.',
     secondary: 'Cara mahram berfungsi',
-    micro: 'Percuma. Aplikasinya dalam sembilan bahasa.',
+    micro: 'Percuma. Aplikasinya dalam 21 bahasa.',
     imageAlt: 'Kad profil dalam Niyyah: solat, mazhab, rancangan perkahwinan dan peratus keserasian.',
   },
 
@@ -311,7 +311,7 @@ export const ms: Copy = {
   languages: {
     title: 'Dalam bahasa anda, di mana pun anda berada.',
     lead:
-      'Aplikasi, e-mel dan pemberitahuan dalam sembilan bahasa. Bahasa Arab dan Urdu dibaca dari kanan ke kiri, sementara peranti berbahasa Croatia dan Serbia mendapat bahasa Bosnia secara automatik. Sama ada anda di Sarajevo, Vienna, Malmö atau Istanbul.',
+      'Aplikasi, e-mel dan pemberitahuan dalam 21 bahasa. Bahasa Arab dan Urdu dibaca dari kanan ke kiri, sementara peranti berbahasa Croatia dan Serbia mendapat bahasa Bosnia secara automatik. Sama ada anda di Sarajevo, Vienna, Malmö atau Istanbul.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const ms: Copy = {
       },
       {
         q: 'Aplikasi ini dalam bahasa apa?',
-        a: 'Sembilan: Bosnia, Inggeris, Jerman, Turki, Arab, Indonesia, Urdu, Melayu dan Perancis. Peranti berbahasa Croatia dan Serbia mendapat bahasa Bosnia secara automatik.',
+        a: '21 bahasa: Bosnia, Inggeris, Jerman, Turki, Arab, Indonesia, Urdu, Melayu, Perancis, Albania, Rusia, Parsi, Pashto, Azerbaijan, Kazakh, Uzbek, Hindi, Benggali, Tamil, Filipino dan Hausa. Peranti berbahasa Croatia dan Serbia mendapat bahasa Bosnia secara automatik.',
       },
     ],
   },

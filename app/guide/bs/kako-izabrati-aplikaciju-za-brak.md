@@ -28,7 +28,7 @@ Profil može napisati bilo ko, a sliku posuditi odakle hoće. Pitaj šta aplikac
 
 Mnogim sestrama nije prijatno da im lice vidi svaki stranac koji otvori aplikaciju. Aplikacija koja to razumije pušta tebe da biraš.
 
-**U Niyyah:** tvoje slike mogu biti vidljive, zamućene ili skrivene. Spoj ih sam po sebi ne otvara; otvaraš ih jednoj osobi, kad ti odlučiš.
+**U Niyyah:** žene biraju hoće li im slike biti vidljive, zamućene ili skrivene. Spoj ih sam po sebi ne otvara; žena ih otvara osobi koju izabere, kad ona odluči. Slike muškaraca su uvijek vidljive.
 
 ## 6. Možeš li pitati ono što je važno prije prve poruke?
 

@@ -54,7 +54,7 @@ Wenn du in Deutschland, Österreich oder der Schweiz lebst, schreib, wo, und wel
 
 Ein Profil in Niyyah beginnt nicht mit einem leeren Feld. Neben Fotos und Beschreibung trägt es das, worüber man vor der Nikah spricht: Verhältnis zum Glauben, Gebet, Rechtsschule, Hidschab, Heiratspläne, Kinder und Umzug, dazu Ausbildung, Beruf und Muttersprache. **Situationen** zeigen, wie du über Ehe, Familie, Finanzen und Streit denkst, nicht nur, wie du aussiehst.
 
-- **Fotos nach deiner Wahl.** Sie können sichtbar, verschwommen oder verborgen sein, und du öffnest sie einer Person, wenn du es entscheidest.
+- **Frauen entscheiden über ihre Fotos.** Sie können sichtbar, verschwommen oder verborgen sein, und die Frau öffnet sie der Person, die sie auswählt. Die Fotos von Männern sind immer sichtbar.
 - **Fragen vor dem Gespräch.** Du stellst bis zu drei eigene Fragen, und die andere Person beantwortet sie, bevor sich das Gespräch öffnet. Was nicht in die Beschreibung passt, fragst du dort.
 - **Gesichtsprüfung.** Ein kurzes Selfie wird mit den Fotos im Profil verglichen, also müssen die Fotos deine sein. Mehr in [Profilprüfung](/de/ratgeber/profilpruefung).
 

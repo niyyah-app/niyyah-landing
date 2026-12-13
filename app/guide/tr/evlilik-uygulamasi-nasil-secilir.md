@@ -28,7 +28,7 @@ Herkes bir profil yazıp başkasının fotoğrafını kullanabilir. Uygulamanın
 
 Birçok kız kardeş, yüzünün uygulamayı açan her yabancıya gösterilmesinden rahatsızdır. Bunu anlayan bir uygulama sana seçim hakkı verir.
 
-**Niyyah'ta:** fotoğrafların görünür, bulanık ya da gizli olabilir. Eşleşme onları kendiliğinden açmaz; bir seferde bir kişiye sen açarsın.
+**Niyyah'ta:** kadınlar fotoğraflarını görünür, bulanık ya da gizli tutabilir. Eşleşme onları kendiliğinden açmaz; kadın, seçtiği kişiye kendisi açar. Erkeklerin fotoğrafları her zaman görünür.
 
 ## 6. Önemli olanı ilk mesajdan önce sorabiliyor musun?
 

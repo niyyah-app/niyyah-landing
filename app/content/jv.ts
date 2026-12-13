@@ -4,7 +4,7 @@ export const jv: Copy = {
   meta: {
     title: 'Niyyah — Aplikasi halal kanggo nggoleki garwa',
     description:
-      'Niyyah iku aplikasi kanggo wong Islam sing nggoleki bebrayan. Pirembugan mung mbukak yen loro-lorone padha seneng, mahram bisa melu ing pirembugan, lan komunitase diawasi. Gratis, ing sanga basa.',
+      'Niyyah iku aplikasi kanggo wong Islam sing nggoleki bebrayan. Pirembugan mung mbukak yen loro-lorone padha seneng, mahram bisa melu ing pirembugan, lan komunitase diawasi. Gratis, ing 21 basa.',
     ogAlt: 'Niyyah: Bebrayan, digoleki kanthi niyat.',
   },
 
@@ -54,7 +54,7 @@ export const jv: Copy = {
     lead:
       'Niyyah iku aplikasi kanggo wong Islam sing temenan nggoleki garwa. Pirembugan mung mbukak yen loro-lorone padha seneng; bareng karo seneng sampeyan bisa ngirim siji pesen cekak. Mahram bisa melu ing pirembugan, lan wates-watese dijaga aplikasi — dudu sampeyan.',
     secondary: 'Carane mahram mlaku',
-    micro: 'Gratis. Aplikasine ana ing sanga basa.',
+    micro: 'Gratis. Aplikasine ana ing 21 basa.',
     imageAlt: 'Kertu profil ing Niyyah: salat, madzhab, rencana bebrayan lan persen cocoke.',
   },
 
@@ -309,9 +309,9 @@ export const jv: Copy = {
   },
 
   languages: {
-    title: 'Kaca iki nganggo basa sampeyan, aplikasine ing sanga basa.',
+    title: 'Kaca iki nganggo basa sampeyan, aplikasine ing 21 basa.',
     lead:
-      'Kaca iki sampeyan waca nganggo basa Jawa. Aplikasine dhewe, email lan kabar ana ing sanga basa: Bosnia, Inggris, Jerman, Turki, Arab, Indonesia, Urdu, Melayu lan Prancis. Arab lan Urdu diwaca saka tengen ngiwa. Sampeyan ing Surabaya, Yogyakarta, Dubai utawa Sarajevo.',
+      'Kaca iki sampeyan waca nganggo basa Jawa. Aplikasine dhewe, email lan kabar ana ing 21 basa. Arab lan Urdu diwaca saka tengen ngiwa. Sampeyan ing Surabaya, Yogyakarta, Dubai utawa Sarajevo.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const jv: Copy = {
       },
       {
         q: 'Aplikasine ana ing basa apa wae?',
-        a: 'Ing sanga: Bosnia, Inggris, Jerman, Turki, Arab, Indonesia, Urdu, Melayu lan Prancis. Piranti basa Kroasia lan Serbia otomatis entuk basa Bosnia.',
+        a: 'Ing 21 basa: Bosnia, Inggris, Jerman, Turki, Arab, Indonesia, Urdu, Melayu, Prancis, Albania, Rusia, Persia, Pashto, Azerbaijan, Kazakh, Uzbek, Hindi, Bengali, Tamil, Filipina lan Hausa. Piranti basa Kroasia lan Serbia otomatis entuk basa Bosnia.',
       },
     ],
   },

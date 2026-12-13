@@ -4,7 +4,7 @@ export const ha: Copy = {
   meta: {
     title: 'Niyyah — Manhajar halal don neman abokin aure',
     description:
-      'Niyyah manhaja ce ga Musulmin da ke neman aure. Tattaunawa na buɗewa ne kawai idan bangarorin biyu suna sha’awa, mahram na iya kasancewa cikin tattaunawa, kuma masu kula suna duba al’umma. Kyauta, cikin harsuna tara.',
+      'Niyyah manhaja ce ga Musulmin da ke neman aure. Tattaunawa na buɗewa ne kawai idan bangarorin biyu suna sha’awa, mahram na iya kasancewa cikin tattaunawa, kuma masu kula suna duba al’umma. Kyauta, cikin harsuna 21.',
     ogAlt: 'Niyyah: Aure, da ake nema da niyya.',
   },
 
@@ -54,7 +54,7 @@ export const ha: Copy = {
     lead:
       'Niyyah manhaja ce ga Musulmin da suke neman abokin aure da gaske. Tattaunawa na buɗewa ne kawai idan bangarorin biyu suna sha’awa; tare da so kana iya aika gajeren saƙo ɗaya. Mahram na iya kasancewa cikin tattaunawa, kuma manhajar ce ke riƙe iyakoki — ba kai ba.',
     secondary: 'Yadda mahram yake aiki',
-    micro: 'Kyauta. Manhajar tana cikin harsuna tara.',
+    micro: 'Kyauta. Manhajar tana cikin harsuna 21.',
     imageAlt: 'Katin bayanin martaba a Niyyah: sallah, mazhaba, shirye-shiryen aure da kaso na daidaito.',
   },
 
@@ -309,9 +309,9 @@ export const ha: Copy = {
   },
 
   languages: {
-    title: 'Shafin da harshenka, manhajar da harsuna tara.',
+    title: 'Shafin da manhajar, duka da harshenka.',
     lead:
-      'Kana karanta wannan shafin da Hausa. Manhajar kanta, imel da sanarwa suna cikin harsuna tara: Bosniyanci, Ingilishi, Jamusanci, Turkanci, Larabci, Indonesiyanci, Urdu, Malay da Faransanci. Larabci da Urdu ana karanta su daga dama zuwa hagu. Ko kana Kano, Abuja, Dubai ko Sarajevo.',
+      'Kana karanta wannan shafin da Hausa. Manhajar kanta, imel da sanarwa suna cikin harsuna 21. Larabci da Urdu ana karanta su daga dama zuwa hagu. Ko kana Kano, Abuja, Dubai ko Sarajevo.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const ha: Copy = {
       },
       {
         q: 'A wane harsuna manhajar take?',
-        a: 'A tara: Bosniyanci, Ingilishi, Jamusanci, Turkanci, Larabci, Indonesiyanci, Urdu, Malay da Faransanci. Na’urorin Croatian da Serbian suna samun Bosniyanci kai tsaye.',
+        a: 'A 21: Bosniyanci, Ingilishi, Jamusanci, Turkanci, Larabci, Indonesiyanci, Urdu, Malay, Faransanci, Albaniyanci, Rashanci, Farisanci, Pashtanci, Azerbaijanci, Kazakh, Uzbek, Hindi, Bengali, Tamil, Filipino da Hausa. Na’urorin Croatian da Serbian suna samun Bosniyanci kai tsaye.',
       },
     ],
   },

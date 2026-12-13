@@ -54,7 +54,7 @@ Ako živiš u Njemačkoj, Austriji, Švicarskoj ili dalje, napiši gdje, i koji 
 
 Profil u Niyyah ne počinje od praznog polja. Pored slika i opisa, nosi ono o čemu se razgovara prije nikaha: odnos prema vjeri, namaz, mezheb, hidžab, planove za brak, djecu i selidbu, kao i obrazovanje, zanimanje i maternji jezik. **Situacije** pokazuju kako razmišljaš o braku, porodici, finansijama i sukobima, ne samo kako izgledaš.
 
-- **Slike po tvom izboru.** Mogu biti vidljive, zamućene ili skrivene, a otvaraš ih jednoj osobi, kad ti odlučiš.
+- **Slike po izboru žene.** Ženine slike mogu biti vidljive, zamućene ili skrivene, a otvara ih osobi koju izabere, kad ona odluči. Slike muškaraca su uvijek vidljive.
 - **Pitanja prije razgovora.** Postaviš do tri svoja pitanja, a druga osoba odgovori prije nego što se razgovor otvori. Ono što ne stane u opis, pitaš tu.
 - **Provjera lica.** Kratak selfie se uporedi sa slikama na profilu, pa slike moraju biti tvoje. Više u tekstu [Provjera profila](/vodic/provjera-profila).
 

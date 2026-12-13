@@ -40,13 +40,13 @@ Her profil fotoğrafı da kendi kontrolünden geçer:
 
 ## Fotoğraflarını kim görür
 
-Hesaplar uydurulamasın diye fotoğraf istenir. Onu yabancılara göstermek ise zorunlu değildir. Ayarlarda seçersin:
+Hesaplar uydurulamasın diye fotoğraf istenir. Erkeklerin fotoğrafları her zaman görünür. Kadınlar ise fotoğraflarını yabancılara göstermek zorunda değildir ve ayarlarda seçer:
 
-- **Görünür:** Niyyah'taki herkes fotoğraflarını görür.
-- **Bulanık:** sen açana kadar diğerleri bulanık bir hâlini görür.
-- **Gizli:** sen açana kadar kimse görmez.
+- **Görünür:** Niyyah'taki herkes fotoğrafları görür.
+- **Bulanık:** kadın açana kadar diğerleri bulanık bir hâlini görür.
+- **Gizli:** kadın açana kadar kimse görmez.
 
-Eşleşme fotoğraflarını kendiliğinden açmaz. Onları, karar verdiğinde, bir seferde bir kişiye açarsın.
+Eşleşme bu fotoğrafları kendiliğinden açmaz. Kadın onları, karar verdiğinde, seçtiği kişiye açar.
 
 ## İşaretin söylemediği
 

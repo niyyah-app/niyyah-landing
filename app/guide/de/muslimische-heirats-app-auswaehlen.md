@@ -28,7 +28,7 @@ Ein Profil kann jeder schreiben, und ein Foto kann man sich von überall leihen.
 
 Vielen Schwestern ist es nicht angenehm, dass jeder Fremde, der die App öffnet, ihr Gesicht sieht. Eine App, die das versteht, lässt dich wählen.
 
-**In Niyyah:** Deine Fotos können sichtbar, verschwommen oder verborgen sein. Ein Match allein öffnet sie nicht; du öffnest sie einer Person, wenn du es entscheidest.
+**In Niyyah:** Frauen können ihre Fotos sichtbar, verschwommen oder verborgen halten. Ein Match allein öffnet sie nicht; die Frau öffnet sie der Person, die sie auswählt. Die Fotos von Männern sind immer sichtbar.
 
 ## 6. Kannst du das Wichtige vor der ersten Nachricht fragen?
 

@@ -54,7 +54,7 @@ Jika kamu tinggal di Jerman, United Kingdom, Australia atau tempat lain, tulisla
 
 Profil dalam Niyyah tidak bermula dengan ruang kosong. Selain gambar dan penerangan, ia memuatkan perkara yang dibincangkan sebelum akad nikah: hubungan dengan agama, solat, mazhab, tudung, rancangan perkahwinan, anak dan kesediaan berpindah, serta pendidikan, pekerjaan dan bahasa ibunda. **Situasi** menunjukkan cara kamu berfikir tentang perkahwinan, keluarga, kewangan dan perselisihan, bukan hanya rupa kamu.
 
-- **Gambar mengikut pilihan kamu.** Ia boleh kelihatan, dikaburkan atau disembunyikan, dan kamu membukanya kepada seorang demi seorang, apabila kamu memutuskan.
+- **Wanita menentukan gambarnya sendiri.** Gambarnya boleh kelihatan, dikaburkan atau disembunyikan, dan dia membukanya kepada orang yang dipilihnya. Gambar lelaki sentiasa kelihatan.
 - **Soalan sebelum berbual.** Kamu menetapkan sehingga tiga soalan sendiri, dan orang itu menjawabnya sebelum perbualan dibuka. Apa yang tidak muat dalam penerangan, kamu tanya di situ.
 - **Semakan wajah.** Swafoto ringkas dibandingkan dengan gambar di profil, jadi gambar mesti milik kamu. Lebih lanjut dalam [Pengesahan profil](/ms/panduan-nikah/pengesahan-profil).
 

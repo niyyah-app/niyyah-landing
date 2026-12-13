@@ -31,7 +31,7 @@ Niyyah ialah aplikasi untuk Muslim dan Muslimah yang mencari jodoh, dibina di Bo
 - **Keluarga di sisi kamu.** Seorang Muslimah boleh menjemput sehingga tiga mahram, yang mengikuti perbualan dalam Portal mahram. Cara ia berfungsi, ada dalam [Keluarga dalam perbualan](/ms/panduan-nikah/keluarga-dan-mahram-dalam-aplikasi).
 - **Orang yang benar.** Swafoto ringkas dibandingkan dengan gambar profil, dan laporan dibaca oleh moderator sebenar. Lebih lanjut dalam [Pengesahan profil](/ms/panduan-nikah/pengesahan-profil).
 - **Soalan sebelum mesej pertama.** Kamu boleh menetapkan sehingga tiga soalan sendiri yang dijawab oleh orang itu sebelum perbualan dibuka.
-- **Privasi.** Lokasi tepat kamu tidak pernah dipaparkan, dan gambar boleh kelihatan, dikaburkan atau disembunyikan.
+- **Privasi.** Lokasi tepat kamu tidak pernah dipaparkan, dan wanita boleh memilih sama ada gambarnya kelihatan, dikaburkan atau disembunyikan.
 
 Pendaftaran percuma, begitu juga semua yang melindungi kamu. Ciri tambahan dibayar dengan syiling, yang juga kamu terima percuma setiap hari.
 

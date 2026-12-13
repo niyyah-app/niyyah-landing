@@ -40,13 +40,13 @@ Svaka profilna slika prolazi i svoju provjeru:
 
 ## Ko vidi tvoje slike
 
-Slika se traži da se nalozi ne bi mogli izmisliti. Pokazati je strancima ne mora se. U postavkama biraš:
+Slika se traži da se nalozi ne bi mogli izmisliti. Slike muškaraca su uvijek vidljive. Žena svoje ne mora pokazati strancima, i u postavkama bira:
 
-- **Vidljive:** tvoje slike vide svi na Niyyah.
-- **Zamućene:** drugi vide zamućenu verziju dok im ih ne otvoriš.
-- **Skrivene:** niko ih ne vidi dok ih ne otvoriš.
+- **Vidljive:** slike vide svi na Niyyah.
+- **Zamućene:** drugi vide zamućenu verziju dok im ih ne otvori.
+- **Skrivene:** niko ih ne vidi dok ih ne otvori.
 
-Spoj sam po sebi ne otvara tvoje slike. Otvaraš ih jednoj osobi, kad ti odlučiš.
+Spoj sam po sebi ne otvara njene slike. Otvara ih osobi koju izabere, kad ona odluči.
 
 ## Šta oznaka ne kaže
 

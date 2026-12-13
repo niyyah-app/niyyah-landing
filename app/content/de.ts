@@ -54,7 +54,7 @@ export const de: Copy = {
     lead:
       'Niyyah ist eine App für Muslime, die ernsthaft einen Ehepartner suchen. Ein Gespräch öffnet sich erst bei gegenseitigem Interesse; mit einem Like kannst du eine kurze Nachricht senden. Ein Mahram kann im Gespräch sein, und die Grenzen hält die App — nicht du.',
     secondary: 'So funktioniert der Mahram',
-    micro: 'Kostenlos. Die App gibt es in neun Sprachen.',
+    micro: 'Kostenlos. Die App gibt es in 21 Sprachen.',
     imageAlt: 'Eine Profilkarte in Niyyah: Gebet, Madhhab, Heiratspläne und Übereinstimmung.',
   },
 
@@ -311,7 +311,7 @@ export const de: Copy = {
   languages: {
     title: 'In deiner Sprache, wo du auch bist.',
     lead:
-      'Die App, E-Mails und Benachrichtigungen in neun Sprachen. Arabisch und Urdu laufen von rechts nach links, und kroatische und serbische Geräte bekommen automatisch Bosnisch. Ob du in Sarajevo, Wien, Malmö oder Istanbul bist.',
+      'Die App, E-Mails und Benachrichtigungen in 21 Sprachen. Arabisch und Urdu laufen von rechts nach links, und kroatische und serbische Geräte bekommen automatisch Bosnisch. Ob du in Sarajevo, Wien, Malmö oder Istanbul bist.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const de: Copy = {
       },
       {
         q: 'In welchen Sprachen gibt es die App?',
-        a: 'In neun: Bosnisch, Englisch, Deutsch, Türkisch, Arabisch, Indonesisch, Urdu, Malaiisch und Französisch. Kroatische und serbische Geräte bekommen automatisch Bosnisch.',
+        a: 'In 21: Bosnisch, Englisch, Deutsch, Türkisch, Arabisch, Indonesisch, Urdu, Malaiisch, Französisch, Albanisch, Russisch, Persisch, Paschtu, Aserbaidschanisch, Kasachisch, Usbekisch, Hindi, Bengalisch, Tamil, Filipino und Haussa. Kroatische und serbische Geräte bekommen automatisch Bosnisch.',
       },
     ],
   },

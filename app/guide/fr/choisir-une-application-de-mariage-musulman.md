@@ -28,7 +28,7 @@ N’importe qui peut écrire un profil et emprunter une photo. Demande ce que l�
 
 Beaucoup de sœurs ne sont pas à l’aise à l’idée que leur visage soit montré à chaque inconnu qui ouvre l’application. Une application qui le comprend te laisse choisir.
 
-**Dans Niyyah :** tes photos peuvent être visibles, floutées ou masquées. Un match ne les ouvre pas à lui seul ; tu les ouvres à une personne à la fois.
+**Dans Niyyah :** les femmes peuvent garder leurs photos visibles, floutées ou masquées. Un match ne les ouvre pas à lui seul ; la femme les ouvre à la personne de son choix. Les photos des hommes sont toujours visibles.
 
 ## 6. Peux-tu demander l’essentiel avant le premier message ?
 

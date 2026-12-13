@@ -26,14 +26,14 @@ Bu soruları erken sormaya değer. Daha fazla fikir için [Evlilik öncesi sorul
 
 ## Niyyah'ta bu nasıl işler
 
-Niyyah, eş arayan Müslüman erkekler ve kadınlar için yapılmış bir uygulamadır. Bosna Hersek'te geliştirildi ve Türkçe dahil dokuz dilde kullanılabilir.
+Niyyah, eş arayan Müslüman erkekler ve kadınlar için yapılmış bir uygulamadır. Bosna Hersek'te geliştirildi ve Türkçe dahil 21 dilde kullanılabilir.
 
 - **Sadece evlilik niyetiyle.** Profil namazı, mezhebi, evlilik planlarını, çocukları ve taşınmayı gösterir; Keşfet sadece karşı cinsi gösterir.
 - **Sohbet ancak karşılıklı ilgiyle.** Sohbet ikiniz de birbirinizi beğendiğinizde açılır. Ondan önce beğeniyle birlikte en fazla bir kısa mesaj gider ve buna yalnızca geri beğenerek cevap verilir.
 - **Aile yanında.** Bir kız kardeş en çok üç mahremi davet edebilir; onlar sohbeti Mahrem portalında takip eder. Nasıl işlediğini [Sohbette aile](/tr/rehber/uygulamada-aile-ve-mahrem) yazısında anlattık.
 - **Gerçek insanlar.** Kısa bir selfie profildeki fotoğraflarla karşılaştırılır, şikâyetleri de gerçek moderatörler okur. Daha fazlası için [Profil doğrulama](/tr/rehber/profil-dogrulama).
 - **İlk mesajdan önce sorular.** Sohbet açılmadan önce karşı tarafın cevaplayacağı en çok üç soru belirleyebilirsin.
-- **Gizlilik.** Tam konumun hiçbir zaman gösterilmez; fotoğrafların görünür, bulanık ya da gizli olabilir.
+- **Gizlilik.** Tam konumun hiçbir zaman gösterilmez; kadınlar fotoğraflarını görünür, bulanık ya da gizli tutabilir.
 
 Kayıt ücretsizdir, seni koruyan her şey de öyle. Ekstralar coinle ödenir; coinleri her gün ücretsiz de kazanırsın.
 

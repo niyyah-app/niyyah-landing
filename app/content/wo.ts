@@ -4,7 +4,7 @@ export const wo: Copy = {
   meta: {
     title: 'Niyyah — App bu halal ngir gis sa jëkkër walla sa jabar',
     description:
-      'Niyyah ab app la ngir Jullit yi di wut takk. Waxtaan wi dafay ubbiku rekk su ñaari wet yi bëggee, mahram mën na nekk ci waxtaan wi, te mbootaay gi dañu koy saytu. Dara du fay, ci juróom-ñeenti làkk.',
+      'Niyyah ab app la ngir Jullit yi di wut takk. Waxtaan wi dafay ubbiku rekk su ñaari wet yi bëggee, mahram mën na nekk ci waxtaan wi, te mbootaay gi dañu koy saytu. Dara du fay, ci 21 làkk.',
     ogAlt: 'Niyyah: Takk, bi ñuy wut ak niyyat.',
   },
 
@@ -54,7 +54,7 @@ export const wo: Copy = {
     lead:
       'Niyyah ab app la ngir Jullit yi di wut ci lu wér kenn ku ñuy takk. Waxtaan wi dafay ubbiku rekk su ñaari wet yi bëggee; ak sa bëgg mën nga yónne benn bataaxal bu gàtt. Mahram mën na nekk ci waxtaan wi, te app bi moo di sàmm digg yi, du yow.',
     secondary: 'Naka la mahram doxe',
-    micro: 'Dara du fay. App bi ci juróom-ñeenti làkk la.',
+    micro: 'Dara du fay. App bi ci 21 làkk la.',
     imageAlt: 'Kart bu profil ci Niyyah: julli, mazhab, xalaat yu takk ak limu màndargaayu.',
   },
 
@@ -309,9 +309,9 @@ export const wo: Copy = {
   },
 
   languages: {
-    title: 'Xët wi ci sa làkk, app bi ci juróom-ñeenti làkk.',
+    title: 'Xët wi ci sa làkk, app bi ci 21 làkk.',
     lead:
-      'Xët wii dangay ko jàng ci Wolof. App bi ci boppam, email yi ak xibaar yi ci juróom-ñeenti làkk lañu: Bosni, Angale, Almaa, Turki, Araab, Indonesi, Urdu, Malee ak Faraas. Araab ak Urdu dañuy jàng dale ci ndeyjoor ba càmmoñ. Su nga nekkee Dakar, Tuubaa, Dubai walla Sarajevo.',
+      'Xët wii dangay ko jàng ci Wolof. App bi ci boppam, email yi ak xibaar yi ci 21 làkk lañu. Araab ak Urdu dañuy jàng dale ci ndeyjoor ba càmmoñ. Su nga nekkee Dakar, Tuubaa, Dubai walla Sarajevo.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const wo: Copy = {
       },
       {
         q: 'Ci ban làkk la app bi nekk?',
-        a: 'Ci juróom-ñeent: Bosni, Angale, Almaa, Turki, Araab, Indonesi, Urdu, Malee ak Faraas. Jumtukaay yu Krowasi ak Serbi dañuy jot Bosni ci seen bopp.',
+        a: 'Ci 21 làkk: Bosni, Angale, Almaa, Turki, Araab, Indonesi, Urdu, Malee, Faraas, Albane, Rus, Pers, Pasto, Aserbayjane, Kasax, Usbek, Hindi, Baŋla, Tamil, Filipiye ak Hawsa. Jumtukaay yu Krowasi ak Serbi dañuy jot Bosni ci seen bopp.',
       },
     ],
   },

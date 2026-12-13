@@ -28,7 +28,7 @@ Siapa saja bisa menulis profil dan meminjam foto. Tanyakan apa yang dilakukan ap
 
 Banyak perempuan tidak nyaman jika wajahnya ditampilkan kepada setiap orang asing yang membuka aplikasi. Aplikasi yang memahami hal ini memberimu pilihan.
 
-**Di Niyyah:** fotomu bisa terlihat, diburamkan, atau disembunyikan. Kecocokan tidak membukanya dengan sendirinya; kamu membukanya untuk satu orang pada satu waktu.
+**Di Niyyah:** perempuan bisa memilih fotonya terlihat, diburamkan, atau disembunyikan. Kecocokan tidak membukanya dengan sendirinya; ia membukanya untuk orang yang dipilihnya. Foto laki-laki selalu terlihat.
 
 ## 6. Bisakah kamu menanyakan hal penting sebelum pesan pertama?
 

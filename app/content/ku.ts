@@ -4,7 +4,7 @@ export const ku: Copy = {
   meta: {
     title: 'Niyyah — Sepana helal ji bo dîtina hevjînê',
     description:
-      'Niyyah sepanek e ji bo misilmanên ku li zewacê digerin. Axaftin tenê bi eleqeya herdu aliyan vedibe, mehrem dikare di axaftinê de be, û civak di bin çavdêriyê de ye. Belaş, bi neh zimanan.',
+      'Niyyah sepanek e ji bo misilmanên ku li zewacê digerin. Axaftin tenê bi eleqeya herdu aliyan vedibe, mehrem dikare di axaftinê de be, û civak di bin çavdêriyê de ye. Belaş, bi 21 zimanan.',
     ogAlt: 'Niyyah: Zewac, ku bi niyetê tê gerîn.',
   },
 
@@ -54,7 +54,7 @@ export const ku: Copy = {
     lead:
       'Niyyah sepanek e ji bo misilmanên ku bi ciddî li hevjînê digerin. Axaftin tenê bi eleqeya herdu aliyan vedibe; bi ecibandinê re tu dikarî peyameke kurt bişînî. Mehrem dikare di axaftinê de be, û sînoran sepan diparêze — ne tu.',
     secondary: 'Mehrem çawa dixebite',
-    micro: 'Belaş. Sepan bi neh zimanan e.',
+    micro: 'Belaş. Sepan bi 21 zimanan e.',
     imageAlt: 'Qerta profîlê ya Niyyah: nimêj, mezheb, planên zewacê û rêjeya lihevhatinê.',
   },
 
@@ -309,9 +309,9 @@ export const ku: Copy = {
   },
 
   languages: {
-    title: 'Rûpel bi zimanê te, sepan bi neh zimanan.',
+    title: 'Rûpel bi zimanê te, sepan bi 21 zimanan.',
     lead:
-      'Tu vê rûpelê bi kurdî dixwînî. Sepan bi xwe, e-name û agahdarî bi neh zimanan in: bosnî, îngilîzî, almanî, tirkî, erebî, îndonezî, urdû, malayî û fransî. Erebî û urdû ji rastê ber bi çepê ve tên xwendin. Li Hewlêrê bî, li Amedê, li Dubai an li Sarayevoyê.',
+      'Tu vê rûpelê bi kurdî dixwînî. Sepan bi xwe, e-name û agahdarî bi 21 zimanan in. Erebî û urdû ji rastê ber bi çepê ve tên xwendin. Li Hewlêrê bî, li Amedê, li Dubai an li Sarayevoyê.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const ku: Copy = {
       },
       {
         q: 'Sepan bi kîjan zimanan e?',
-        a: 'Bi neh zimanan: bosnî, îngilîzî, almanî, tirkî, erebî, îndonezî, urdû, malayî û fransî. Amûrên bi xirwatî û sirbî bixweber bosnî distînin.',
+        a: 'Bi 21 zimanan: bosnî, îngilîzî, almanî, tirkî, erebî, îndonezî, urdû, malayî, fransî, arnawidî, rûsî, farisî, peştûyî, azerbaycanî, qazaxî, ozbekî, hindî, bengalî, tamîlî, fîlîpînî û hawsayî. Amûrên bi xirwatî û sirbî bixweber bosnî distînin.',
       },
     ],
   },

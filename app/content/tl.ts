@@ -4,7 +4,7 @@ export const tl: Copy = {
   meta: {
     title: 'Niyyah — Ang halal na app para makahanap ng mapapangasawa',
     description:
-      'Ang Niyyah ay app para sa mga Muslim na naghahanap ng kasal. Bumubukas lang ang usapan kapag parehong interesado, puwedeng nasa usapan ang mahram, at binabantayan ng mga moderator ang komunidad. Libre, sa siyam na wika.',
+      'Ang Niyyah ay app para sa mga Muslim na naghahanap ng kasal. Bumubukas lang ang usapan kapag parehong interesado, puwedeng nasa usapan ang mahram, at binabantayan ng mga moderator ang komunidad. Libre, sa 21 wika.',
     ogAlt: 'Niyyah: Kasal, hinahanap nang may layunin.',
   },
 
@@ -54,7 +54,7 @@ export const tl: Copy = {
     lead:
       'Ang Niyyah ay app para sa mga Muslim na seryosong naghahanap ng mapapangasawa. Bumubukas lang ang usapan kapag parehong interesado; kasabay ng like, puwede kang magpadala ng isang maikling mensahe. Puwedeng nasa usapan ang mahram, at ang app ang humahawak sa mga hangganan — hindi ikaw.',
     secondary: 'Paano gumagana ang mahram',
-    micro: 'Libre. Nasa siyam na wika ang app.',
+    micro: 'Libre. Nasa 21 wika ang app.',
     imageAlt: 'Isang profile card sa Niyyah: pagdarasal, madhhab, mga plano sa kasal at porsiyento ng pagkakatugma.',
   },
 
@@ -309,9 +309,9 @@ export const tl: Copy = {
   },
 
   languages: {
-    title: 'Ang pahina sa wika mo, ang app sa siyam na wika.',
+    title: 'Ang pahina at ang app, parehong nasa wika mo.',
     lead:
-      'Binabasa mo ang pahinang ito sa Filipino. Ang app mismo, ang mga email at abiso ay nasa siyam na wika: Bosnian, Ingles, Aleman, Turko, Arabe, Indonesian, Urdu, Malay at Pranses. Mula kanan pakaliwa ang Arabe at Urdu. Nasa Dubai ka man, Doha, Maynila o Sarajevo.',
+      'Binabasa mo ang pahinang ito sa Filipino. Ang app mismo, ang mga email at abiso ay nasa 21 wika. Mula kanan pakaliwa ang Arabe at Urdu. Nasa Dubai ka man, Doha, Maynila o Sarajevo.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const tl: Copy = {
       },
       {
         q: 'Sa anong mga wika ang app?',
-        a: 'Sa siyam: Bosnian, Ingles, Aleman, Turko, Arabe, Indonesian, Urdu, Malay at Pranses. Awtomatikong nakakakuha ng Bosnian ang mga device na Croatian at Serbian.',
+        a: 'Sa 21: Bosnian, Ingles, Aleman, Turko, Arabe, Indonesian, Urdu, Malay, Pranses, Albanian, Russian, Persian, Pashto, Azerbaijani, Kazakh, Uzbek, Hindi, Bangla, Tamil, Filipino at Hausa. Awtomatikong nakakakuha ng Bosnian ang mga device na Croatian at Serbian.',
       },
     ],
   },

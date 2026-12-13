@@ -4,7 +4,7 @@ export const so: Copy = {
   meta: {
     title: 'Niyyah — Abka xalaal ah oo lagu helo lamaane guur',
     description:
-      'Niyyah waa ab loogu talagalay Muslimiinta guur raadinaya. Wadahadalku ma furmo ilaa labada dhinac ay xiiseeyaan, maxram wuu ku jiri karaa wadahadalka, bulshadana waa la kormeeraa. Bilaash, sagaal luqad.',
+      'Niyyah waa ab loogu talagalay Muslimiinta guur raadinaya. Wadahadalku ma furmo ilaa labada dhinac ay xiiseeyaan, maxram wuu ku jiri karaa wadahadalka, bulshadana waa la kormeeraa. Bilaash, 21 luqadood.',
     ogAlt: 'Niyyah: Guur, oo niyad lagu raadiyo.',
   },
 
@@ -54,7 +54,7 @@ export const so: Copy = {
     lead:
       'Niyyah waa ab loogu talagalay Muslimiinta si dhab ah lamaane guur raadinaya. Wadahadalku ma furmo ilaa labada dhinac ay xiiseeyaan; jeclaysi waxaad la diri kartaa hal fariin oo gaaban. Maxram wuu ku jiri karaa wadahadalka, xadduudkana abka ayaa ilaaliya, adiga maaha.',
     secondary: 'Sida maxramku u shaqeeyo',
-    micro: 'Bilaash. Abka waa sagaal luqad.',
+    micro: 'Bilaash. Abka waa 21 luqadood.',
     imageAlt: 'Kaadh profile ah Niyyah: salaadda, madhabta, qorshaha guurka iyo boqolkiiba isku-ekaanshaha.',
   },
 
@@ -309,9 +309,9 @@ export const so: Copy = {
   },
 
   languages: {
-    title: 'Boggan luqaddaada, abka sagaal luqad.',
+    title: 'Boggan luqaddaada, abka 21 luqadood.',
     lead:
-      'Boggan waxaad ku akhrisanaysaa Soomaali. Abka laftiisa, iimaylada iyo ogeysiisyada waxay ku yaalaan sagaal luqad: Bosniyaan, Ingiriis, Jarmal, Turki, Carabi, Indoneesiyaan, Urdu, Malay iyo Faransiis. Carabi iyo Urdu waxay socdaan midig ilaa bidix. Haddii aad joogto Muqdisho, Hargeysa, Sarajevo ama Minneapolis.',
+      'Boggan waxaad ku akhrisanaysaa Soomaali. Abka laftiisa, iimaylada iyo ogeysiisyada waxay ku yaalaan 21 luqadood. Carabi iyo Urdu waxay socdaan midig ilaa bidix. Haddii aad joogto Muqdisho, Hargeysa, Sarajevo ama Minneapolis.',
   },
 
 
@@ -404,7 +404,7 @@ export const so: Copy = {
       },
       {
         q: 'Abka luqaddee ku yaal?',
-        a: 'Sagaal: Bosniyaan, Ingiriis, Jarmal, Turki, Carabi, Indoneesiyaan, Urdu, Malay iyo Faransiis. Qalabka Kirowaadiyaan iyo Seerbiyaan si iskeed ah waxay helaan Bosniyaan.',
+        a: '21: Bosniyaan, Ingiriis, Jarmal, Turki, Carabi, Indoneesiyaan, Urdu, Malay, Faransiis, Albeeniyaan, Ruush, Faarisi, Bashtuu, Asarbayjan, Kasaaq, Usbakis, Hindi, Bangaali, Tamiil, Filibiino iyo Hawsa. Qalabka Kirowaadiyaan iyo Seerbiyaan si iskeed ah waxay helaan Bosniyaan.',
       },
     ],
   },

@@ -40,13 +40,13 @@ Setiap gambar profil melalui semakannya sendiri:
 
 ## Siapa yang melihat gambar kamu
 
-Gambar diwajibkan supaya akaun tidak boleh direka-reka. Menunjukkannya kepada orang asing tidak diwajibkan. Dalam tetapan, kamu memilih:
+Gambar diwajibkan supaya akaun tidak boleh direka-reka. Gambar lelaki sentiasa kelihatan. Wanita tidak diwajibkan menunjukkan gambarnya kepada orang asing, dan dalam tetapan dia memilih:
 
-- **Terbuka:** semua orang di Niyyah melihat gambar kamu.
-- **Kabur:** orang lain melihat versi kabur sehingga kamu membukanya kepada mereka.
-- **Tersembunyi:** tiada siapa melihatnya sehingga kamu membukanya.
+- **Terbuka:** semua orang di Niyyah melihat gambarnya.
+- **Kabur:** orang lain melihat versi kabur sehingga dia membukanya kepada mereka.
+- **Tersembunyi:** tiada siapa melihatnya sehingga dia membukanya.
 
-Padanan tidak membuka gambar kamu dengan sendirinya. Kamu membukanya kepada seorang demi seorang, apabila kamu yang memutuskan.
+Padanan tidak membuka gambarnya dengan sendirinya. Dia membukanya kepada orang yang dipilihnya, apabila dia yang memutuskan.
 
 ## Apa yang tidak dikatakan oleh lencana
 

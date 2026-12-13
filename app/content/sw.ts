@@ -4,7 +4,7 @@ export const sw: Copy = {
   meta: {
     title: 'Niyyah — Programu halali ya kutafuta mwenzi wa ndoa',
     description:
-      'Niyyah ni programu kwa Waislamu wanaotafuta ndoa. Gumzo hufunguka tu pande zote mbili zikipendezwa, mahramu anaweza kuwa ndani ya mazungumzo, na jumuiya inasimamiwa. Bila malipo, kwa lugha tisa.',
+      'Niyyah ni programu kwa Waislamu wanaotafuta ndoa. Gumzo hufunguka tu pande zote mbili zikipendezwa, mahramu anaweza kuwa ndani ya mazungumzo, na jumuiya inasimamiwa. Bila malipo, kwa lugha 21.',
     ogAlt: 'Niyyah: Ndoa, inayotafutwa kwa nia.',
   },
 
@@ -54,7 +54,7 @@ export const sw: Copy = {
     lead:
       'Niyyah ni programu kwa Waislamu wanaotafuta mwenzi wa ndoa kwa dhati. Gumzo hufunguka tu pande zote mbili zikipendezwa; pamoja na pendo unaweza kutuma ujumbe mmoja mfupi. Mahramu anaweza kuwa ndani ya mazungumzo, na mipaka inashikiliwa na programu, sio na wewe.',
     secondary: 'Jinsi mahramu hufanya kazi',
-    micro: 'Bila malipo. Programu ipo kwa lugha tisa.',
+    micro: 'Bila malipo. Programu ipo kwa lugha 21.',
     imageAlt: 'Kadi ya wasifu katika Niyyah: swala, madhehebu, mipango ya ndoa na asilimia ya kufanana.',
   },
 
@@ -309,9 +309,9 @@ export const sw: Copy = {
   },
 
   languages: {
-    title: 'Ukurasa kwa lugha yako, programu kwa lugha tisa.',
+    title: 'Ukurasa kwa lugha yako, programu kwa lugha 21.',
     lead:
-      'Ukurasa huu unausoma kwa Kiswahili. Programu yenyewe, barua pepe na taarifa zipo kwa lugha tisa: Kibosnia, Kiingereza, Kijerumani, Kituruki, Kiarabu, Kiindonesia, Kiurdu, Kimalay na Kifaransa. Kiarabu na Kiurdu vinasomwa kutoka kulia kwenda kushoto. Uwe Dar es Salaam, Mombasa, Sarajevo au London.',
+      'Ukurasa huu unausoma kwa Kiswahili. Programu yenyewe, barua pepe na taarifa zipo kwa lugha 21. Kiarabu na Kiurdu vinasomwa kutoka kulia kwenda kushoto. Uwe Dar es Salaam, Mombasa, Sarajevo au London.',
   },
 
 
@@ -404,7 +404,7 @@ export const sw: Copy = {
       },
       {
         q: 'Programu ipo kwa lugha zipi?',
-        a: 'Kwa tisa: Kibosnia, Kiingereza, Kijerumani, Kituruki, Kiarabu, Kiindonesia, Kiurdu, Kimalay na Kifaransa. Vifaa vya Kikroeshia na Kiserbia vinapata Kibosnia moja kwa moja.',
+        a: 'Kwa lugha 21: Kibosnia, Kiingereza, Kijerumani, Kituruki, Kiarabu, Kiindonesia, Kiurdu, Kimalay, Kifaransa, Kialbania, Kirusi, Kiajemi, Kipashto, Kiazerbaijani, Kikazakh, Kiuzbeki, Kihindi, Kibengali, Kitamili, Kifilipino na Kihausa. Vifaa vya Kikroeshia na Kiserbia vinapata Kibosnia moja kwa moja.',
       },
     ],
   },

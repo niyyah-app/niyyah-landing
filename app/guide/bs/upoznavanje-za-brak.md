@@ -92,7 +92,7 @@ Niyyah je aplikacija za muslimane i muslimanke koji traže bračnog druga, napra
 - **Porodica uz tebe.** Sestra može pozvati do troje mahrema, koji prate razgovor u Mahrem portalu. Kako to ide, piše u tekstu [Porodica u razgovoru](/vodic/porodica-i-mahrem-u-aplikaciji).
 - **Stvarni ljudi.** Kratak selfie se uporedi sa slikama na profilu, a prijave čitaju stvarni moderatori.
 - **Pitanja prije prve poruke.** Možeš postaviti do tri svoja pitanja na koja druga osoba odgovori prije nego što se razgovor otvori.
-- **Privatnost.** Tvoja tačna lokacija se nikad ne prikazuje, a slike mogu biti vidljive, zamućene ili skrivene.
+- **Privatnost.** Tvoja tačna lokacija se nikad ne prikazuje, a žene mogu birati hoće li im slike biti vidljive, zamućene ili skrivene.
 
 Registracija je besplatna, a dodatne funkcije se plaćaju coinsima.
 

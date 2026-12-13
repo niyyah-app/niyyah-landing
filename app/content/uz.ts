@@ -4,7 +4,7 @@ export const uz: Copy = {
   meta: {
     title: 'Niyyah — Turmush o‘rtog‘i topish uchun halol ilova',
     description:
-      'Niyyah nikohga intilgan musulmonlar uchun ilova. Suhbat faqat ikki tomon qiziqsa ochiladi, suhbatda mahram bo‘lishi mumkin, jamoa esa nazorat ostida. Bepul, to‘qqiz tilda.',
+      'Niyyah nikohga intilgan musulmonlar uchun ilova. Suhbat faqat ikki tomon qiziqsa ochiladi, suhbatda mahram bo‘lishi mumkin, jamoa esa nazorat ostida. Bepul, 21 tilda.',
     ogAlt: 'Niyyah: Niyat bilan izlangan nikoh.',
   },
 
@@ -54,7 +54,7 @@ export const uz: Copy = {
     lead:
       'Niyyah jiddiy ravishda turmush o‘rtog‘i izlayotgan musulmonlar uchun ilova. Suhbat faqat ikki tomon qiziqsa ochiladi; yoqtirish bilan birga bitta qisqa xabar yuborishingiz mumkin. Suhbatda mahram bo‘lishi mumkin, chegaralarni esa siz emas, ilova saqlaydi.',
     secondary: 'Mahram qanday ishlaydi',
-    micro: 'Bepul. Ilova to‘qqiz tilda.',
+    micro: 'Bepul. Ilova 21 tilda.',
     imageAlt: 'Niyyah’dagi profil kartasi: namoz, mazhab, nikoh rejalari va moslik foizi.',
   },
 
@@ -309,9 +309,9 @@ export const uz: Copy = {
   },
 
   languages: {
-    title: 'Sahifa sizning tilingizda, ilova to‘qqiz tilda.',
+    title: 'Sahifa ham, ilova ham sizning tilingizda.',
     lead:
-      'Bu sahifani o‘zbekcha o‘qiyapsiz. Ilovaning o‘zi, e-pochtalar va bildirishnomalar to‘qqiz tilda: bosniyacha, inglizcha, nemischa, turkcha, arabcha, indonezcha, urdu, malaycha va fransuzcha. Arab va urdu o‘ngdan chapga yoziladi. Toshkentda bo‘ling, Samarqandda, Sarayevoda yoki Istanbulda.',
+      'Bu sahifani o‘zbekcha o‘qiyapsiz. Ilovaning o‘zi, e-pochtalar va bildirishnomalar 21 tilda. Arab va urdu o‘ngdan chapga yoziladi. Toshkentda bo‘ling, Samarqandda, Sarayevoda yoki Istanbulda.',
   },
 
 
@@ -404,7 +404,7 @@ export const uz: Copy = {
       },
       {
         q: 'Ilova qaysi tillarda?',
-        a: 'To‘qqiz tilda: bosniyacha, inglizcha, nemischa, turkcha, arabcha, indonezcha, urdu, malaycha va fransuzcha. Xorvat va serb qurilmalari o‘zidan bosniyachani oladi.',
+        a: '21 tilda: bosniyacha, inglizcha, nemischa, turkcha, arabcha, indonezcha, urdu, malaycha, fransuzcha, albancha, ruscha, forscha, pushtucha, ozarbayjoncha, qozoqcha, o‘zbekcha, hindcha, bengalcha, tamilcha, filipincha va xausacha. Xorvat va serb qurilmalari o‘zidan bosniyachani oladi.',
       },
     ],
   },

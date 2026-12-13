@@ -40,13 +40,13 @@ Jedes Profilfoto durchläuft eine eigene Prüfung:
 
 ## Wer deine Fotos sieht
 
-Ein Foto wird verlangt, damit niemand Konten erfinden kann. Fremden zeigen musst du es nicht. In den Einstellungen wählst du:
+Ein Foto wird verlangt, damit niemand Konten erfinden kann. Die Fotos von Männern sind immer sichtbar. Frauen müssen ihre Fotos Fremden nicht zeigen und wählen in den Einstellungen:
 
-- **Sichtbar:** Alle auf Niyyah sehen deine Fotos.
-- **Verschwommen:** Andere sehen eine verschwommene Version, bis du ihnen deine Fotos öffnest.
-- **Verborgen:** Niemand sieht sie, bis du sie öffnest.
+- **Sichtbar:** Alle auf Niyyah sehen die Fotos.
+- **Verschwommen:** Andere sehen eine verschwommene Version, bis sie ihnen geöffnet werden.
+- **Verborgen:** Niemand sieht sie, bis die Frau sie öffnet.
 
-Ein Match allein öffnet deine Fotos nicht. Du öffnest sie einer Person, wenn du es entscheidest.
+Ein Match allein öffnet ihre Fotos nicht. Die Frau öffnet sie der Person, die sie auswählt, wenn sie es entscheidet.
 
 ## Was das Zeichen nicht sagt
 

@@ -4,7 +4,7 @@ export const nl: Copy = {
   meta: {
     title: 'Niyyah — De halal app om een huwelijkspartner te vinden',
     description:
-      'Niyyah is een app voor moslims die op zoek zijn naar een huwelijk. Een gesprek gaat pas open bij wederzijdse interesse, een mahram kan meelezen in het gesprek, en de gemeenschap wordt gemodereerd. Gratis, in negen talen.',
+      'Niyyah is een app voor moslims die op zoek zijn naar een huwelijk. Een gesprek gaat pas open bij wederzijdse interesse, een mahram kan meelezen in het gesprek, en de gemeenschap wordt gemodereerd. Gratis, in 21 talen.',
     ogAlt: 'Niyyah: een huwelijk, gezocht met intentie.',
   },
 
@@ -54,7 +54,7 @@ export const nl: Copy = {
     lead:
       'Niyyah is een app voor moslims die serieus een huwelijkspartner zoeken. Een gesprek gaat pas open bij wederzijdse interesse; met een like kun je één kort bericht sturen. Een mahram kan meelezen in het gesprek, en de grenzen worden bewaakt door de app — niet door jou.',
     secondary: 'Hoe de mahram werkt',
-    micro: 'Gratis. De app is er in negen talen.',
+    micro: 'Gratis. De app is er in 21 talen.',
     imageAlt: 'Een profielkaart in Niyyah: gebed, madhhab, huwelijksplannen en matchpercentage.',
   },
 
@@ -309,9 +309,9 @@ export const nl: Copy = {
   },
 
   languages: {
-    title: 'De pagina in jouw taal, de app in negen talen.',
+    title: 'De pagina in jouw taal, de app in 21 talen.',
     lead:
-      'Deze pagina lees je in het Nederlands. De app zelf, de e-mails en de meldingen zijn er in negen talen: Bosnisch, Engels, Duits, Turks, Arabisch, Indonesisch, Urdu, Maleis en Frans. Arabisch en Urdu lopen van rechts naar links. Of je in Amsterdam, Rotterdam, Sarajevo of Istanbul bent.',
+      'Deze pagina lees je in het Nederlands. De app zelf, de e-mails en de meldingen zijn er in 21 talen. Arabisch en Urdu lopen van rechts naar links. Of je in Amsterdam, Rotterdam, Sarajevo of Istanbul bent.',
   },
 
 
@@ -404,7 +404,7 @@ export const nl: Copy = {
       },
       {
         q: 'In welke talen is de app?',
-        a: 'In negen: Bosnisch, Engels, Duits, Turks, Arabisch, Indonesisch, Urdu, Maleis en Frans. Kroatische en Servische toestellen krijgen automatisch Bosnisch.',
+        a: 'In 21: Bosnisch, Engels, Duits, Turks, Arabisch, Indonesisch, Urdu, Maleis, Frans, Albanees, Russisch, Perzisch, Pasjtoe, Azerbeidzjaans, Kazachs, Oezbeeks, Hindi, Bengaals, Tamil, Filipijns en Hausa. Kroatische en Servische toestellen krijgen automatisch Bosnisch.',
       },
     ],
   },

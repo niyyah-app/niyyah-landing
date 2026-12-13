@@ -4,7 +4,7 @@ export const az: Copy = {
   meta: {
     title: 'Niyyah — Həyat yoldaşı tapmaq üçün halal tətbiq',
     description:
-      'Niyyah evlənmək istəyən müsəlmanlar üçün tətbiqdir. Söhbət yalnız qarşılıqlı maraqla açılır, söhbətdə məhrəm ola bilər, icma isə nəzarət altındadır. Pulsuz, doqquz dildə.',
+      'Niyyah evlənmək istəyən müsəlmanlar üçün tətbiqdir. Söhbət yalnız qarşılıqlı maraqla açılır, söhbətdə məhrəm ola bilər, icma isə nəzarət altındadır. Pulsuz, 21 dildə.',
     ogAlt: 'Niyyah: Niyyətlə axtarılan evlilik.',
   },
 
@@ -54,7 +54,7 @@ export const az: Copy = {
     lead:
       'Niyyah ciddi şəkildə həyat yoldaşı axtaran müsəlmanlar üçün tətbiqdir. Söhbət yalnız qarşılıqlı maraqla açılır; bəyənmə ilə bir qısa mesaj göndərə bilərsiniz. Söhbətdə məhrəm ola bilər, hüdudları isə siz deyil, tətbiq saxlayır.',
     secondary: 'Məhrəm necə işləyir',
-    micro: 'Pulsuz. Tətbiq doqquz dildədir.',
+    micro: 'Pulsuz. Tətbiq 21 dildədir.',
     imageAlt: 'Niyyah-da profil kartı: namaz, məzhəb, evlilik planları və uyğunluq faizi.',
   },
 
@@ -309,9 +309,9 @@ export const az: Copy = {
   },
 
   languages: {
-    title: 'Səhifə sizin dilinizdə, tətbiq doqquz dildə.',
+    title: 'Səhifə də, tətbiq də sizin dilinizdə.',
     lead:
-      'Bu səhifəni azərbaycanca oxuyursunuz. Tətbiqin özü, e-poçtlar və bildirişlər doqquz dildədir: bosniya, ingilis, alman, türk, ərəb, indoneziya, urdu, malay və fransız. Ərəb və urdu sağdan sola yazılır. Bakıda olun, Gəncədə, Sarayevoda ya İstanbulda.',
+      'Bu səhifəni azərbaycanca oxuyursunuz. Tətbiqin özü, e-poçtlar və bildirişlər 21 dildədir. Ərəb və urdu sağdan sola yazılır. Bakıda olun, Gəncədə, Sarayevoda ya İstanbulda.',
   },
 
 
@@ -404,7 +404,7 @@ export const az: Copy = {
       },
       {
         q: 'Tətbiq hansı dillərdədir?',
-        a: 'Doqquz dildə: bosniya, ingilis, alman, türk, ərəb, indoneziya, urdu, malay və fransız. Xorvat və serb cihazları özbaşına bosniya dilini alır.',
+        a: '21 dildə: bosniya, ingilis, alman, türk, ərəb, indoneziya, urdu, malay, fransız, alban, rus, fars, puştu, azərbaycan, qazax, özbək, hind, benqal, tamil, filippin və hausa. Xorvat və serb cihazları özbaşına bosniya dilini alır.',
       },
     ],
   },

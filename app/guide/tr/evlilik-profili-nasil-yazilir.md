@@ -54,7 +54,7 @@ Almanya'da, Avusturya'da, Hollanda'da ya da daha uzakta yaşıyorsan, nerede ya�
 
 Niyyah'ta profil boş bir alanla başlamaz. Fotoğrafların ve tanıtım yazının yanında, nikâhtan önce konuşulan şeyleri taşır: dinle ilişki, namaz, mezhep, tesettür, evlilik planları, çocuklar ve taşınma; ayrıca eğitim, meslek ve ana dil. **Durumlar** evlilik, aile, para ve anlaşmazlıklar hakkında nasıl düşündüğünü gösterir; sadece nasıl göründüğünü değil.
 
-- **Fotoğraflar senin seçimine göre.** Görünür, bulanık ya da gizli olabilir; onları tek bir kişiye, senin karar verdiğin zaman açarsın.
+- **Kadınlar fotoğraflarına kendileri karar verir.** Fotoğrafları görünür, bulanık ya da gizli olabilir; kadın onları seçtiği kişiye, karar verdiği zaman açar. Erkeklerin fotoğrafları her zaman görünür.
 - **Sohbetten önce sorular.** En çok üç soru belirlersin, karşı taraf sohbet açılmadan önce onları cevaplar. Tanıtım yazına sığmayanı orada sorarsın.
 - **Yüz doğrulama.** Kısa bir selfie profildeki fotoğraflarla karşılaştırılır, yani fotoğrafların senin olmalı. Daha fazlası için [Profil doğrulama](/tr/rehber/profil-dogrulama).
 

@@ -4,7 +4,7 @@ export const su: Copy = {
   meta: {
     title: 'Niyyah — Aplikasi halal pikeun milarian jodo',
     description:
-      'Niyyah téh aplikasi pikeun urang Islam anu milarian nikah. Obrolan ngan muka lamun duanana resep, mahram tiasa aya dina obrolan, sarta komunitasna diawaskeun. Gratis, dina salapan basa.',
+      'Niyyah téh aplikasi pikeun urang Islam anu milarian nikah. Obrolan ngan muka lamun duanana resep, mahram tiasa aya dina obrolan, sarta komunitasna diawaskeun. Gratis, dina 21 basa.',
     ogAlt: 'Niyyah: Nikah, ditéangan kalawan niat.',
   },
 
@@ -54,7 +54,7 @@ export const su: Copy = {
     lead:
       'Niyyah téh aplikasi pikeun urang Islam anu enya-enya milarian jodo. Obrolan ngan muka lamun duanana resep; dibarengan resep anjeun tiasa ngirim hiji pesen pondok. Mahram tiasa aya dina obrolan, sarta wates-watesna dijaga ku aplikasi — lain ku anjeun.',
     secondary: 'Kumaha mahram jalanna',
-    micro: 'Gratis. Aplikasina aya dina salapan basa.',
+    micro: 'Gratis. Aplikasina aya dina 21 basa.',
     imageAlt: 'Kartu profil dina Niyyah: solat, madhhab, rencana nikah jeung persén cocogna.',
   },
 
@@ -309,9 +309,9 @@ export const su: Copy = {
   },
 
   languages: {
-    title: 'Kaca ieu dina basa anjeun, aplikasina dina salapan basa.',
+    title: 'Kaca ieu dina basa anjeun, aplikasina dina 21 basa.',
     lead:
-      'Kaca ieu anjeun baca dina basa Sunda. Aplikasina sorangan, surélék jeung béja aya dina salapan basa: Bosnia, Inggris, Jerman, Turki, Arab, Indonésia, Urdu, Melayu jeung Prancis. Arab jeung Urdu dibaca ti katuhu ka kénca. Anjeun di Bandung, Jakarta, Dubai atawa Sarajevo.',
+      'Kaca ieu anjeun baca dina basa Sunda. Aplikasina sorangan, surélék jeung béja aya dina 21 basa. Arab jeung Urdu dibaca ti katuhu ka kénca. Anjeun di Bandung, Jakarta, Dubai atawa Sarajevo.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const su: Copy = {
       },
       {
         q: 'Aplikasina aya dina basa naon waé?',
-        a: 'Dina salapan: Bosnia, Inggris, Jerman, Turki, Arab, Indonésia, Urdu, Melayu jeung Prancis. Alat basa Kroasia jeung Sérbia otomatis meunang basa Bosnia.',
+        a: 'Dina 21 basa: Bosnia, Inggris, Jerman, Turki, Arab, Indonésia, Urdu, Melayu, Prancis, Albania, Rusia, Pérsia, Pashto, Azérbaijan, Kazakh, Uzbék, Hindi, Bengali, Tamil, Filipina jeung Hausa. Alat basa Kroasia jeung Sérbia otomatis meunang basa Bosnia.',
       },
     ],
   },

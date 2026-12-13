@@ -54,7 +54,7 @@ export const tr: Copy = {
     lead:
       'Niyyah, ciddi olarak eş arayan Müslümanlar için bir uygulama. Sohbet ancak karşılıklı ilgiyle açılır; beğeniyle birlikte tek bir kısa mesaj gönderebilirsin. Sohbette mahrem bulunabilir, sınırları da sen değil uygulama korur.',
     secondary: 'Mahrem nasıl çalışır',
-    micro: 'Ücretsiz. Uygulama dokuz dilde.',
+    micro: 'Ücretsiz. Uygulama 21 dilde.',
     imageAlt: 'Niyyah’ta bir profil kartı: namaz, mezhep, evlilik planları ve uyum oranı.',
   },
 
@@ -311,7 +311,7 @@ export const tr: Copy = {
   languages: {
     title: 'Nerede olursan ol, kendi dilinde.',
     lead:
-      'Uygulama, e-postalar ve bildirimler dokuz dilde. Arapça ve Urduca sağdan sola akar, Hırvatça ve Sırpça cihazlar ise kendiliğinden Boşnakça alır. Sarajevo’da, Viyana’da, Malmö’de ya da İstanbul’da ol, fark etmez.',
+      'Uygulama, e-postalar ve bildirimler 21 dilde. Arapça ve Urduca sağdan sola akar, Hırvatça ve Sırpça cihazlar ise kendiliğinden Boşnakça alır. Sarajevo’da, Viyana’da, Malmö’de ya da İstanbul’da ol, fark etmez.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const tr: Copy = {
       },
       {
         q: 'Uygulama hangi dillerde?',
-        a: 'Dokuz dilde: Boşnakça, İngilizce, Almanca, Türkçe, Arapça, Endonezce, Urduca, Malayca ve Fransızca. Hırvatça ve Sırpça cihazlar kendiliğinden Boşnakça alır.',
+        a: '21 dilde: Boşnakça, İngilizce, Almanca, Türkçe, Arapça, Endonezce, Urduca, Malayca, Fransızca, Arnavutça, Rusça, Farsça, Peştuca, Azerbaycanca, Kazakça, Özbekçe, Hintçe, Bengalce, Tamilce, Filipince ve Hausaca. Hırvatça ve Sırpça cihazlar kendiliğinden Boşnakça alır.',
       },
     ],
   },

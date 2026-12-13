@@ -4,7 +4,7 @@ export const it: Copy = {
   meta: {
     title: 'Niyyah — L’app halal per trovare un coniuge',
     description:
-      'Niyyah è un’app per musulmani che cercano il matrimonio. La conversazione si apre solo con interesse reciproco, un mahram può essere nella conversazione e la comunità è moderata. Gratis, in nove lingue.',
+      'Niyyah è un’app per musulmani che cercano il matrimonio. La conversazione si apre solo con interesse reciproco, un mahram può essere nella conversazione e la comunità è moderata. Gratis, in 21 lingue.',
     ogAlt: 'Niyyah: il matrimonio, cercato con intenzione.',
   },
 
@@ -54,7 +54,7 @@ export const it: Copy = {
     lead:
       'Niyyah è un’app per musulmani che cercano seriamente un coniuge. La conversazione si apre solo con interesse reciproco; con un «mi piace» puoi inviare un breve messaggio. Un mahram può essere nella conversazione e i limiti li tiene l’app, non tu.',
     secondary: 'Come funziona il mahram',
-    micro: 'Gratis. L’app è in nove lingue.',
+    micro: 'Gratis. L’app è in 21 lingue.',
     imageAlt: 'Una scheda profilo in Niyyah: preghiera, madhhab, progetti di matrimonio e percentuale di affinità.',
   },
 
@@ -309,9 +309,9 @@ export const it: Copy = {
   },
 
   languages: {
-    title: 'La pagina nella tua lingua, l’app in nove lingue.',
+    title: 'La pagina nella tua lingua, l’app in 21 lingue.',
     lead:
-      'Questa pagina la leggi in italiano. L’app stessa, le email e le notifiche sono in nove lingue: bosniaco, inglese, tedesco, turco, arabo, indonesiano, urdu, malese e francese. L’arabo e l’urdu si leggono da destra a sinistra. Che tu sia a Milano, Roma, Sarajevo o Istanbul.',
+      'Questa pagina la leggi in italiano. L’app stessa, le email e le notifiche sono in 21 lingue. L’arabo e l’urdu si leggono da destra a sinistra. Che tu sia a Milano, Roma, Sarajevo o Istanbul.',
   },
 
 
@@ -404,7 +404,7 @@ export const it: Copy = {
       },
       {
         q: 'In quali lingue è l’app?',
-        a: 'In nove: bosniaco, inglese, tedesco, turco, arabo, indonesiano, urdu, malese e francese. I dispositivi in croato e serbo ricevono il bosniaco in automatico.',
+        a: 'In 21: bosniaco, inglese, tedesco, turco, arabo, indonesiano, urdu, malese, francese, albanese, russo, persiano, pashto, azerbaigiano, kazako, uzbeco, hindi, bengalese, tamil, filippino e hausa. I dispositivi in croato e serbo ricevono il bosniaco in automatico.',
       },
     ],
   },

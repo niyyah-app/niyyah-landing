@@ -54,7 +54,7 @@ Si tu vis en Europe et que ta famille est au Maghreb, en Afrique ou ailleurs, ou
 
 Dans Niyyah, un profil ne commence pas par un champ vide. En plus des photos et de la description, il indique ce dont on parle avant le nikah : le rapport à la religion, la prière, le madhhab, le hijab, les projets de mariage, les enfants et le déménagement, ainsi que les études, la profession et la langue maternelle. Les **Situations** montrent comment tu penses le mariage, la famille, l’argent et les conflits, pas seulement à quoi tu ressembles.
 
-- **Des photos selon ton choix.** Elles peuvent être visibles, floutées ou masquées, et tu les ouvres à une personne, quand tu le décides.
+- **Les femmes décident de leurs photos.** Elles peuvent être visibles, floutées ou masquées, et la femme les ouvre à la personne de son choix. Les photos des hommes sont toujours visibles.
 - **Les questions avant la conversation.** Tu poses jusqu’à trois questions à toi, et l’autre personne y répond avant que la conversation ne s’ouvre. Ce qui ne tient pas dans la description, tu le demandes là.
 - **La vérification du visage.** Un court selfie est comparé avec les photos du profil, donc les photos doivent être les tiennes. Plus de détails dans [Vérification du profil](/fr/guide-mariage/verification-du-profil).
 

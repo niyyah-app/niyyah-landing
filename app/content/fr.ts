@@ -54,7 +54,7 @@ export const fr: Copy = {
     lead:
       'Niyyah est une application pour les musulmans qui cherchent sérieusement un conjoint. La conversation ne s’ouvre qu’en cas d’intérêt mutuel ; avec un like, tu peux envoyer un court message. Un mahram peut suivre la conversation, et ce sont les limites de l’application qui tiennent, pas les tiennes.',
     secondary: 'Comment fonctionne le mahram',
-    micro: 'Gratuite. L’application existe en neuf langues.',
+    micro: 'Gratuite. L’application existe en 21 langues.',
     imageAlt: 'Une fiche de profil dans Niyyah : prière, madhhab, projets de mariage et taux de compatibilité.',
   },
 
@@ -311,7 +311,7 @@ export const fr: Copy = {
   languages: {
     title: 'Dans ta langue, où que tu sois.',
     lead:
-      'L’application, les e-mails et les notifications en neuf langues. L’arabe et l’ourdou se lisent de droite à gauche, et les appareils en croate et en serbe reçoivent le bosnien automatiquement. Que tu sois à Sarajevo, à Vienne, à Malmö ou à Istanbul.',
+      'L’application, les e-mails et les notifications en 21 langues. L’arabe et l’ourdou se lisent de droite à gauche, et les appareils en croate et en serbe reçoivent le bosnien automatiquement. Que tu sois à Sarajevo, à Vienne, à Malmö ou à Istanbul.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const fr: Copy = {
       },
       {
         q: 'Dans quelles langues l’application existe-t-elle ?',
-        a: 'En neuf : bosnien, anglais, allemand, turc, arabe, indonésien, ourdou, malais et français. Les appareils en croate et en serbe reçoivent le bosnien automatiquement.',
+        a: 'En 21 : bosnien, anglais, allemand, turc, arabe, indonésien, ourdou, malais, français, albanais, russe, persan, pachto, azerbaïdjanais, kazakh, ouzbek, hindi, bengali, tamoul, filipino et haoussa. Les appareils en croate et en serbe reçoivent le bosnien automatiquement.',
       },
     ],
   },

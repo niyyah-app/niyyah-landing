@@ -40,13 +40,13 @@ Chaque photo de profil passe par sa propre vérification :
 
 ## Qui voit tes photos
 
-Une photo est obligatoire pour qu’on ne puisse pas inventer des comptes. La montrer à des inconnus ne l’est pas. Dans les réglages, tu choisis :
+Une photo est obligatoire pour qu’on ne puisse pas inventer des comptes. Les photos des hommes sont toujours visibles. Une femme n’est pas obligée de montrer les siennes à des inconnus ; dans les réglages, elle choisit :
 
-- **Visibles :** tout le monde sur Niyyah voit tes photos.
-- **Floutées :** les autres voient une version floutée jusqu’à ce que tu leur ouvres tes photos.
-- **Masquées :** personne ne les voit jusqu’à ce que tu les ouvres.
+- **Visibles :** tout le monde sur Niyyah voit les photos.
+- **Floutées :** les autres voient une version floutée jusqu’à ce qu’elle leur ouvre ses photos.
+- **Masquées :** personne ne les voit jusqu’à ce qu’elle les ouvre.
 
-Un match n’ouvre pas tes photos à lui seul. Tu les ouvres à une personne à la fois, quand tu le décides.
+Un match n’ouvre pas ses photos à lui seul. Elle les ouvre à la personne de son choix, quand elle le décide.
 
 ## Ce que la mention ne dit pas
 

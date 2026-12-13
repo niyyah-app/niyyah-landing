@@ -4,7 +4,7 @@ export const es: Copy = {
   meta: {
     title: 'Niyyah — La app halal para encontrar cónyuge',
     description:
-      'Niyyah es una app para musulmanes que buscan el matrimonio. La conversación se abre solo con interés mutuo, un mahram puede estar en la conversación y la comunidad está moderada. Gratis, en nueve idiomas.',
+      'Niyyah es una app para musulmanes que buscan el matrimonio. La conversación se abre solo con interés mutuo, un mahram puede estar en la conversación y la comunidad está moderada. Gratis, en 21 idiomas.',
     ogAlt: 'Niyyah: el matrimonio, buscado con intención.',
   },
 
@@ -54,7 +54,7 @@ export const es: Copy = {
     lead:
       'Niyyah es una app para musulmanes que buscan cónyuge en serio. La conversación se abre solo con interés mutuo; con un «me gusta» puedes enviar un mensaje corto. Un mahram puede estar en la conversación y los límites los sostiene la app, no tú.',
     secondary: 'Cómo funciona el mahram',
-    micro: 'Gratis. La app está en nueve idiomas.',
+    micro: 'Gratis. La app está en 21 idiomas.',
     imageAlt: 'Una ficha de perfil en Niyyah: oración, madhhab, planes de matrimonio y porcentaje de afinidad.',
   },
 
@@ -309,9 +309,9 @@ export const es: Copy = {
   },
 
   languages: {
-    title: 'La página en tu idioma, la app en nueve idiomas.',
+    title: 'La página en tu idioma, la app en 21 idiomas.',
     lead:
-      'Esta página la lees en español. La app en sí, los correos y los avisos están en nueve idiomas: bosnio, inglés, alemán, turco, árabe, indonesio, urdu, malayo y francés. El árabe y el urdu se leen de derecha a izquierda. Estés en Madrid, Barcelona, Sarajevo o Estambul.',
+      'Esta página la lees en español. La app en sí, los correos y los avisos están en 21 idiomas. El árabe y el urdu se leen de derecha a izquierda. Estés en Madrid, Barcelona, Sarajevo o Estambul.',
   },
 
 
@@ -404,7 +404,7 @@ export const es: Copy = {
       },
       {
         q: '¿En qué idiomas está la app?',
-        a: 'En nueve: bosnio, inglés, alemán, turco, árabe, indonesio, urdu, malayo y francés. Los dispositivos en croata y serbio reciben bosnio automáticamente.',
+        a: 'En 21: bosnio, inglés, alemán, turco, árabe, indonesio, urdu, malayo, francés, albanés, ruso, persa, pastún, azerbaiyano, kazajo, uzbeko, hindi, bengalí, tamil, filipino y hausa. Los dispositivos en croata y serbio reciben bosnio automáticamente.',
       },
     ],
   },

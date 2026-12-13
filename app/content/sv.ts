@@ -4,7 +4,7 @@ export const sv: Copy = {
   meta: {
     title: 'Niyyah — Den halal appen för att hitta en livspartner',
     description:
-      'Niyyah är en app för muslimer som söker äktenskap. Ett samtal öppnas först vid ömsesidigt intresse, en mahram kan vara med i samtalet, och gemenskapen modereras. Gratis, på nio språk.',
+      'Niyyah är en app för muslimer som söker äktenskap. Ett samtal öppnas först vid ömsesidigt intresse, en mahram kan vara med i samtalet, och gemenskapen modereras. Gratis, på 21 språk.',
     ogAlt: 'Niyyah: Äktenskap, sökt med avsikt.',
   },
 
@@ -54,7 +54,7 @@ export const sv: Copy = {
     lead:
       'Niyyah är en app för muslimer som på allvar söker en livspartner. Ett samtal öppnas först vid ömsesidigt intresse; med ett gillande kan du skicka ett kort meddelande. En mahram kan vara med i samtalet, och gränserna hålls av appen — inte av dig.',
     secondary: 'Så fungerar mahram',
-    micro: 'Gratis. Appen finns på nio språk.',
+    micro: 'Gratis. Appen finns på 21 språk.',
     imageAlt: 'Ett profilkort i Niyyah: bön, madhhab, planer för äktenskap och matchningsgrad.',
   },
 
@@ -309,9 +309,9 @@ export const sv: Copy = {
   },
 
   languages: {
-    title: 'Sidan på ditt språk, appen på nio språk.',
+    title: 'Sidan på ditt språk, appen på 21 språk.',
     lead:
-      'Den här sidan läser du på svenska. Appen själv, e-posten och aviseringarna finns på nio språk: bosniska, engelska, tyska, turkiska, arabiska, indonesiska, urdu, malajiska och franska. Arabiska och urdu läses från höger till vänster. Vare sig du är i Malmö, Göteborg, Sarajevo eller Istanbul.',
+      'Den här sidan läser du på svenska. Appen själv, e-posten och aviseringarna finns på 21 språk. Arabiska och urdu läses från höger till vänster. Vare sig du är i Malmö, Göteborg, Sarajevo eller Istanbul.',
   },
 
 
@@ -404,7 +404,7 @@ export const sv: Copy = {
       },
       {
         q: 'Vilka språk finns appen på?',
-        a: 'Nio: bosniska, engelska, tyska, turkiska, arabiska, indonesiska, urdu, malajiska och franska. Kroatiska och serbiska enheter får bosniska automatiskt.',
+        a: '21: bosniska, engelska, tyska, turkiska, arabiska, indonesiska, urdu, malajiska, franska, albanska, ryska, persiska, pashto, azerbajdzjanska, kazakiska, uzbekiska, hindi, bengali, tamil, filippinska och hausa. Kroatiska och serbiska enheter får bosniska automatiskt.',
       },
     ],
   },

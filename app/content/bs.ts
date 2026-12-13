@@ -55,7 +55,7 @@ export const bs = {
     lead:
       'Niyyah je aplikacija za muslimane koji ozbiljno traže bračnog druga. Razgovor se otvara tek na obostrani interes; uz lajk možeš poslati jednu kratku poruku. Mahrem može biti u razgovoru, a granice drži aplikacija, ne ti.',
     secondary: 'Kako funkcioniše mahrem',
-    micro: 'Besplatno. Na bosanskom i još 8 jezika.',
+    micro: 'Besplatno. Na bosanskom i još 20 jezika.',
     imageAlt: 'Kartica profila u Niyyah: namaz, mezheb, planovi za brak i postotak usklađenosti.',
   },
 
@@ -312,7 +312,7 @@ export const bs = {
   languages: {
     title: 'Na tvom jeziku, gdje god da si.',
     lead:
-      'Aplikacija, e-mailovi i obavijesti na devet jezika. Arapski i urdu teku zdesna nalijevo, a hrvatski i srpski uređaji automatski dobijaju bosanski. Bilo da si u Sarajevu, Beču, Malmöu ili Istanbulu.',
+      'Aplikacija, e-mailovi i obavijesti na 21 jeziku. Arapski i urdu teku zdesna nalijevo, a hrvatski i srpski uređaji automatski dobijaju bosanski. Bilo da si u Sarajevu, Beču, Malmöu ili Istanbulu.',
   },
 
   pricing: {
@@ -404,7 +404,7 @@ export const bs = {
       },
       {
         q: 'Na kojim jezicima je aplikacija?',
-        a: 'Na devet: bosanski, engleski, njemački, turski, arapski, indonežanski, urdu, malajski i francuski. Hrvatski i srpski uređaji automatski dobijaju bosanski.',
+        a: 'Na 21: bosanski, engleski, njemački, turski, arapski, indonežanski, urdu, malajski, francuski, albanski, ruski, perzijski, paštunski, azerbejdžanski, kazaški, uzbečki, hindi, bengalski, tamilski, filipinski i hausa. Hrvatski i srpski uređaji automatski dobijaju bosanski.',
       },
     ],
   },

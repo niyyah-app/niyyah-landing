@@ -36,7 +36,7 @@ Niyyah adalah aplikasi untuk Muslim laki-laki dan perempuan yang mencari pasanga
 - **Keluarga mendampingimu.** Perempuan bisa mengundang sampai tiga mahram, yang mengikuti percakapan di Portal mahram. Caranya ada di tulisan [Keluarga ikut menjaga](/id/panduan/keluarga-dan-mahram-di-aplikasi).
 - **Orang sungguhan.** Swafoto singkat dibandingkan dengan foto di profil, dan laporan dibaca oleh moderator sungguhan. Selengkapnya di tulisan [Verifikasi profil](/id/panduan/verifikasi-profil).
 - **Pertanyaan sebelum pesan pertama.** Kamu bisa menetapkan sampai tiga pertanyaan sendiri yang dijawab pihak lain sebelum percakapan terbuka.
-- **Privasi.** Lokasi tepatmu tidak pernah ditampilkan, dan foto bisa terlihat, diburamkan, atau disembunyikan.
+- **Privasi.** Lokasi tepatmu tidak pernah ditampilkan, dan perempuan bisa memilih fotonya terlihat, diburamkan, atau disembunyikan.
 
 Pendaftaran gratis, begitu juga semua yang menjaga keamananmu. Fitur tambahan dibayar dengan koin, yang juga kamu dapatkan gratis setiap hari.
 
