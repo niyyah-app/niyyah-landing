@@ -16,7 +16,7 @@
  * fetvi. Vjerski članak navodi izvore i upućuje na imama.
  */
 
-export const guideLocales = ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur'] as const
+export const guideLocales = ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur', 'ru'] as const
 export type GuideLocale = (typeof guideLocales)[number]
 
 export function isGuideLocale(code: string): code is GuideLocale {
@@ -383,11 +383,11 @@ export const articles: GuideArticle[] = [
     key: 'izbor',
     locale: 'en',
     slug: 'how-to-choose-a-muslim-marriage-app',
-    title: 'How to choose a Muslim marriage app: ten things to check',
+    title: 'Nikah app or Muslim marriage app: how to choose, ten things to check',
     description:
-      'What to look for in a Muslim marriage app: who can message you, whether family can be involved, verification, photo privacy, reports, pricing and your data.',
+      'How to choose a nikah app: who can message you, whether family can be involved, verification, photo privacy, reports, pricing and your data.',
     published: '2026-11-04',
-    updated: '2026-11-04',
+    updated: '2026-12-14',
     aboutApp: true,
   },
   {
@@ -1747,6 +1747,59 @@ export const articles: GuideArticle[] = [
     updated: '2026-12-11',
     aboutApp: true,
   },
+  // ── ruski (14.12.2026) ──────────────────────────────────
+  {
+    key: 'mahrem',
+    locale: 'ru',
+    slug: 'kto-takoy-mahram',
+    title: 'Кто такой махрам: список, отличие от вали и роль при знакомстве',
+    description:
+      'Кто является махрамом для женщины, махрам ли двоюродный брат, деверь и жених, чем махрам отличается от вали и зачем он нужен при знакомстве для брака.',
+    published: '2026-12-14',
+    updated: '2026-12-14',
+  },
+  {
+    key: 'pitanja',
+    locale: 'ru',
+    slug: 'voprosy-pered-brakom',
+    title: 'Вопросы перед браком в исламе: что спросить до никаха',
+    description:
+      'Список вопросов жениху и невесте до никаха: религия, дети, переезд, деньги, родители и характер. И как спрашивать, чтобы разговор не стал допросом.',
+    published: '2026-12-14',
+    updated: '2026-12-14',
+  },
+  {
+    key: 'nikah',
+    locale: 'ru',
+    slug: 'usloviya-nikaha',
+    title: 'Условия никаха: вали, свидетели, махр и ЗАГС',
+    description:
+      'Какие условия нужны для никаха: предложение и согласие, свидетели, вали по мазхабам, махр и чем никах отличается от регистрации в ЗАГСе.',
+    published: '2026-12-14',
+    updated: '2026-12-14',
+  },
+  {
+    key: 'izbor',
+    locale: 'ru',
+    slug: 'prilozhenie-dlya-nikaha',
+    title: 'Приложение для никаха: как выбрать и что проверить',
+    description:
+      'Как выбрать приложение для никаха и мусульманских знакомств: кто может написать, место семьи и махрама, проверка анкет, фотографии, жалобы и цена.',
+    published: '2026-12-14',
+    updated: '2026-12-14',
+    aboutApp: true,
+  },
+  {
+    key: 'upoznavanje',
+    locale: 'ru',
+    slug: 'musulmanskie-znakomstva-dlya-braka',
+    title: 'Мусульманские знакомства для брака: где искать и как не ошибиться',
+    description:
+      'Мусульманские знакомства для никаха: чем они отличаются от обычных, где искать мужа или жену, что спросить в первые дни и как сохранить границы.',
+    published: '2026-12-14',
+    updated: '2026-12-14',
+    aboutApp: true,
+  },
 ]
 
 export function articlesIn(locale: string) {
@@ -1951,5 +2004,23 @@ export const guideUi: Record<
     sectionLead: 'آپ کے اور آپ کے خاندان کے لیے: اسلام کیا کہتا ہے، اور آج رشتے کی جان پہچان کیسی دکھتی ہے۔',
     all: 'پوری رہنمائی',
     faq: 'اکثر پوچھے جانے والے سوالات',
+  },
+  ru: {
+    name: 'Руководство',
+    title: 'Руководство: брак с намерением',
+    lead: 'Вопросы, которые задают до никаха: кто такой махрам, какие есть условия, о чём спросить до брака. Ответы с источниками, а не фетвы.',
+    metaDescription:
+      'Руководство для мусульман, которые ищут мужа или жену: махрам, вали, условия никаха, махр, вопросы перед браком и знакомство в дозволенных границах.',
+    home: 'Главная',
+    updated: 'Обновлено',
+    minutes: 'мин чтения',
+    contents: 'В этом тексте',
+    more: 'Ещё из руководства',
+    note: 'Мы не выносим фетв. Текст приводит источники и то, что известно среди учёных; о своей ситуации спросите имама, которому доверяете.',
+    sectionKicker: 'Руководство',
+    sectionTitle: 'Вопросы, которые возникают до никаха.',
+    sectionLead: 'Для вас и вашей семьи: что говорит ислам и как это выглядит, когда люди знакомятся сегодня.',
+    all: 'Всё руководство',
+    faq: 'Частые вопросы',
   },
 }

@@ -1,4 +1,4 @@
-Search for a Muslim marriage app and you will find many that look alike: a logo with a crescent, a promise of "halal", a photo of a happy couple. The words are easy to copy. What is harder to copy is how the app actually behaves once you are inside it. These are the things worth checking before you give any app your name, your photos and your time.
+Search for a nikah app or a Muslim marriage app and you will find many that look alike: a logo with a crescent, a promise of "halal", a photo of a happy couple. The words are easy to copy. What is harder to copy is how the app actually behaves once you are inside it. These are the things worth checking before you give any app your name, your photos and your time.
 
 ## 1. Is it built for marriage, or for dating?
 
@@ -28,7 +28,7 @@ Anyone can write a profile and borrow a photo. Ask what the app does about it: i
 
 Many sisters are uncomfortable with their face being shown to every stranger who opens the app. An app that understands this lets you choose.
 
-**In Niyyah:** your photos can be visible, blurred, or hidden. A match does not open them on its own; you open them to one person at a time.
+**In Niyyah:** women can keep their photos visible, blurred or hidden, and open them only to the person they choose. Men show their photos openly, because a man who asks for trust should be willing to show his face.
 
 ## 6. Can you ask what matters before the first message?
 
@@ -63,3 +63,17 @@ An app that asks for your trust should tell you who runs it and how to reach the
 ## What no app can do for you
 
 An app can keep the boundaries, check who people are and bring your family into the conversation. It cannot know your intention, and it cannot replace the people who know you. Pray istikhara, talk to your family, and if you are unsure whether a way of looking for a spouse is right, ask an imam you trust. If you want to read more about that question, start with [Is it halal to look for a spouse through an app?](/en/guide/is-a-muslim-marriage-app-halal)
+
+## Frequently asked questions
+
+### What is a nikah app?
+
+A nikah app is an app for Muslims who are looking for a husband or wife, not for casual company. The nikah itself is not made in the app: it is a contract with offer, acceptance and witnesses. What the app does is help two people, and their families, find each other and talk within the limits. See [Nikah requirements](/en/guide/nikah-conditions).
+
+### Is there a free nikah app?
+
+Many apps can be downloaded free and then charge for what you actually need. Check which features are behind a subscription. Niyyah is free to download and use and has no subscription; extras are paid in coins, which you can also earn in the app.
+
+### Can my wali or mahram see the conversation in a nikah app?
+
+In most apps only if you show them your phone. In Niyyah a sister can invite her mahram or wali by email; he confirms his identity, approves each new match and can read her conversations.

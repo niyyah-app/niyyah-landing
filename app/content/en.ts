@@ -4,7 +4,7 @@ export const en: Copy = {
   meta: {
     title: 'Niyyah Marriage — Muslim Marriage App: Find a Spouse the Halal Way',
     description:
-      'A halal Muslim marriage app for finding a spouse: a chat opens only on mutual interest, a mahram can join the chat, and the community is moderated. Free to join.',
+      'A halal Muslim marriage and nikah app for finding a husband or wife: chat opens on mutual interest, a mahram can join, the community is moderated. Free to join.',
     ogAlt: 'Niyyah: Marriage, sought with intention.',
   },
 
@@ -54,7 +54,7 @@ export const en: Copy = {
     lead:
       'Niyyah is a halal marriage app for Muslims who are seriously looking for a spouse. A chat opens only on mutual interest; with a like you can send one short message. A mahram from her family can be in the conversation, and the app keeps the boundaries, so you do not have to.',
     secondary: 'How the mahram feature works',
-    micro: 'Free. In English, Bosnian and 7 more languages.',
+    micro: 'Free. In English, Bosnian and 19 more languages.',
     imageAlt: 'A Niyyah profile card: prayer, madhhab, marriage plans and compatibility score.',
   },
 
@@ -311,7 +311,7 @@ export const en: Copy = {
   languages: {
     title: 'In your language, wherever you are.',
     lead:
-      'The app, emails and notifications in nine languages. Arabic and Urdu read right to left, and Croatian and Serbian devices get Bosnian automatically. Whether you are in Sarajevo, Vienna, Malmö or Istanbul.',
+      'The app is in 21 languages. Arabic, Urdu, Persian and Pashto read right to left, and Croatian and Serbian devices get Bosnian automatically. Whether you are in Sarajevo, Vienna, Malmö or Istanbul.',
   },
 
   pricing: {
@@ -403,7 +403,7 @@ export const en: Copy = {
       },
       {
         q: 'Which languages is the app in?',
-        a: 'Nine: Bosnian, English, German, Turkish, Arabic, Indonesian, Urdu, Malay and French. Croatian and Serbian devices get Bosnian automatically.',
+        a: 'In 21: Bosnian, English, German, Turkish, Arabic, Indonesian, Urdu, Malay, French, Albanian, Russian, Persian, Pashto, Azerbaijani, Kazakh, Uzbek, Hindi, Bengali, Tamil, Filipino and Hausa. Croatian and Serbian devices get Bosnian automatically.',
       },
     ],
   },

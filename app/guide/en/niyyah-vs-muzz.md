@@ -38,7 +38,7 @@ If you simply want the largest number of profiles, Muzz is bigger. If you are fr
 
 **Muzz:** you control who sees your photos and profile screenshots are blocked.
 
-**Niyyah:** your photos can be visible, blurred or hidden, and you open them only to the person you choose. Women who wear niqab can use the app without a face photo.
+**Niyyah:** women can keep their photos visible, blurred or hidden, and open them only to the person they choose. Women who wear niqab can use the app without a face photo.
 
 ## Price
 

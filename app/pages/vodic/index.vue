@@ -2,7 +2,7 @@
 import { articlesIn, guideUi, type GuideLocale } from '~/guide/registry'
 
 defineI18nRoute({
-  locales: ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur'],
+  locales: ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur', 'ru'],
   paths: {
     bs: '/vodic',
     en: '/guide',
@@ -13,6 +13,7 @@ defineI18nRoute({
     ms: '/panduan-nikah',
     ar: '/dalil',
     ur: '/rehnumai',
+    ru: '/rukovodstvo',
   },
 })
 

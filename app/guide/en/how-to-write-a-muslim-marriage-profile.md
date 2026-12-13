@@ -54,7 +54,7 @@ If you live far from your family's country of origin, say where you live, and wh
 
 A Niyyah profile does not start from an empty field. Besides photos and a bio, it carries what people talk about before nikah: relationship with faith, prayer, madhhab, hijab, marriage plans, children and moving, as well as education, occupation and native language. **Situations** show how you think about marriage, family, finances and conflict, not only how you look.
 
-- **Photos on your terms.** They can be visible, blurred or hidden, and you reveal them to one person, when you decide.
+- **Photos on your terms.** A woman's photos can be visible, blurred or hidden, and she reveals them to one person, when she decides. Men's photos are visible.
 - **Questions before chatting.** You set up to three questions of your own, and the other person answers before the conversation opens. Whatever does not fit in your bio, you ask there.
 - **Face check.** A short selfie is compared with the photos on your profile, so the photos have to be yours. More in [Profile verification](/en/guide/profile-verification).
 

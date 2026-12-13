@@ -14,7 +14,7 @@ Niyyah means "intention". The app is built for marriage, not for browsing. It is
 - Men who have not passed the face check cannot see anyone in Discover and are not shown to anyone. Women who wear niqab can join without a face photo.
 - Safety: exact location is never shown; blurry and very small photos are turned away and EXIF/GPS data is removed on upload; the verification selfie is compared with the profile photos automatically, and anything unclear is checked by a person from the team (the Verified badge); reports are read by real moderators who can suspend or ban; blocking works both ways; a banned account cannot simply come back with a new email address; Discover can be paused.
 - Community: moderated posts (every post is reviewed before it appears), separate spaces visible to one gender only, anonymous questions.
-- Languages: the app is in 9 languages — Bosnian, English, German, Turkish, Arabic, Indonesian, Urdu, Malay and French.
+- Languages: the app is in 21 languages — Bosnian, English, German, Turkish, Arabic, Indonesian, Urdu, Malay, French, Albanian, Russian, Persian, Pashto, Azerbaijani, Kazakh, Uzbek, Hindi, Bengali, Tamil, Filipino and Hausa.
 - Free, for everyone: a profile, daily profiles and likes in Discover, one person a day from those who liked you, reading every message sent to you, unlimited conversation with matches, mahram, questions before chatting, community, stories and the Question of the day, and free coins every day.
 - Coins, when you want more: see everyone who liked you, super like (your like shown on top, with your name and photo), direct messages, more likes and profiles for the day, bring back a skipped profile, reply to stories, and boost (your profile first in Discover). Coins are earned for free (daily, seven days in a row, completing the profile, inviting friends) or bought once in the App Store or Google Play. There is no subscription and no Premium plan, so there is nothing to cancel. Safety features are never paid.
 
@@ -39,7 +39,7 @@ Niyyah does not issue fatwas and does not claim approval from any religious inst
 - [Who is a mahram](https://niyyahmarriage.com/en/guide/who-is-a-mahram): who counts as a mahram, how a mahram differs from a wali, and the mahram's role when looking for a spouse
 - [Is it halal to look for a spouse through an app?](https://niyyahmarriage.com/en/guide/is-a-muslim-marriage-app-halal): what Islam asks of people getting to know each other for marriage
 - [Questions to ask before marriage](https://niyyahmarriage.com/en/guide/questions-to-ask-before-marriage): faith, children, moving, money, family
-- [Profile verification](https://niyyahmarriage.com/en/guide/profile-verification): how the face check works, what the Verified badge means, what happens to the selfie, and photo privacy (visible, blurred, hidden)
+- [Profile verification](https://niyyahmarriage.com/en/guide/profile-verification): how the face check works, what the Verified badge means, what happens to the selfie, and photo privacy for women (visible, blurred, hidden)
 - [How to choose a Muslim marriage app](https://niyyahmarriage.com/en/guide/how-to-choose-a-muslim-marriage-app): ten things to check in any Muslim marriage app, and how Niyyah handles each
 - [Family and mahram in the app](https://niyyahmarriage.com/en/guide/family-and-mahram-in-the-app): how a mahram is invited, verified, approves conversations and asks to write, and how families are introduced
 - [Vodič (Bosnian guide)](https://niyyahmarriage.com/vodic): also covers nikah conditions, wali and mahr; how to look for a spouse in Islam; a guide for parents
@@ -50,3 +50,4 @@ Niyyah does not issue fatwas and does not claim approval from any religious inst
 - [Panduan nikah (Malay guide)](https://niyyahmarriage.com/ms/panduan-nikah)
 - [Dalil (Arabic guide)](https://niyyahmarriage.com/ar/dalil)
 - [Rehnumai (Urdu guide)](https://niyyahmarriage.com/ur/rehnumai)
+- [Руководство (Russian guide)](https://niyyahmarriage.com/ru/rukovodstvo): choosing a nikah app, Muslim introductions for marriage, nikah conditions, mahram, questions before marriage

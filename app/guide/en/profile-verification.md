@@ -40,7 +40,7 @@ Every profile photo goes through a check of its own:
 
 ## Who sees your photos
 
-A photo is required so that accounts cannot be invented. Showing it to strangers is not. In settings you choose:
+A photo is required so that accounts cannot be invented. For women, showing it to strangers is not. Men's photos are visible to the members they meet in Discover. In settings a woman chooses:
 
 - **Visible:** everyone on Niyyah sees your photos.
 - **Blurred:** others see a blurred version until you open your photos to them.

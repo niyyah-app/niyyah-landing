@@ -5,7 +5,7 @@ import { parseMarkdown, plain } from '~/utils/markdown'
 // Vodič postoji samo na jezicima na kojima ima članaka. Ostalim jezicima ne
 // pravimo prazne adrese — to bi bile tanke stranice za tražilicu.
 defineI18nRoute({
-  locales: ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur'],
+  locales: ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur', 'ru'],
   paths: {
     bs: '/vodic/[slug]',
     en: '/guide/[slug]',
@@ -16,6 +16,7 @@ defineI18nRoute({
     ms: '/panduan-nikah/[slug]',
     ar: '/dalil/[slug]',
     ur: '/rehnumai/[slug]',
+    ru: '/rukovodstvo/[slug]',
   },
 })
 
