@@ -227,6 +227,23 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    hooks: {
+      // 200.html služi samo za /i/KOD (public/_redirects). Pregled linka u
+      // porukama ne izvršava JavaScript, pa naslov pozivnice mora biti u njoj.
+      'prerender:generate'(route) {
+        if (route.route !== '/200.html' || !route.contents) return
+        const lead = 'Prijatelj/ica te poziva na Niyyah — mjesto za one koji brak traže s namjerom.'
+        const head = [
+          '<title>Pozvan/a si na Niyyah | Niyyah</title>',
+          `<meta name="description" content="${lead}">`,
+          '<meta property="og:title" content="Pozvan/a si na Niyyah">',
+          `<meta property="og:description" content="${lead}">`,
+          '<meta property="og:site_name" content="Niyyah">',
+          '<meta name="robots" content="noindex, nofollow">',
+        ].join('')
+        route.contents = route.contents.replace('</head>', `${head}</head>`)
+      },
+    },
     prerender: {
       // `/de` se piše kao de.html, ne de/index.html. Iz podfoldera hosting
       // vraća /de → 308 → /de/, a canonical i hreflang kažu /de — Google bi
