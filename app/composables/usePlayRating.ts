@@ -2,11 +2,11 @@
  * Ocjena s Google Playa (vlasnik, 6.12.2026), za značku u mišljenjima i
  * karticu uz telefon na vrhu početne.
  *
- * Brojevi su prepisani s Play konzole 6.12.2026 (4,5 i 272 ocjene) i
+ * Brojevi su prepisani s Play konzole 16.12.2026 (4,623 i 431 ocjena) i
  * osvježavaju se ručno; broj ocjena je zaokružen naniže, uz „+".
  */
-export const PLAY_RATING = 4.5
-export const PLAY_COUNT = 270
+export const PLAY_RATING = 4.6
+export const PLAY_COUNT = 400
 
 export function usePlayRating() {
   const c = useCopy()
