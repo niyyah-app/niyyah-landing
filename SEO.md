@@ -178,3 +178,18 @@ Ne kupovati linkove i ne praviti mreže lažnih stranica: Google to kažnjava.
   nema; vodič pokriva ta pitanja.
 - **31 jezik bez vodiča** ima samo landing — članci samo tamo gdje ih neko
   može održavati.
+
+## 18.12.2026: po uzoru na Muzz (gradovi, ključne riječi, pitanja)
+
+- **Gradovi** (`city` u `app/guide/registry.ts`): 30 stranica u vodiču —
+  bs 11, id 8, ar 6, tr 3, ms 1. Brojevi članova i provjerenih iz baze
+  (decembar 2026), zaokruženi nadolje. Spisak gradova u vodiču, veze grad →
+  ostali gradovi, 6 najvećih u podnožju (`SiteFooter.vue`). Brojeve osvježiti
+  kad porastu.
+- **Ključne riječi**: 28 stranica (bs 8, en 8, id 6, ar 6), ključ `kw-*`
+  povezuje isti tekst preko jezika (hreflang).
+- **Pitanja**: svako pitanje iz FAQ-a na početnoj je svoja stranica
+  (`app/pages/pitanja/`, `app/faq/pages.ts`) na 10 jezika vodiča, FAQPage +
+  BreadcrumbList. Adresa se pravi iz pitanja: promjena pitanja mijenja adresu.
+- **Mišljenja** nisu postala statična stranica: član koji povuče pristanak
+  mora nestati odmah, a statična kopija bi ostala do sljedećeg builda.

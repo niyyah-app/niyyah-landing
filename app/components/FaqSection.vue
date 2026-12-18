@@ -1,7 +1,13 @@
 <script setup lang="ts">
+import { isGuideLocale } from '~/guide/registry'
+import { faqUi } from '~/faq/pages'
 const c = useCopy()
 const open = ref<number | null>(0)
 const id = useId()
+const { locale } = useI18n()
+const localePath = useLocalePath()
+// Sva pitanja kao zasebne stranice (18.12.2026), na jezicima vodiča.
+const allLabel = computed(() => (isGuideLocale(locale.value) ? faqUi[locale.value].all : null))
 
 function toggle(i: number) {
   open.value = open.value === i ? null : i
@@ -34,12 +40,20 @@ function toggle(i: number) {
             </div>
           </div>
         </div>
+        <NuxtLink v-if="allLabel" :to="localePath({ name: 'pitanja' })" class="faq__all">{{ allLabel }} →</NuxtLink>
       </div>
     </div>
   </section>
 </template>
 
 <style scoped>
+.faq__all {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: var(--gold);
+  text-underline-offset: 3px;
+}
+
 .faq__grid {
   display: grid;
   grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);

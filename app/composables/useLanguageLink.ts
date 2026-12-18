@@ -16,7 +16,8 @@ export function useLanguageLink() {
   return (code: string) => {
     const same = switchLocalePath(code)
     if (same) return same
-    const onGuide = String(route.name ?? '').startsWith('vodic')
-    return onGuide && isGuideLocale(code) ? localePath('/vodic', code) : localePath('/', code)
+    const name = String(route.name ?? '')
+    if (name.startsWith('pitanja') && isGuideLocale(code)) return localePath({ name: 'pitanja' }, code)
+    return name.startsWith('vodic') && isGuideLocale(code) ? localePath('/vodic', code) : localePath('/', code)
   }
 }
