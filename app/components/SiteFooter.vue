@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { guideUi, isGuideLocale } from '~/guide/registry'
+import { citiesIn, guideUi, isGuideLocale } from '~/guide/registry'
 // Samo natpisi (~/legal/ui): pravni tekstovi se ne smiju uvući u svaku stranicu.
 import { isLegalLocale, legalFooter, legalUi } from '~/legal/ui'
 
@@ -10,6 +10,9 @@ const languageLink = useLanguageLink()
 const year = new Date().getFullYear()
 const { reopen } = useConsent()
 const guide = computed(() => (isGuideLocale(locale.value) ? guideUi[locale.value] : null))
+// Najveći gradovi jezika na svakoj stranici (kao Muzzovo podnožje): tražilica
+// tako s početne i iz svakog članka stiže do stranica za gradove.
+const footerCities = computed(() => (isGuideLocale(locale.value) ? citiesIn(locale.value).slice(0, 6) : []))
 // Pravni tekst postoji na jezicima aplikacije; ostali jezici vode na engleski.
 const legalLang = computed(() => (isLegalLocale(locale.value) ? locale.value : 'en'))
 const legal = computed(() => legalUi[legalLang.value])
@@ -32,6 +35,12 @@ const childSafetyLabel = computed(() => legalFooter[legalLang.value].childSafety
         <div>
           <p>{{ c.footer.tagline }}</p>
           <NuxtLink v-if="guide" :to="localePath('/vodic')" class="ftr__guide">{{ guide.title }}</NuxtLink>
+          <p v-if="footerCities.length" class="ftr__cities">
+            <template v-for="(a, i) in footerCities" :key="a.slug">
+              <span v-if="i" aria-hidden="true"> · </span>
+              <NuxtLink :to="localePath({ name: 'vodic-slug', params: { slug: a.slug } })">{{ a.city }}</NuxtLink>
+            </template>
+          </p>
         </div>
       </div>
 
@@ -108,6 +117,17 @@ const childSafetyLabel = computed(() => legalFooter[legalLang.value].childSafety
   display: inline-block;
   margin-top: 0.5rem;
   color: var(--gold);
+  text-underline-offset: 3px;
+}
+
+.ftr__cities {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.ftr__cities a {
+  color: inherit;
   text-underline-offset: 3px;
 }
 

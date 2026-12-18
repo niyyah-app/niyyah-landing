@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { articlesIn, guideUi, type GuideLocale } from '~/guide/registry'
+import { articlesIn, citiesIn, citiesTitle, guideUi, type GuideLocale } from '~/guide/registry'
 
 defineI18nRoute({
   locales: ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur', 'ru'],
@@ -25,6 +25,8 @@ const { siteUrl, ogImage } = useRuntimeConfig().public
 const lang = locale.value as GuideLocale
 const ui = guideUi[lang]
 const list = articlesIn(lang)
+const cities = citiesIn(lang)
+const citiesHeading = citiesTitle[lang]
 const url = `${siteUrl}${localePath('/vodic', lang)}`
 const image = `${siteUrl}${ogImage}`
 
@@ -84,6 +86,15 @@ useHead(() => ({
             </NuxtLink>
           </li>
         </ol>
+
+        <section v-if="cities.length && citiesHeading" class="gi__cities">
+          <h2 class="h3">{{ citiesHeading }}</h2>
+          <ul>
+            <li v-for="a in cities" :key="a.slug">
+              <NuxtLink :to="localePath({ name: 'vodic-slug', params: { slug: a.slug } }, lang)">{{ a.city }}</NuxtLink>
+            </li>
+          </ul>
+        </section>
       </div>
       <FinalCta />
     </main>
@@ -92,6 +103,29 @@ useHead(() => ({
 </template>
 
 <style scoped>
+.gi__cities {
+  margin-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.gi__cities ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.gi__cities a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.12));
+  border-radius: 999px;
+  color: inherit;
+  text-decoration: none;
+}
+
 .gi {
   padding-top: calc(var(--hdr-h) + 2.5rem);
   background: var(--paper);

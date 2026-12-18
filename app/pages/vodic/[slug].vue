@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { articlesIn, findArticle, guideLocales, guideUi, loadBody, translationsOf, type GuideLocale } from '~/guide/registry'
+import { articlesIn, citiesIn, citiesTitle, findArticle, guideLocales, guideUi, loadBody, translationsOf, type GuideLocale } from '~/guide/registry'
 import { parseMarkdown, plain } from '~/utils/markdown'
 
 // Vodič postoji samo na jezicima na kojima ima članaka. Ostalim jezicima ne
@@ -68,6 +68,10 @@ const date = (iso: string) => {
 }
 
 const related = articlesIn(lang).filter((a) => a.slug !== slug)
+// Grad vodi na ostale gradove istog jezika (kao kod Muzza: gusto
+// povezivanje stranica istog tipa), i svaki članak na spisak gradova.
+const cities = citiesIn(lang).filter((a) => a.slug !== slug)
+const citiesHeading = citiesTitle[lang]
 
 // Česta pitanja na kraju članka (`## {ui.faq}`, pa `### pitanje` i odgovor)
 // idu i u schemu kao FAQPage, s istim tekstom kakav se vidi na stranici.
@@ -215,11 +219,29 @@ useHead(() => ({
           </article>
         </div>
 
+        <nav v-if="article.city && cities.length && citiesHeading" class="more" :aria-label="citiesHeading">
+          <h2 class="h3">{{ citiesHeading }}</h2>
+          <ul>
+            <li v-for="a in cities" :key="a.slug">
+              <NuxtLink :to="localePath({ name: 'vodic-slug', params: { slug: a.slug } }, lang)">{{ a.city }}</NuxtLink>
+            </li>
+          </ul>
+        </nav>
+
         <nav v-if="related.length" class="more" :aria-label="ui.more">
           <h2 class="h3">{{ ui.more }}</h2>
           <ul>
             <li v-for="a in related" :key="a.slug">
               <NuxtLink :to="localePath({ name: 'vodic-slug', params: { slug: a.slug } }, lang)">{{ a.title }}</NuxtLink>
+            </li>
+          </ul>
+        </nav>
+
+        <nav v-if="!article.city && cities.length && citiesHeading" class="more" :aria-label="citiesHeading">
+          <h2 class="h3">{{ citiesHeading }}</h2>
+          <ul class="more__cities">
+            <li v-for="a in cities" :key="a.slug">
+              <NuxtLink :to="localePath({ name: 'vodic-slug', params: { slug: a.slug } }, lang)">{{ a.city }}</NuxtLink>
             </li>
           </ul>
         </nav>
