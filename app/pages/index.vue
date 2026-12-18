@@ -78,7 +78,9 @@ useHead(() => ({
             applicationCategory: 'LifestyleApplication',
             description: c.value.meta.description,
             url: pageUrl.value,
-            image,
+            // Kvadratna ikonica aplikacije (19.12.2026): AI pretrage (ChatGPT) i
+            // Google uz aplikaciju pokazuju ovu sliku, a ne široku og-image.
+            image: `${siteUrl}/app-icon-512.png`,
             inLanguage: ['bs', 'en', 'de', 'tr', 'ar', 'id', 'ur', 'ms', 'fr'],
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
             ...(storeLinks.length ? { downloadUrl: storeLinks, sameAs: storeLinks } : {}),
