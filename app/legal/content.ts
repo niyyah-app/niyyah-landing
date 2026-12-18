@@ -95,7 +95,7 @@ export const privacy: Record<string, LegalSection[]> = {
     },
     {
       "h": "Pozivi i video poruke",
-      "b": "Glasovni i video pozivi mogući su samo između dva povezana člana, i tek kad su oboje dozvolili pozive u tom razgovoru. Pozivi se ne snimaju. Da bi se poziv spojio, dva telefona razmjenjuju mrežne adrese, direktno ili preko našeg servera za prosljeđivanje; sam poziv je šifrovan, a server ga samo prosljeđuje i ništa od njega ne čuva. Čuvamo zapis svakog poziva (ko je koga zvao, u kojem razgovoru, kad je poziv prihvaćen i završen i zašto je završen) da bi pozivi radili, da bismo naplatili coinse gdje poziv košta i da bismo mogli provjeriti prijave; kad se razgovor ili tvoj nalog obriše, zapis više nije vezan za njih. Video poruke su poruke u razgovoru kao i sve druge i čuvaju se i brišu po istim pravilima kao ostatak razgovora."
+      "b": "Glasovni i video pozivi mogući su samo između dva povezana člana, i tek kad su oboje dozvolili pozive u tom razgovoru. Pozivi se ne snimaju. Da bi se poziv uspostavio, dva telefona razmjenjuju mrežne adrese, direktno ili preko našeg servera za prosljeđivanje; sam poziv je šifrovan, a server ga samo prosljeđuje i ništa od njega ne čuva. Čuvamo zapis svakog poziva (ko je koga zvao, u kojem razgovoru, kad je poziv prihvaćen i završen i zašto je završen) da bi pozivi radili, da bismo naplatili coinse gdje poziv košta i da bismo mogli provjeriti prijave; kad se razgovor ili tvoj nalog obriše, zapis više nije vezan za njih. Video poruke su poruke u razgovoru kao i sve druge i čuvaju se i brišu po istim pravilima kao ostatak razgovora."
     },
     {
       "h": "Dokumenti mahrema",
