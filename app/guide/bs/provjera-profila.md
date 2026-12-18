@@ -2,7 +2,7 @@ U aplikaciji za brak prvo pitanje je jednostavno: je li ova osoba ono za šta se
 
 ## Zašto uopšte provjera
 
-Lažan profil u običnoj aplikaciji nekome potroši veče. U aplikaciji u kojoj se razgovara o braku, porodici i budućnosti može napraviti stvarnu štetu. Provjera lica se nudi na kraju registracije. Možeš je odgoditi i svejedno koristiti Niyyah, ali bez nje nemaš oznaku provjerenog profila, članovi koji gledaju samo provjerene profile te neće vidjeti, a tvoje priče čekaju moderatora prije nego što se pojave.
+Lažan profil u običnoj aplikaciji nekome potroši veče. U aplikaciji u kojoj se razgovara o braku, porodici i budućnosti može napraviti stvarnu štetu. Provjera lica se nudi na kraju registracije. Možeš je odgoditi i svejedno koristiti Niyyah, ali bez nje nemaš oznaku provjerenog profila, članovi koji gledaju samo provjerene profile te neće vidjeti, a tvoje priče čekaju moderatora prije nego što se pojave. Izuzetak su muškarci: profil muškarca drugi članovi vide, i on može započeti razgovor, tek kad mu je provjera lica odobrena.
 
 ## Kako provjera ide
 

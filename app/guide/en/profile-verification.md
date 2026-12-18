@@ -2,7 +2,7 @@ On an app for marriage, the first question is a simple one: is this person who t
 
 ## Why there is a check at all
 
-A fake profile on an ordinary app wastes someone's evening. On an app where people talk about marriage, families and their future, it can do real harm. The face check is offered at the end of sign-up. You can postpone it and still use Niyyah, but without it you have no Verified badge, members who choose to see only verified profiles will not see you, and your stories wait for a moderator before they appear.
+A fake profile on an ordinary app wastes someone's evening. On an app where people talk about marriage, families and their future, it can do real harm. The face check is offered at the end of sign-up. You can postpone it and still use Niyyah, but without it you have no Verified badge, members who choose to see only verified profiles will not see you, and your stories wait for a moderator before they appear. Men are the exception: a man's profile is shown to other members, and he can start a conversation, only once his face check is approved.
 
 ## How the check works
 
