@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { faqSlug, faqUi } from '~/faq/pages'
-import type { GuideLocale } from '~/guide/registry'
+import { faqSlug, faqSlugs, faqUi } from '~/faq/pages'
+import { guideLocales, type GuideLocale } from '~/guide/registry'
 
 defineI18nRoute({
   locales: ['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur', 'ru'],
@@ -23,11 +23,14 @@ if (!item) {
 }
 const others = all.filter((x) => x.slug !== slug)
 
-// Pitanja nisu povezana po jezicima (tekst se razlikuje), pa prebacivanje
-// jezika i hreflang ne vode na tuđu adresu: prazan slug = nema ove stranice,
-// a useLanguageLink tada vodi na spisak pitanja tog jezika.
+// Isto pitanje na drugom jeziku (faqSlugs, isti redoslijed na svakom). Kad se
+// spisak i tekst raziđu, build pada umjesto da objavi veze u prazno.
+const index = all.indexOf(item)
+if (all.length !== faqSlugs[lang].length || faqSlugs[lang][index] !== slug) {
+  throw createError({ statusCode: 500, statusMessage: `faqSlugs ne odgovara tekstu: ${lang}/${slug}`, fatal: true })
+}
 const setI18nParams = useSetI18nParams()
-setI18nParams(Object.fromEntries(['bs', 'en', 'de', 'tr', 'id', 'fr', 'ms', 'ar', 'ur', 'ru'].map((l) => [l, { slug: l === lang ? slug : '' }])))
+setI18nParams(Object.fromEntries(guideLocales.map((l) => [l, { slug: faqSlugs[l][index] ?? '' }])))
 
 const url = `${siteUrl}${localePath({ name: 'pitanja-slug', params: { slug } }, lang)}`
 const listUrl = `${siteUrl}${localePath({ name: 'pitanja' }, lang)}`
@@ -43,7 +46,11 @@ useSeoMeta({
   ogImage: `${siteUrl}${ogImage}`,
 })
 
+// x-default na engleski, istim ključem kao i18n (vidi vodic/[slug].vue).
+const englishUrl = `${siteUrl}${localePath({ name: 'pitanja-slug', params: { slug: faqSlugs.en[index]! } }, 'en')}`
+
 useHead(() => ({
+  link: [{ key: 'i18n-xd', rel: 'alternate', hreflang: 'x-default', href: englishUrl }],
   script: [{
     key: 'ld-json',
     type: 'application/ld+json',

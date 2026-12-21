@@ -3,11 +3,12 @@ const head = useLocaleHead({ seo: true })
 const routeBaseName = useRouteBaseName()
 const route = useRoute()
 
-// Članak vodiča sam postavlja canonical i hreflang (useSetI18nParams u
-// pages/vodic/[slug].vue), jer samo on zna na kojim jezicima postoji.
+// Članak vodiča i stranica pitanja sami postavljaju canonical i hreflang
+// (useSetI18nParams u pages/vodic/[slug].vue i pages/pitanja/[slug].vue),
+// jer samo oni znaju svoju adresu na drugim jezicima.
 // Ovdje bi se ti linkovi izračunali prije njega, s bosanskim slugom na
 // svakom jeziku — i ostali bi u glavi uz njegove.
-const ownsSeoLinks = computed(() => routeBaseName(route) === 'vodic-slug')
+const ownsSeoLinks = computed(() => ['vodic-slug', 'pitanja-slug'].includes(String(routeBaseName(route))))
 
 useHead(() => ({
   htmlAttrs: {
