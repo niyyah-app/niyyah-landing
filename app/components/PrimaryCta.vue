@@ -1,5 +1,5 @@
 <script setup lang="ts">
-defineProps<{ tone?: 'night' | 'day' }>()
+defineProps<{ tone?: 'night' | 'day'; invite?: string }>()
 const { appLaunched } = useRuntimeConfig().public
 </script>
 
@@ -9,7 +9,7 @@ const { appLaunched } = useRuntimeConfig().public
     <WaitlistForm v-if="!appLaunched" :tone="tone" />
 
     <!-- Kartice trgovina: prigušene i bez linka dok aplikacija ne izađe. -->
-    <StoreButtons />
+    <StoreButtons :invite="invite" />
   </div>
 </template>
 

@@ -208,7 +208,7 @@ useHead({
         <a :href="appLink" class="inv__open">{{ t.open }}</a>
 
         <div class="inv__cta">
-          <PrimaryCta />
+          <PrimaryCta :invite="code" />
         </div>
       </div>
     </main>

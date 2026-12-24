@@ -2,6 +2,10 @@
 // Službeni bedževi iz app/assets/images/ (badge-app-store, badge-google-play) imaju prednost;
 // dok ih nema, prikazuju se dugmad u stilu stranice.
 const c = useCopy()
+
+// Kod pozivnice: Play ga preda aplikaciji pri prvom pokretanju, pa ona odmah
+// otvori ekran s kodom (24.12.2026). App Store ovo nema.
+const props = defineProps<{ invite?: string }>()
 const { appStoreUrl, googlePlayUrl, googlePlayLive, appStoreLive } = useRuntimeConfig().public
 
 // Dok aplikacije nema u trgovini, njena kartica se vidi ali ne vodi nigdje —
@@ -13,6 +17,12 @@ const live = (key: string, url: string) =>
 const appStoreBadge = useShot('badge-app-store')
 const playBadge = useShot('badge-google-play')
 
+const playUrl = computed(() =>
+  props.invite && googlePlayUrl
+    ? `${googlePlayUrl}&referrer=${encodeURIComponent(`invite=${props.invite}`)}`
+    : googlePlayUrl,
+)
+
 // Na telefonu prvo ide trgovina tog telefona.
 const android = ref(false)
 onMounted(() => {
@@ -22,7 +32,7 @@ onMounted(() => {
 const stores = computed(() => {
   const list = [
     { key: 'ios', icon: 'apple', lead: c.value.cta.getOn, url: appStoreUrl, name: c.value.cta.appStore, badge: appStoreBadge.value },
-    { key: 'android', icon: 'google-play', lead: c.value.cta.availableOn, url: googlePlayUrl, name: c.value.cta.googlePlay, badge: playBadge.value },
+    { key: 'android', icon: 'google-play', lead: c.value.cta.availableOn, url: playUrl.value, name: c.value.cta.googlePlay, badge: playBadge.value },
   ]
   const ordered = android.value ? list.reverse() : list
   // Trgovina u kojoj je aplikacija ide prva, da prvo dugme radi (1.11.).
