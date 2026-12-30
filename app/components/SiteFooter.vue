@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { citiesIn, guideUi, isGuideLocale } from '~/guide/registry'
+import { isRamadanLocale, ramadanH1 } from '~/ramadan/nav'
 // Samo natpisi (~/legal/ui): pravni tekstovi se ne smiju uvući u svaku stranicu.
 import { isLegalLocale, legalFooter, legalUi } from '~/legal/ui'
 
@@ -13,6 +14,8 @@ const guide = computed(() => (isGuideLocale(locale.value) ? guideUi[locale.value
 // Najveći gradovi jezika na svakoj stranici (kao Muzzovo podnožje): tražilica
 // tako s početne i iz svakog članka stiže do stranica za gradove.
 const footerCities = computed(() => (isGuideLocale(locale.value) ? citiesIn(locale.value).slice(0, 6) : []))
+// Ramazanski kalendar postoji samo na jezicima na kojima ima gradova.
+const ramadan = computed(() => (isRamadanLocale(locale.value) ? ramadanH1[locale.value] : null))
 // Pravni tekst postoji na jezicima aplikacije; ostali jezici vode na engleski.
 const legalLang = computed(() => (isLegalLocale(locale.value) ? locale.value : 'en'))
 const legal = computed(() => legalUi[legalLang.value])
@@ -35,6 +38,9 @@ const childSafetyLabel = computed(() => legalFooter[legalLang.value].childSafety
         <div>
           <p>{{ c.footer.tagline }}</p>
           <NuxtLink v-if="guide" :to="localePath('/vodic')" class="ftr__guide">{{ guide.title }}</NuxtLink>
+          <p v-if="ramadan" class="ftr__cities">
+            <NuxtLink :to="localePath({ name: 'ramazan' })">{{ ramadan }}</NuxtLink>
+          </p>
           <p v-if="footerCities.length" class="ftr__cities">
             <template v-for="(a, i) in footerCities" :key="a.slug">
               <span v-if="i" aria-hidden="true"> · </span>

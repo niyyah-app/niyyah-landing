@@ -10,7 +10,9 @@ const localePath = useLocalePath()
 const ui = computed(() => (isGuideLocale(locale.value) ? guideUi[locale.value] : null))
 // Prvo vodiči koji već imaju pojavljivanja u Googleu (Search Console
 // 30.11.2026): link s početne im daje težinu. Ostali redom iz registra.
-const FEATURED = ['upoznavanje', 'halal', 'dijaspora']
+// „Aplikacija za brak“ na de/tr/fr/ms je pojam koji Muzz drži zasebnom
+// stranicom (31.12.2026); link s početne pomaže da je Google prije nađe.
+const FEATURED = ['upoznavanje', 'kw-muslim-marriage-app', 'halal', 'dijaspora']
 const list = computed(() => {
   const all = articlesIn(locale.value)
   const rank = (key: string) => {

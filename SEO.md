@@ -83,6 +83,19 @@ Adrese: `/vodic`, `/en/guide`, `/de/ratgeber`, `/tr/rehber`, `/id/panduan`,
 `/fr/guide-mariage`, `/ms/panduan-nikah`, `/ar/dalil`, `/ur/rehnumai`. Landing ima
 sekciju „Vodič" prije FAQ-a, a podnožje link na vodič.
 
+31.12.2026 (vlasnik: „provjeri konkurenciju … i popravi kod nas"). Muzz u SAD
+ima 1.290 adresa (557 blog, 500 pomoć, 165 ramazanski kalendar), stranicu po
+pojmu na svakom jeziku i ~5.300 domena koje vode na njega; van svog imena
+najviše posjeta dobija od „iftar time today" (Semrush, novembar 2026). Kod nas:
+- **Ramazanski kalendar 2027** (`app/ramadan/`, `app/pages/ramazan/`): 42 grada,
+  7 jezika, s mrežom gradova i pitanjima u schemi. Izvori vremena su u
+  `registry.ts`. Pred svaki ramazan obnovi `times.json`, `FIRST` i godinu.
+- **Stranice po pojmu** na de, tr, fr i ms (aplikacija za brak, singles, sajt).
+- **404 iz Search Consolea**: 1.080 pogrešnih adresa pitanja vodi na pravo
+  pitanje (`scripts/faq-redirects.mjs`; pokreni ponovo kad mijenjaš `faqSlugs`).
+Ostaje najveća razlika: na nas vode samo Google i Facebook (Search Console →
+Veze). To rješavaju portali, udruženja i gosti, ne nove stranice.
+
 ## Prije spajanja u `main` — važno
 
 **Vjerski tekstovi trebaju čitanje imama ili teologa.** Članci navode

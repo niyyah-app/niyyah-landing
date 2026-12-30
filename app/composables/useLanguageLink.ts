@@ -1,4 +1,5 @@
 import { isGuideLocale } from '~/guide/registry'
+import { isRamadanLocale } from '~/ramadan/nav'
 
 /**
  * Adresa trenutne stranice na drugom jeziku — ili najbliže što postoji.
@@ -18,6 +19,7 @@ export function useLanguageLink() {
     if (same) return same
     const name = String(route.name ?? '')
     if (name.startsWith('pitanja') && isGuideLocale(code)) return localePath({ name: 'pitanja' }, code)
+    if (name.startsWith('ramazan') && isRamadanLocale(code)) return localePath({ name: 'ramazan' }, code)
     return name.startsWith('vodic') && isGuideLocale(code) ? localePath('/vodic', code) : localePath('/', code)
   }
 }
