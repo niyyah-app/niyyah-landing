@@ -24,6 +24,11 @@ for (const [lang, own] of Object.entries(faqSlugs)) {
 }
 const file = new URL('../public/_redirects', import.meta.url)
 const mark = '# Pitanja s adresom drugog jezika (scripts/faq-redirects.mjs)'
-const kept = readFileSync(file, 'utf8').split(mark)[0].trimEnd()
-writeFileSync(file, `${kept}\n\n${mark}\n${rules.join('\n')}\n`)
+const end = '# Kraj pitanja'
+// Obična pravila moraju stajati PRIJE prvog s „*“: sve iza njega Cloudflare
+// broji kao promjenjivo, a takvih prima najviše 100 (31.12.2026. je zato
+// radilo samo prvih stotinjak). Ostalo iz datoteke ide na kraj.
+const old = readFileSync(file, 'utf8')
+const rest = (old.includes(mark) ? old.split(mark)[0] + (old.split(end)[1] ?? '') : old).trim()
+writeFileSync(file, `${mark}\n${rules.join('\n')}\n${end}\n\n${rest}\n`)
 console.log(rules.length)
